@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T16:17:50.440101+09:00",
+  "updated_at": "2026-11-30T16:32:37.055509+09:00",
   "article_date": "2026-11-30",
   "checked_date": "2026-11-30",
   "sources": [
@@ -7,11 +7,18 @@
   ],
   "source": "TDnet 適時開示（XBRL / PDF）",
   "source_counts": {
-    "tdnet_candidates": 14,
-    "selected": 10,
-    "document_failures": 2
+    "tdnet_candidates": 18,
+    "selected": 13,
+    "document_failures": 3
   },
   "source_failures": [
+    {
+      "code": "7865",
+      "url": "https://www.release.tdnet.info/inbs/140120261130588778.pdf",
+      "errors": [
+        "未対応の原資料形式：数値・比較を確認できず選定から除外"
+      ]
+    },
     {
       "code": "3967",
       "url": "https://www.release.tdnet.info/inbs/140120261127588140.pdf",
@@ -28,6 +35,230 @@
     }
   ],
   "highlights": [
+    {
+      "code": "6111",
+      "name": "旭精機",
+      "title": "特別利益(投資有価証券売却益)の計上及び業績予想の修正に関するお知らせ",
+      "time": "16:30",
+      "published_date": "2026-11-30",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261126586863.pdf",
+      "xbrl_url": "",
+      "narrative": "特別利益(投資有価証券売却益)の計上及び業績予想の修正に関するお知らせ",
+      "key_numbers": [
+        {
+          "label": "会社予想 売上高",
+          "value": "140億円",
+          "comparison": "140億円 → 140億円（前回会社予想比）"
+        },
+        {
+          "label": "会社予想 営業利益",
+          "value": "100万円",
+          "comparison": "100万円 → 100万円（前回会社予想比）"
+        },
+        {
+          "label": "会社予想 経常利益",
+          "value": "1,000万円",
+          "comparison": "1,000万円 → 1,000万円（前回会社予想比）"
+        },
+        {
+          "label": "会社予想 純利益",
+          "value": "4,400万円",
+          "comparison": "2,000万円 → 4,400万円（前回会社予想比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "売上高",
+          "current": 14000000000.0,
+          "previous": 14000000000.0,
+          "pct": 0.0,
+          "basis": "前回会社予想比",
+          "period": "会社予想",
+          "unit": "百万円",
+          "source_format": "PDF"
+        },
+        {
+          "label": "営業利益",
+          "current": 1000000.0,
+          "previous": 1000000.0,
+          "pct": 0.0,
+          "basis": "前回会社予想比",
+          "period": "会社予想",
+          "unit": "百万円",
+          "source_format": "PDF"
+        },
+        {
+          "label": "経常利益",
+          "current": 10000000.0,
+          "previous": 10000000.0,
+          "pct": 0.0,
+          "basis": "前回会社予想比",
+          "period": "会社予想",
+          "unit": "百万円",
+          "source_format": "PDF"
+        },
+        {
+          "label": "純利益",
+          "current": 44000000.0,
+          "previous": 20000000.0,
+          "pct": 120.0,
+          "basis": "前回会社予想比",
+          "period": "会社予想",
+          "unit": "百万円",
+          "source_format": "PDF"
+        }
+      ],
+      "chips": [
+        {
+          "label": "純利益",
+          "value": "上方修正 +120.0%",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "positive",
+      "impact_label": "上方修正 +120.0%",
+      "impact_summary": "会社予想純利益が上方修正 +120.0%（前回会社予想比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261126586863.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "11/30 16:30発表",
+      "published_time": "16:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261126586863.pdf",
+          "title": "特別利益(投資有価証券売却益)の計上及び業績予想の修正に関するお知らせ",
+          "time": "16:30"
+        }
+      ],
+      "company_summary": "銃弾類など精密金属加工品が柱",
+      "company_summary_source": "https://s.kabutan.jp/stocks/6111/"
+    },
+    {
+      "code": "7865",
+      "name": "ピープル",
+      "title": "2027年1月期第3四半期決算短信〔日本基準〕(非連結)",
+      "time": "16:30",
+      "published_date": "2026-11-30",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588762.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261130588762.zip",
+      "narrative": "2027年1月期第3四半期決算短信〔日本基準〕(非連結)",
+      "key_numbers": [
+        {
+          "label": "第3四半期累計 純利益",
+          "value": "-1.55億円",
+          "comparison": "-2,700万円 → -1.55億円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 営業利益",
+          "value": "-9,700万円",
+          "comparison": "-2.1億円 → -9,700万円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 経常利益",
+          "value": "-1.04億円",
+          "comparison": "-2.11億円 → -1.04億円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 売上高",
+          "value": "9.43億円",
+          "comparison": "10.48億円 → 9.43億円（前年同期比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "純利益",
+          "current": -155000000.0,
+          "previous": -27000000.0,
+          "pct": -474.07,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": false,
+          "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+          "fact": "NetIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "営業利益",
+          "current": -97000000.0,
+          "previous": -210000000.0,
+          "pct": 53.81,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": false,
+          "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+          "fact": "OperatingIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "経常利益",
+          "current": -104000000.0,
+          "previous": -211000000.0,
+          "pct": 50.71,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": false,
+          "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+          "fact": "OrdinaryIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "売上高",
+          "current": 943000000.0,
+          "previous": 1048000000.0,
+          "pct": -10.02,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": false,
+          "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+          "fact": "NetSales",
+          "unit": "百万円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "純利益",
+          "value": "大幅減益",
+          "direction": "down"
+        },
+        {
+          "label": "営業利益",
+          "value": "大幅増益",
+          "direction": "up"
+        },
+        {
+          "label": "経常利益",
+          "value": "大幅増益",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "negative",
+      "impact_label": "大幅減益",
+      "impact_summary": "第3四半期累計純利益が大幅減益（前年同期比）。第3四半期累計営業利益が大幅増益（前年同期比）。第3四半期累計経常利益が大幅増益（前年同期比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261130588762.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "11/30 16:30発表",
+      "published_time": "16:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261130588762.pdf",
+          "title": "2027年1月期第3四半期決算短信〔日本基準〕(非連結)",
+          "time": "16:30"
+        }
+      ],
+      "company_summary": "乳幼児向け知育玩具の企画開発",
+      "company_summary_source": "https://s.kabutan.jp/stocks/7865/"
+    },
     {
       "code": "3628",
       "name": "データHR",
@@ -634,6 +865,67 @@
       "company_summary_source": "https://s.kabutan.jp/stocks/3031/"
     },
     {
+      "code": "8887",
+      "name": "シーラHD",
+      "title": "配当予想の修正(増配)に関するお知らせ",
+      "time": "16:30",
+      "published_date": "2026-11-30",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588754.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/091220261130588754.zip",
+      "narrative": "配当予想の修正(増配)に関するお知らせ",
+      "key_numbers": [
+        {
+          "label": "通期 1株配当",
+          "value": "16円",
+          "comparison": "14円 → 16円（前回会社予想比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "1株配当",
+          "current": 16.0,
+          "previous": 14.0,
+          "pct": 14.29,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": false,
+          "context": "CurrentYearDuration_AnnualMember_NonConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "DividendPerShare",
+          "unit": "円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "1株配当",
+          "value": "増配 +14.3%",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 84,
+      "impact_zone": "positive",
+      "impact_label": "増配 +14.3%",
+      "impact_summary": "通期1株配当が増配 +14.3%（前回会社予想比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261130588754.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "11/30 16:30発表",
+      "published_time": "16:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "company_explanation": "当社は、株主の皆様への積極的な利益還元を経営上の最重要課題の1つとして認識し、2030年5月期までにDOE4.0%到達を中期目標として掲げ、今期より累進配当方針へと移行いたしました。 今期の業績進捗においては、政策金利の引き上げやホルムズ紛争に端を発したサプライチェーンの混乱による資材供給難等の外部環境の変化があったものの、2027年5月期中間期業績は当社の想定を上回って着地する見通しです。 また、下期にも、土地区画整理事業に伴う旧草加本社の移転等による営業外収益を計上予定であることを踏まえ、2027年5月期の中間期および期末配当予想につきましては、前回予想からそれぞれ0.0001万円増配し、中間期・期末ともに0.0008万円に修正いたします。これにより、年間配当予想は0.0016万円となる予想です。",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261130588754.pdf",
+          "title": "配当予想の修正(増配)に関するお知らせ",
+          "time": "16:30"
+        }
+      ],
+      "company_summary": "埼玉中心に分譲マンション展開",
+      "company_summary_source": "https://s.kabutan.jp/stocks/8887/"
+    },
+    {
       "code": "3835",
       "name": "eBASE",
       "title": "自己株式取得に係る事項の決定に関するお知らせ",
@@ -803,76 +1095,239 @@
       ],
       "company_summary": "ネットワーク機器専業",
       "company_summary_source": "https://s.kabutan.jp/stocks/6835/"
-    },
-    {
-      "code": "3967",
-      "name": "エルテス",
-      "title": "配当方針の変更及び2027年2月期期末の配当予想の修正(初配)に関するお知らせ",
-      "time": "16:00",
-      "published_date": "2026-11-30",
-      "document_url": "https://www.release.tdnet.info/inbs/140120261126587065.pdf",
-      "xbrl_url": "https://www.release.tdnet.info/inbs/091220261126587065.zip",
-      "narrative": "配当方針の変更及び2027年2月期期末の配当予想の修正(初配)に関するお知らせ",
-      "key_numbers": [
-        {
-          "label": "通期 1株配当",
-          "value": "10円",
-          "comparison": "0円 → 10円（前回会社予想比）"
-        }
-      ],
-      "comparisons": [
-        {
-          "label": "1株配当",
-          "current": 10.0,
-          "previous": 0.0,
-          "pct": null,
-          "basis": "前回会社予想比",
-          "period": "通期",
-          "consolidated": false,
-          "context": "CurrentYearDuration_AnnualMember_NonConsolidatedMember_CurrentMember_ForecastMember",
-          "fact": "DividendPerShare",
-          "unit": "円"
-        }
-      ],
-      "chips": [
-        {
-          "label": "1株配当",
-          "value": "増配",
-          "direction": "up"
-        }
-      ],
-      "impact_score": 70,
-      "impact_zone": "positive",
-      "impact_label": "増配",
-      "impact_summary": "通期1株配当が増配（前回会社予想比）。",
-      "category": "重要開示",
-      "url": "https://www.release.tdnet.info/inbs/140120261126587065.pdf",
-      "sources": [
-        "TDnet"
-      ],
-      "primary_source": "TDnet",
-      "published_label": "11/30 16:00発表",
-      "published_time": "16:00",
-      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
-      "company_explanation": "配当方針の変更について (1) 変更前の配当方針 当社は、株主の皆さまへの利益還元を重要な課題であると認識しております。当社は現在、成長過程であり、獲得した資金については、優先的にシステム等の設備投資、人材の採用及び育成投資などの重要な事業投資に充てるため、会社設立以来、当事業年度を含めて配当は実施しておりません。今後は、収益力の強化や安定的な事業基盤の早期確立に努め、健全な財務基盤を確保し、業績、当社を取り巻く事業環境、今後の事業展開を勘案し、その都度適正な経営判断を行い、配当などの株主還元実施を目指してまいります。 (2)変更後の配当方針 当社は、成長投資による中長期的な企業価値の向上を最優先としつつ、財務健全性とのバランスを考慮したうえで、株主の皆様へ安定的かつ継続的に利益を還元することを基本方針といたします。 具体的には、2026年6月25日付「構造改革(カーブアウト)による財務体質の抜本的改善及び新たな資本政策」にて公表いたしました「2029年2月期末に総還元性向40%を目指す」方針のもと、配当性向30%水準を目安とし、原則として減配を行わず業績の成長に応じて配当の維持または増配を目指す(累進配当)ことで、株主還元のさらなる充実を図ってまいります。 (3)配当方針を変更した理由 当社はこれまで、事業規模の拡大に向けたシステム投資や人材採用・育成等の成長投資を優先してまいりましたが、2026年6月25日付「構造改革(カーブアウト)による財務体質の抜本的改善及び新たな資本政策」で開示のとおり、収益性の高いコア事業の成長やポートフォリオ戦略の実行といった経営改革の断行により、安定的な営業キャッシュフローの積み上げとカーブアウトによる資金創出が進み、健全な財務基盤へと転換しつつあります。 このような経営改革の着実な進捗に加え、直近の業績動向等を総合的に勘案した結果、今後の",
-      "documents": [
-        {
-          "url": "https://www.release.tdnet.info/inbs/140120261126587065.pdf",
-          "title": "配当方針の変更及び2027年2月期期末の配当予想の修正(初配)に関するお知らせ",
-          "time": "16:00"
-        }
-      ],
-      "company_summary": "ネットリスク回避のビッグデータ解析・ソリューションを提供",
-      "company_summary_source": "https://s.kabutan.jp/stocks/3967/"
     }
   ],
-  "total": 10,
+  "total": 13,
   "groups": [
     {
       "category": "重要開示",
       "display": "重要開示",
       "zone": "decision",
       "items": [
+        {
+          "code": "6111",
+          "name": "旭精機",
+          "title": "特別利益(投資有価証券売却益)の計上及び業績予想の修正に関するお知らせ",
+          "time": "16:30",
+          "published_date": "2026-11-30",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261126586863.pdf",
+          "xbrl_url": "",
+          "narrative": "特別利益(投資有価証券売却益)の計上及び業績予想の修正に関するお知らせ",
+          "key_numbers": [
+            {
+              "label": "会社予想 売上高",
+              "value": "140億円",
+              "comparison": "140億円 → 140億円（前回会社予想比）"
+            },
+            {
+              "label": "会社予想 営業利益",
+              "value": "100万円",
+              "comparison": "100万円 → 100万円（前回会社予想比）"
+            },
+            {
+              "label": "会社予想 経常利益",
+              "value": "1,000万円",
+              "comparison": "1,000万円 → 1,000万円（前回会社予想比）"
+            },
+            {
+              "label": "会社予想 純利益",
+              "value": "4,400万円",
+              "comparison": "2,000万円 → 4,400万円（前回会社予想比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "売上高",
+              "current": 14000000000.0,
+              "previous": 14000000000.0,
+              "pct": 0.0,
+              "basis": "前回会社予想比",
+              "period": "会社予想",
+              "unit": "百万円",
+              "source_format": "PDF"
+            },
+            {
+              "label": "営業利益",
+              "current": 1000000.0,
+              "previous": 1000000.0,
+              "pct": 0.0,
+              "basis": "前回会社予想比",
+              "period": "会社予想",
+              "unit": "百万円",
+              "source_format": "PDF"
+            },
+            {
+              "label": "経常利益",
+              "current": 10000000.0,
+              "previous": 10000000.0,
+              "pct": 0.0,
+              "basis": "前回会社予想比",
+              "period": "会社予想",
+              "unit": "百万円",
+              "source_format": "PDF"
+            },
+            {
+              "label": "純利益",
+              "current": 44000000.0,
+              "previous": 20000000.0,
+              "pct": 120.0,
+              "basis": "前回会社予想比",
+              "period": "会社予想",
+              "unit": "百万円",
+              "source_format": "PDF"
+            }
+          ],
+          "chips": [
+            {
+              "label": "純利益",
+              "value": "上方修正 +120.0%",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "positive",
+          "impact_label": "上方修正 +120.0%",
+          "impact_summary": "会社予想純利益が上方修正 +120.0%（前回会社予想比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261126586863.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "11/30 16:30発表",
+          "published_time": "16:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261126586863.pdf",
+              "title": "特別利益(投資有価証券売却益)の計上及び業績予想の修正に関するお知らせ",
+              "time": "16:30"
+            }
+          ],
+          "company_summary": "銃弾類など精密金属加工品が柱",
+          "company_summary_source": "https://s.kabutan.jp/stocks/6111/"
+        },
+        {
+          "code": "7865",
+          "name": "ピープル",
+          "title": "2027年1月期第3四半期決算短信〔日本基準〕(非連結)",
+          "time": "16:30",
+          "published_date": "2026-11-30",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261130588762.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261130588762.zip",
+          "narrative": "2027年1月期第3四半期決算短信〔日本基準〕(非連結)",
+          "key_numbers": [
+            {
+              "label": "第3四半期累計 純利益",
+              "value": "-1.55億円",
+              "comparison": "-2,700万円 → -1.55億円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 営業利益",
+              "value": "-9,700万円",
+              "comparison": "-2.1億円 → -9,700万円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 経常利益",
+              "value": "-1.04億円",
+              "comparison": "-2.11億円 → -1.04億円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 売上高",
+              "value": "9.43億円",
+              "comparison": "10.48億円 → 9.43億円（前年同期比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "純利益",
+              "current": -155000000.0,
+              "previous": -27000000.0,
+              "pct": -474.07,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": false,
+              "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+              "fact": "NetIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "営業利益",
+              "current": -97000000.0,
+              "previous": -210000000.0,
+              "pct": 53.81,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": false,
+              "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+              "fact": "OperatingIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "経常利益",
+              "current": -104000000.0,
+              "previous": -211000000.0,
+              "pct": 50.71,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": false,
+              "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+              "fact": "OrdinaryIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "売上高",
+              "current": 943000000.0,
+              "previous": 1048000000.0,
+              "pct": -10.02,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": false,
+              "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+              "fact": "NetSales",
+              "unit": "百万円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "純利益",
+              "value": "大幅減益",
+              "direction": "down"
+            },
+            {
+              "label": "営業利益",
+              "value": "大幅増益",
+              "direction": "up"
+            },
+            {
+              "label": "経常利益",
+              "value": "大幅増益",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "negative",
+          "impact_label": "大幅減益",
+          "impact_summary": "第3四半期累計純利益が大幅減益（前年同期比）。第3四半期累計営業利益が大幅増益（前年同期比）。第3四半期累計経常利益が大幅増益（前年同期比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261130588762.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "11/30 16:30発表",
+          "published_time": "16:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261130588762.pdf",
+              "title": "2027年1月期第3四半期決算短信〔日本基準〕(非連結)",
+              "time": "16:30"
+            }
+          ],
+          "company_summary": "乳幼児向け知育玩具の企画開発",
+          "company_summary_source": "https://s.kabutan.jp/stocks/7865/"
+        },
         {
           "code": "3628",
           "name": "データHR",
@@ -1479,6 +1934,67 @@
           "company_summary_source": "https://s.kabutan.jp/stocks/3031/"
         },
         {
+          "code": "8887",
+          "name": "シーラHD",
+          "title": "配当予想の修正(増配)に関するお知らせ",
+          "time": "16:30",
+          "published_date": "2026-11-30",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261130588754.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/091220261130588754.zip",
+          "narrative": "配当予想の修正(増配)に関するお知らせ",
+          "key_numbers": [
+            {
+              "label": "通期 1株配当",
+              "value": "16円",
+              "comparison": "14円 → 16円（前回会社予想比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "1株配当",
+              "current": 16.0,
+              "previous": 14.0,
+              "pct": 14.29,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": false,
+              "context": "CurrentYearDuration_AnnualMember_NonConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "DividendPerShare",
+              "unit": "円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "1株配当",
+              "value": "増配 +14.3%",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 84,
+          "impact_zone": "positive",
+          "impact_label": "増配 +14.3%",
+          "impact_summary": "通期1株配当が増配 +14.3%（前回会社予想比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261130588754.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "11/30 16:30発表",
+          "published_time": "16:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "company_explanation": "当社は、株主の皆様への積極的な利益還元を経営上の最重要課題の1つとして認識し、2030年5月期までにDOE4.0%到達を中期目標として掲げ、今期より累進配当方針へと移行いたしました。 今期の業績進捗においては、政策金利の引き上げやホルムズ紛争に端を発したサプライチェーンの混乱による資材供給難等の外部環境の変化があったものの、2027年5月期中間期業績は当社の想定を上回って着地する見通しです。 また、下期にも、土地区画整理事業に伴う旧草加本社の移転等による営業外収益を計上予定であることを踏まえ、2027年5月期の中間期および期末配当予想につきましては、前回予想からそれぞれ0.0001万円増配し、中間期・期末ともに0.0008万円に修正いたします。これにより、年間配当予想は0.0016万円となる予想です。",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261130588754.pdf",
+              "title": "配当予想の修正(増配)に関するお知らせ",
+              "time": "16:30"
+            }
+          ],
+          "company_summary": "埼玉中心に分譲マンション展開",
+          "company_summary_source": "https://s.kabutan.jp/stocks/8887/"
+        },
+        {
           "code": "3835",
           "name": "eBASE",
           "title": "自己株式取得に係る事項の決定に関するお知らせ",
@@ -1648,67 +2164,6 @@
           ],
           "company_summary": "ネットワーク機器専業",
           "company_summary_source": "https://s.kabutan.jp/stocks/6835/"
-        },
-        {
-          "code": "3967",
-          "name": "エルテス",
-          "title": "配当方針の変更及び2027年2月期期末の配当予想の修正(初配)に関するお知らせ",
-          "time": "16:00",
-          "published_date": "2026-11-30",
-          "document_url": "https://www.release.tdnet.info/inbs/140120261126587065.pdf",
-          "xbrl_url": "https://www.release.tdnet.info/inbs/091220261126587065.zip",
-          "narrative": "配当方針の変更及び2027年2月期期末の配当予想の修正(初配)に関するお知らせ",
-          "key_numbers": [
-            {
-              "label": "通期 1株配当",
-              "value": "10円",
-              "comparison": "0円 → 10円（前回会社予想比）"
-            }
-          ],
-          "comparisons": [
-            {
-              "label": "1株配当",
-              "current": 10.0,
-              "previous": 0.0,
-              "pct": null,
-              "basis": "前回会社予想比",
-              "period": "通期",
-              "consolidated": false,
-              "context": "CurrentYearDuration_AnnualMember_NonConsolidatedMember_CurrentMember_ForecastMember",
-              "fact": "DividendPerShare",
-              "unit": "円"
-            }
-          ],
-          "chips": [
-            {
-              "label": "1株配当",
-              "value": "増配",
-              "direction": "up"
-            }
-          ],
-          "impact_score": 70,
-          "impact_zone": "positive",
-          "impact_label": "増配",
-          "impact_summary": "通期1株配当が増配（前回会社予想比）。",
-          "category": "重要開示",
-          "url": "https://www.release.tdnet.info/inbs/140120261126587065.pdf",
-          "sources": [
-            "TDnet"
-          ],
-          "primary_source": "TDnet",
-          "published_label": "11/30 16:00発表",
-          "published_time": "16:00",
-          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
-          "company_explanation": "配当方針の変更について (1) 変更前の配当方針 当社は、株主の皆さまへの利益還元を重要な課題であると認識しております。当社は現在、成長過程であり、獲得した資金については、優先的にシステム等の設備投資、人材の採用及び育成投資などの重要な事業投資に充てるため、会社設立以来、当事業年度を含めて配当は実施しておりません。今後は、収益力の強化や安定的な事業基盤の早期確立に努め、健全な財務基盤を確保し、業績、当社を取り巻く事業環境、今後の事業展開を勘案し、その都度適正な経営判断を行い、配当などの株主還元実施を目指してまいります。 (2)変更後の配当方針 当社は、成長投資による中長期的な企業価値の向上を最優先としつつ、財務健全性とのバランスを考慮したうえで、株主の皆様へ安定的かつ継続的に利益を還元することを基本方針といたします。 具体的には、2026年6月25日付「構造改革(カーブアウト)による財務体質の抜本的改善及び新たな資本政策」にて公表いたしました「2029年2月期末に総還元性向40%を目指す」方針のもと、配当性向30%水準を目安とし、原則として減配を行わず業績の成長に応じて配当の維持または増配を目指す(累進配当)ことで、株主還元のさらなる充実を図ってまいります。 (3)配当方針を変更した理由 当社はこれまで、事業規模の拡大に向けたシステム投資や人材採用・育成等の成長投資を優先してまいりましたが、2026年6月25日付「構造改革(カーブアウト)による財務体質の抜本的改善及び新たな資本政策」で開示のとおり、収益性の高いコア事業の成長やポートフォリオ戦略の実行といった経営改革の断行により、安定的な営業キャッシュフローの積み上げとカーブアウトによる資金創出が進み、健全な財務基盤へと転換しつつあります。 このような経営改革の着実な進捗に加え、直近の業績動向等を総合的に勘案した結果、今後の",
-          "documents": [
-            {
-              "url": "https://www.release.tdnet.info/inbs/140120261126587065.pdf",
-              "title": "配当方針の変更及び2027年2月期期末の配当予想の修正(初配)に関するお知らせ",
-              "time": "16:00"
-            }
-          ],
-          "company_summary": "ネットリスク回避のビッグデータ解析・ソリューションを提供",
-          "company_summary_source": "https://s.kabutan.jp/stocks/3967/"
         }
       ]
     }
@@ -1716,8 +2171,8 @@
   "fetch_status": "partial",
   "selection_note": "時価総額を問わず、利益の大幅増減・黒字赤字転換・業績修正・増減配・自社株買いを重要度順に掲載。比較は前年実績または前回会社予想。市場予想は未取得。",
   "empty_message": "対象日の重要開示はありません（TDnet確認済み）。",
-  "last_attempt_at": "2026-11-30T07:17:51.597305+00:00",
-  "fetched_at": "2026-11-30T16:17:50.440101+09:00",
-  "last_success_at": "2026-11-30T16:17:50.440101+09:00",
-  "valid_until": "2026-12-02T04:17:50.440101+09:00"
+  "last_attempt_at": "2026-11-30T07:32:39.519212+00:00",
+  "fetched_at": "2026-11-30T16:32:37.055509+09:00",
+  "last_success_at": "2026-11-30T16:32:37.055509+09:00",
+  "valid_until": "2026-12-02T04:32:37.055509+09:00"
 }
