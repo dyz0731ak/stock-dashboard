@@ -99,7 +99,11 @@
       "valid_until": "2026-12-02T09:30:00+09:00",
       "source_label": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/^N225/",
-      "source_endpoint": "query1.finance.yahoo.com"
+      "source_endpoint": "query1.finance.yahoo.com",
+      "cache_status": "previous",
+      "cache_until": "2026-12-03T08:45:41.724941+09:00",
+      "last_attempt_at": "2026-12-02T09:01:09.535738+09:00",
+      "fetch_error": "query1.finance.yahoo.com: Nikkei quote is outside its valid session; query2.finance.yahoo.com: Nikkei quote is outside its valid session; yfinance: Nikkei quote is outside its valid session"
     },
     {
       "id": "dow",
@@ -200,8 +204,8 @@
       ],
       "price_date": "2026-12-01",
       "as_of": "2026-12-01T21:50:31+00:00",
-      "fetched_at": "2026-12-02T08:45:41.615563+09:00",
-      "valid_until": "2026-12-02T16:45:41.615563+09:00",
+      "fetched_at": "2026-12-02T09:01:08.766406+09:00",
+      "valid_until": "2026-12-02T17:01:08.766406+09:00",
       "source_label": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/^DJI/",
       "source_endpoint": "query1.finance.yahoo.com"
@@ -305,8 +309,8 @@
       ],
       "price_date": "2026-12-01",
       "as_of": "2026-12-01T22:15:59+00:00",
-      "fetched_at": "2026-12-02T08:45:41.742364+09:00",
-      "valid_until": "2026-12-02T16:45:41.742364+09:00",
+      "fetched_at": "2026-12-02T09:01:08.910912+09:00",
+      "valid_until": "2026-12-02T17:01:08.910912+09:00",
       "source_label": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/^IXIC/",
       "source_endpoint": "query1.finance.yahoo.com"
@@ -318,10 +322,10 @@
       "decimals": 3,
       "unit": "円 / 米ドル",
       "instrument_type": "CURRENCY",
-      "price": 160.69,
+      "price": 160.712,
       "prev_close": 159.561,
-      "change": 1.129,
-      "pct": 0.708,
+      "change": 1.151,
+      "pct": 0.721,
       "chart": [
         {
           "t": "2026-11-02",
@@ -409,13 +413,13 @@
         },
         {
           "t": "2026-12-01",
-          "c": 160.69
+          "c": 160.712
         }
       ],
       "price_date": "2026-12-01",
-      "as_of": "2026-12-01T23:45:40+00:00",
-      "fetched_at": "2026-12-02T08:45:41.921164+09:00",
-      "valid_until": "2026-12-02T16:45:41.921164+09:00",
+      "as_of": "2026-12-01T23:57:47+00:00",
+      "fetched_at": "2026-12-02T09:01:09.072980+09:00",
+      "valid_until": "2026-12-02T17:01:09.072980+09:00",
       "source_label": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/JPY=X/",
       "source_endpoint": "query1.finance.yahoo.com"
@@ -519,8 +523,8 @@
       ],
       "price_date": "2026-12-01",
       "as_of": "2026-12-01T22:15:59+00:00",
-      "fetched_at": "2026-12-02T08:45:41.935998+09:00",
-      "valid_until": "2026-12-02T16:45:41.935998+09:00",
+      "fetched_at": "2026-12-02T09:01:09.219839+09:00",
+      "valid_until": "2026-12-02T17:01:09.219839+09:00",
       "source_label": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/^SOX/",
       "source_endpoint": "query1.finance.yahoo.com"
@@ -532,26 +536,31 @@
       "decimals": 2,
       "unit": "USD / トロイオンス",
       "instrument_type": "SPOT",
-      "price": 3598.570068,
+      "price": 3597.810059,
       "prev_close": null,
       "change": null,
       "pct": null,
       "chart": [],
       "price_date": "2026-12-02",
-      "as_of": "2026-12-01T23:45:14+00:00",
-      "fetched_at": "2026-12-02T08:45:42.096664+09:00",
-      "valid_until": "2026-12-02T02:45:14+00:00",
+      "as_of": "2026-12-02T00:00:44+00:00",
+      "fetched_at": "2026-12-02T09:01:09.410199+09:00",
+      "valid_until": "2026-12-02T03:00:44+00:00",
       "source_label": "Gold API",
       "source_url": "https://gold-api.com/"
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "id": "nk225",
+      "error": "query1.finance.yahoo.com: Nikkei quote is outside its valid session; query2.finance.yahoo.com: Nikkei quote is outside its valid session; yfinance: Nikkei quote is outside its valid session"
+    }
+  ],
   "source": "Yahoo Finance / Gold API",
-  "fetch_status": "ok",
-  "fetch_warning": null,
-  "updated_at": "2026-12-02T08:45:42.097327+09:00",
-  "last_attempt_at": "2026-12-01T23:45:42.097337+00:00",
-  "fetched_at": "2026-12-02T08:45:42.097327+09:00",
-  "last_success_at": "2026-12-02T08:45:42.097327+09:00",
-  "valid_until": "2026-12-02T16:45:42.097327+09:00"
+  "fetch_status": "partial",
+  "fetch_warning": "取得失敗1指標。取得済みの実値は基準時刻付きで保持",
+  "updated_at": "2026-12-02T09:01:09.535775+09:00",
+  "last_attempt_at": "2026-12-02T00:01:09.535780+00:00",
+  "fetched_at": "2026-12-02T09:01:09.535775+09:00",
+  "last_success_at": "2026-12-02T09:01:09.535775+09:00",
+  "valid_until": "2026-12-02T17:01:09.535775+09:00"
 }
