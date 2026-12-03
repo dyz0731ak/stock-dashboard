@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-03T12:17:02.489948+09:00",
-  "last_attempt_at": "2026-12-03T12:17:02.489961+09:00",
+  "updated_at": "2026-12-03T12:32:33.649772+09:00",
+  "last_attempt_at": "2026-12-03T12:32:33.649786+09:00",
   "source": "jpx_yfinance",
   "source_label": "JPX公式上場銘柄一覧 × Yahoo Finance日足",
   "source_url": "https://www.jpx.co.jp/markets/statistics-equities/misc/01.html",
   "scope": "東証全市場（プライム・スタンダード・グロース）",
   "ranking_definition": "JPX上場内国株式の前日比・値上がり率上位30銘柄",
   "ranking_count": 30,
-  "prices_fetched_at": "2026-12-03T03:16:06.963515+00:00",
+  "prices_fetched_at": "2026-12-03T03:31:16.777280+00:00",
   "price_time_precision": "day",
   "as_of": null,
-  "fetch_status": "ok",
-  "fetch_warning": "",
+  "fetch_status": "partial",
+  "fetch_warning": "当日売買のあった銘柄が全体の97%にとどまるため一部銘柄から算出",
   "source_attempts": [
     {
       "source": "yfinance_retry",
       "status": "ok",
-      "missing": 110,
-      "retried": 110,
+      "missing": 112,
+      "retried": 112,
       "recovered": 0,
-      "first_pass_seconds": 49.6,
-      "total_seconds": 54.9
+      "first_pass_seconds": 69.5,
+      "total_seconds": 75.8
     },
     {
       "source": "yfinance_bulk",
       "status": "partial",
-      "prices_fetched_at": "2026-12-03T03:16:06.963515+00:00",
+      "prices_fetched_at": "2026-12-03T03:31:16.777280+00:00",
       "universe_count": 3686,
-      "quoted_count": 3576,
-      "coverage": 0.9702,
+      "quoted_count": 3574,
+      "coverage": 0.9696,
       "session_date": "2026-12-03"
     }
   ],
   "coverage": {
-    "prices_fetched_at": "2026-12-03T03:16:06.963515+00:00",
+    "prices_fetched_at": "2026-12-03T03:31:16.777280+00:00",
     "universe_count": 3686,
-    "quoted_count": 3576,
-    "coverage": 0.9702
+    "quoted_count": 3574,
+    "coverage": 0.9696
   },
   "session_date": "2026-12-03",
   "is_fallback": false,
@@ -23342,9 +23342,9 @@
     "情報・通信業",
     "サービス業"
   ],
-  "fetched_at": "2026-12-03T12:17:02.489948+09:00",
-  "last_success_at": "2026-12-03T12:17:02.489948+09:00",
-  "valid_until": "2026-12-03T13:00:00+09:00",
+  "fetched_at": "2026-12-03T12:32:33.649772+09:00",
+  "last_success_at": "2026-12-03T12:32:33.649772+09:00",
+  "valid_until": "2026-12-03T04:31:16.777280+00:00",
   "market": "tse",
-  "market_state": "lunch"
+  "market_state": "open"
 }
