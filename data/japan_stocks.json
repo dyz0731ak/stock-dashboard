@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-04T08:47:20.291404+09:00",
-  "last_attempt_at": "2026-12-04T08:47:20.291423+09:00",
+  "last_attempt_at": "2026-12-04T00:02:46.181379+00:00",
   "source": "jpx_yfinance",
   "source_label": "JPX公式上場銘柄一覧 × Yahoo Finance日足",
   "source_url": "https://www.jpx.co.jp/markets/statistics-equities/misc/01.html",
@@ -10,7 +10,7 @@
   "prices_fetched_at": "2026-12-03T23:45:57.101865+00:00",
   "price_time_precision": "day",
   "as_of": null,
-  "fetch_status": "ok",
+  "fetch_status": "stale",
   "fetch_warning": "",
   "source_attempts": [
     {
@@ -23355,5 +23355,39 @@
   "last_success_at": "2026-12-04T08:47:20.291404+09:00",
   "valid_until": "2026-12-04T09:30:00+09:00",
   "market": "tse",
-  "market_state": "preopen"
+  "market_state": "preopen",
+  "fetch_error": "全市場・代替取得元の有効データなし",
+  "last_failure": {
+    "source_attempts": [
+      {
+        "source": "yfinance_retry",
+        "status": "ok",
+        "missing": 3689,
+        "retried": 0,
+        "recovered": 0,
+        "first_pass_seconds": 70.9,
+        "total_seconds": 70.9
+      },
+      {
+        "source": "yfinance_bulk",
+        "status": "partial",
+        "prices_fetched_at": "2026-12-04T00:01:32.564401+00:00",
+        "universe_count": 3689,
+        "quoted_count": 0,
+        "coverage": 0.0,
+        "session_date": "2026-12-04"
+      },
+      {
+        "source": "kabutan_mobile",
+        "status": "error",
+        "error": "株探の市場日が古い: expected=2026-12-04, actual=2026-12-03, page=1",
+        "url": "https://s.kabutan.jp/warnings/price_increase/"
+      },
+      {
+        "source": "kabutan",
+        "status": "skipped",
+        "error": "日時未検証の旧PCパーサーはランキングに採用しません"
+      }
+    ]
+  }
 }
