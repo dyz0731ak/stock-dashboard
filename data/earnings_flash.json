@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T15:17:01.866642+09:00",
+  "updated_at": "2026-12-10T15:32:31.320378+09:00",
   "article_date": "2026-12-10",
   "checked_date": "2026-12-10",
   "sources": [
@@ -7,11 +7,46 @@
   ],
   "source": "TDnet 適時開示（XBRL / PDF）",
   "source_counts": {
-    "tdnet_candidates": 12,
-    "selected": 5,
-    "document_failures": 2
+    "tdnet_candidates": 45,
+    "selected": 24,
+    "document_failures": 7
   },
   "source_failures": [
+    {
+      "code": "1758",
+      "url": "https://www.release.tdnet.info/inbs/140120261210594178.pdf",
+      "errors": [
+        "未対応の原資料形式：数値・比較を確認できず選定から除外"
+      ]
+    },
+    {
+      "code": "215A",
+      "url": "https://www.release.tdnet.info/inbs/140120261210594444.pdf",
+      "errors": [
+        "未対応の原資料形式：数値・比較を確認できず選定から除外"
+      ]
+    },
+    {
+      "code": "2375",
+      "url": "https://www.release.tdnet.info/inbs/140120261209594137.pdf",
+      "errors": [
+        "未対応の原資料形式：数値・比較を確認できず選定から除外"
+      ]
+    },
+    {
+      "code": "6619",
+      "url": "https://www.release.tdnet.info/inbs/140120261210594241.pdf",
+      "errors": [
+        "未対応の原資料形式：数値・比較を確認できず選定から除外"
+      ]
+    },
+    {
+      "code": "6966",
+      "url": "https://www.release.tdnet.info/inbs/140120261210594244.pdf",
+      "errors": [
+        "未対応の原資料形式：数値・比較を確認できず選定から除外"
+      ]
+    },
     {
       "code": "4026",
       "url": "https://www.release.tdnet.info/inbs/140120261209593931.pdf",
@@ -29,54 +64,805 @@
   ],
   "highlights": [
     {
-      "code": "6577",
-      "name": "ベストワンドット",
-      "title": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
-      "time": "12:30",
+      "code": "1758",
+      "name": "太洋基礎",
+      "title": "2027年1月期第3四半期決算短信〔日本基準〕(非連結)",
+      "time": "15:30",
       "published_date": "2026-12-10",
-      "document_url": "https://www.release.tdnet.info/inbs/140120261129588183.pdf",
-      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261129588183.zip",
-      "narrative": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261210594175.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261210594175.zip",
+      "narrative": "2027年1月期第3四半期決算短信〔日本基準〕(非連結)",
       "key_numbers": [
         {
-          "label": "第1四半期累計 営業利益",
-          "value": "-1,900万円",
-          "comparison": "-400万円 → -1,900万円（前年同期比）"
+          "label": "第3四半期累計 営業利益",
+          "value": "9.33億円",
+          "comparison": "4.11億円 → 9.33億円（前年同期比）"
         },
         {
-          "label": "第1四半期累計 経常利益",
-          "value": "-2,100万円",
-          "comparison": "-600万円 → -2,100万円（前年同期比）"
+          "label": "第3四半期累計 純利益",
+          "value": "7.21億円",
+          "comparison": "3.23億円 → 7.21億円（前年同期比）"
         },
         {
-          "label": "第1四半期累計 純利益",
-          "value": "-2,200万円",
-          "comparison": "-800万円 → -2,200万円（前年同期比）"
+          "label": "第3四半期累計 経常利益",
+          "value": "9.93億円",
+          "comparison": "4.63億円 → 9.93億円（前年同期比）"
         },
         {
-          "label": "第1四半期累計 売上高",
-          "value": "4.17億円",
-          "comparison": "4.89億円 → 4.17億円（前年同期比）"
+          "label": "第3四半期累計 売上高",
+          "value": "110.19億円",
+          "comparison": "105.6億円 → 110.19億円（前年同期比）"
         }
       ],
       "comparisons": [
         {
           "label": "営業利益",
-          "current": -19000000.0,
-          "previous": -4000000.0,
-          "pct": -375.0,
+          "current": 933000000.0,
+          "previous": 411000000.0,
+          "pct": 127.01,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": false,
+          "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+          "fact": "OperatingIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "純利益",
+          "current": 721000000.0,
+          "previous": 323000000.0,
+          "pct": 123.22,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": false,
+          "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+          "fact": "NetIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "経常利益",
+          "current": 993000000.0,
+          "previous": 463000000.0,
+          "pct": 114.47,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": false,
+          "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+          "fact": "OrdinaryIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "売上高",
+          "current": 11019000000.0,
+          "previous": 10560000000.0,
+          "pct": 4.35,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": false,
+          "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+          "fact": "NetSales",
+          "unit": "百万円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "営業利益",
+          "value": "大幅増益 +127.0%",
+          "direction": "up"
+        },
+        {
+          "label": "純利益",
+          "value": "大幅増益 +123.2%",
+          "direction": "up"
+        },
+        {
+          "label": "経常利益",
+          "value": "大幅増益 +114.5%",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "positive",
+      "impact_label": "大幅増益 +127.0%",
+      "impact_summary": "第3四半期累計営業利益が大幅増益 +127.0%（前年同期比）。第3四半期累計純利益が大幅増益 +123.2%（前年同期比）。第3四半期累計経常利益が大幅増益 +114.5%（前年同期比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261210594175.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/10 15:30発表",
+      "published_time": "15:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261210594175.pdf",
+          "title": "2027年1月期第3四半期決算短信〔日本基準〕(非連結)",
+          "time": "15:30"
+        }
+      ],
+      "company_summary": "下水道や電力線など特殊土木が主力",
+      "company_summary_source": "https://s.kabutan.jp/stocks/1758/"
+    },
+    {
+      "code": "2294",
+      "name": "柿安本店",
+      "title": "2027年4月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "published_date": "2026-12-10",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261209593972.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209593972.zip",
+      "narrative": "2027年4月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
+      "key_numbers": [
+        {
+          "label": "第2四半期累計 純利益",
+          "value": "-3,400万円",
+          "comparison": "1.76億円 → -3,400万円（前年同期比）"
+        },
+        {
+          "label": "第2四半期累計 営業利益",
+          "value": "2,400万円",
+          "comparison": "3.24億円 → 2,400万円（前年同期比）"
+        },
+        {
+          "label": "第2四半期累計 経常利益",
+          "value": "6,100万円",
+          "comparison": "3.44億円 → 6,100万円（前年同期比）"
+        },
+        {
+          "label": "第2四半期累計 売上高",
+          "value": "166.76億円",
+          "comparison": "170.47億円 → 166.76億円（前年同期比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "純利益",
+          "current": -34000000.0,
+          "previous": 176000000.0,
+          "pct": -119.32,
+          "basis": "前年同期比",
+          "period": "第2四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ2Duration_ConsolidatedMember_ResultMember",
+          "fact": "ProfitAttributableToOwnersOfParent",
+          "unit": "百万円"
+        },
+        {
+          "label": "営業利益",
+          "current": 24000000.0,
+          "previous": 324000000.0,
+          "pct": -92.59,
+          "basis": "前年同期比",
+          "period": "第2四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ2Duration_ConsolidatedMember_ResultMember",
+          "fact": "OperatingIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "経常利益",
+          "current": 61000000.0,
+          "previous": 344000000.0,
+          "pct": -82.27,
+          "basis": "前年同期比",
+          "period": "第2四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ2Duration_ConsolidatedMember_ResultMember",
+          "fact": "OrdinaryIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "売上高",
+          "current": 16676000000.0,
+          "previous": 17047000000.0,
+          "pct": -2.18,
+          "basis": "前年同期比",
+          "period": "第2四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ2Duration_ConsolidatedMember_ResultMember",
+          "fact": "NetSales",
+          "unit": "百万円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "純利益",
+          "value": "赤字転落",
+          "direction": "down"
+        },
+        {
+          "label": "営業利益",
+          "value": "大幅減益 -92.6%",
+          "direction": "down"
+        },
+        {
+          "label": "経常利益",
+          "value": "大幅減益 -82.3%",
+          "direction": "down"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "negative",
+      "impact_label": "赤字転落",
+      "impact_summary": "第2四半期累計純利益が赤字転落（前年同期比）。第2四半期累計営業利益が大幅減益 -92.6%（前年同期比）。第2四半期累計経常利益が大幅減益 -82.3%（前年同期比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593972.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/10 15:30発表",
+      "published_time": "15:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261209593972.pdf",
+          "title": "2027年4月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
+          "time": "15:30"
+        }
+      ],
+      "company_summary": "精肉店老舗。精肉、和菓子、総菜を百貨店に展開",
+      "company_summary_source": "https://s.kabutan.jp/stocks/2294/"
+    },
+    {
+      "code": "2375",
+      "name": "ギグワークス",
+      "title": "2026年10月期決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "published_date": "2026-12-10",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261209594159.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209594159.zip",
+      "narrative": "2026年10月期決算短信〔日本基準〕(連結)",
+      "key_numbers": [
+        {
+          "label": "通期 経常利益",
+          "value": "2.01億円",
+          "comparison": "500万円 → 2.01億円（前年同期比）"
+        },
+        {
+          "label": "通期 営業利益",
+          "value": "4.08億円",
+          "comparison": "1,500万円 → 4.08億円（前年同期比）"
+        },
+        {
+          "label": "通期 純利益",
+          "value": "1.82億円",
+          "comparison": "2.72億円 → 1.82億円（前年同期比）"
+        },
+        {
+          "label": "通期 売上高",
+          "value": "231.17億円",
+          "comparison": "222.61億円 → 231.17億円（前年同期比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "経常利益",
+          "current": 201000000.0,
+          "previous": 5000000.0,
+          "pct": 3920.0,
+          "basis": "前年同期比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+          "fact": "OrdinaryIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "営業利益",
+          "current": 408000000.0,
+          "previous": 15000000.0,
+          "pct": 2620.0,
+          "basis": "前年同期比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+          "fact": "OperatingIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "純利益",
+          "current": 182000000.0,
+          "previous": 272000000.0,
+          "pct": -33.09,
+          "basis": "前年同期比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+          "fact": "ProfitAttributableToOwnersOfParent",
+          "unit": "百万円"
+        },
+        {
+          "label": "売上高",
+          "current": 23117000000.0,
+          "previous": 22261000000.0,
+          "pct": 3.85,
+          "basis": "前年同期比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+          "fact": "NetSales",
+          "unit": "百万円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "経常利益",
+          "value": "大幅増益 +3920.0%",
+          "direction": "up"
+        },
+        {
+          "label": "営業利益",
+          "value": "大幅増益 +2620.0%",
+          "direction": "up"
+        },
+        {
+          "label": "純利益",
+          "value": "大幅減益 -33.1%",
+          "direction": "down"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "positive",
+      "impact_label": "大幅増益 +3920.0%",
+      "impact_summary": "通期経常利益が大幅増益 +3920.0%（前年同期比）。通期営業利益が大幅増益 +2620.0%（前年同期比）。通期純利益が大幅減益 -33.1%（前年同期比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261209594159.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/10 15:30発表",
+      "published_time": "15:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261209594159.pdf",
+          "title": "2026年10月期決算短信〔日本基準〕(連結)",
+          "time": "15:30"
+        }
+      ],
+      "company_summary": "IT支援サービス展開",
+      "company_summary_source": "https://s.kabutan.jp/stocks/2375/"
+    },
+    {
+      "code": "2776",
+      "name": "新都ホールディングス",
+      "title": "2027年1月期 第3四半期特別損失の計上及び通期業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "published_date": "2026-12-10",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261210594203.pdf",
+      "xbrl_url": "",
+      "narrative": "2027年1月期 第3四半期特別損失の計上及び通期業績予想の修正に関するお知らせ / 2027年1月期第3四半期決算短信〔日本基準〕(連結)",
+      "key_numbers": [
+        {
+          "label": "第3四半期累計 純利益",
+          "value": "-2.75億円",
+          "comparison": "1,000万円 → -2.75億円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 売上高",
+          "value": "472.63億円",
+          "comparison": "165.66億円 → 472.63億円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 営業利益",
+          "value": "4.86億円",
+          "comparison": "2.93億円 → 4.86億円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 経常利益",
+          "value": "3.77億円",
+          "comparison": "2.47億円 → 3.77億円（前年同期比）"
+        },
+        {
+          "label": "会社予想 売上高",
+          "value": "550.6億円",
+          "comparison": "483.3億円 → 550.6億円（前回会社予想比）"
+        },
+        {
+          "label": "会社予想 営業利益",
+          "value": "7.84億円",
+          "comparison": "7.84億円 → 7.84億円（前回会社予想比）"
+        },
+        {
+          "label": "会社予想 経常利益",
+          "value": "7.15億円",
+          "comparison": "7.15億円 → 7.15億円（前回会社予想比）"
+        },
+        {
+          "label": "会社予想 純利益",
+          "value": "-2.2億円",
+          "comparison": "2.02億円 → -2.2億円（前回会社予想比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "売上高",
+          "current": 55060000000.0,
+          "previous": 48330000000.0,
+          "pct": 13.93,
+          "basis": "前回会社予想比",
+          "period": "会社予想",
+          "unit": "百万円",
+          "source_format": "PDF"
+        },
+        {
+          "label": "営業利益",
+          "current": 784000000.0,
+          "previous": 784000000.0,
+          "pct": 0.0,
+          "basis": "前回会社予想比",
+          "period": "会社予想",
+          "unit": "百万円",
+          "source_format": "PDF"
+        },
+        {
+          "label": "経常利益",
+          "current": 715000000.0,
+          "previous": 715000000.0,
+          "pct": 0.0,
+          "basis": "前回会社予想比",
+          "period": "会社予想",
+          "unit": "百万円",
+          "source_format": "PDF"
+        },
+        {
+          "label": "純利益",
+          "current": -220000000.0,
+          "previous": 202000000.0,
+          "pct": -208.91,
+          "basis": "前回会社予想比",
+          "period": "会社予想",
+          "unit": "百万円",
+          "source_format": "PDF"
+        }
+      ],
+      "chips": [
+        {
+          "label": "純利益",
+          "value": "赤字転落",
+          "direction": "down"
+        },
+        {
+          "label": "営業利益",
+          "value": "大幅増益 +65.9%",
+          "direction": "up"
+        },
+        {
+          "label": "経常利益",
+          "value": "大幅増益 +52.6%",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "negative",
+      "impact_label": "赤字転落",
+      "impact_summary": "会社予想純利益が赤字転落（前回会社予想比）。第3四半期累計純利益が赤字転落（前年同期比）。第3四半期累計営業利益が大幅増益 +65.9%（前年同期比）。第3四半期累計経常利益が大幅増益 +52.6%（前年同期比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261210594203.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/10 15:30発表",
+      "published_time": "15:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261210594203.pdf",
+          "title": "2027年1月期 第3四半期特別損失の計上及び通期業績予想の修正に関するお知らせ",
+          "time": "15:30"
+        },
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261209593721.pdf",
+          "title": "2027年1月期第3四半期決算短信〔日本基準〕(連結)",
+          "time": "15:30"
+        }
+      ],
+      "company_summary": "アパレル卸から日中貿易転換",
+      "company_summary_source": "https://s.kabutan.jp/stocks/2776/"
+    },
+    {
+      "code": "3111",
+      "name": "オーミケンシ",
+      "title": "2027年3月期通期連結業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "published_date": "2026-12-10",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261210594410.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/091220261210594410.zip",
+      "narrative": "2027年3月期通期連結業績予想の修正に関するお知らせ",
+      "key_numbers": [
+        {
+          "label": "通期 純利益",
+          "value": "24.7億円",
+          "comparison": "2.1億円 → 24.7億円（前回会社予想比）"
+        },
+        {
+          "label": "通期 経常利益",
+          "value": "1.8億円",
+          "comparison": "1.1億円 → 1.8億円（前回会社予想比）"
+        },
+        {
+          "label": "通期 売上高",
+          "value": "31億円",
+          "comparison": "32億円 → 31億円（前回会社予想比）"
+        },
+        {
+          "label": "通期 営業利益",
+          "value": "2.8億円",
+          "comparison": "2.8億円 → 2.8億円（前回会社予想比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "純利益",
+          "current": 2470000000.0,
+          "previous": 210000000.0,
+          "pct": 1076.19,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "ProfitAttributableToOwnersOfParent",
+          "unit": "百万円"
+        },
+        {
+          "label": "経常利益",
+          "current": 180000000.0,
+          "previous": 110000000.0,
+          "pct": 63.64,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "OrdinaryIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "売上高",
+          "current": 3100000000.0,
+          "previous": 3200000000.0,
+          "pct": -3.12,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "NetSales",
+          "unit": "百万円"
+        },
+        {
+          "label": "営業利益",
+          "current": 280000000.0,
+          "previous": 280000000.0,
+          "pct": 0.0,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "OperatingIncome",
+          "unit": "百万円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "純利益",
+          "value": "上方修正 +1076.2%",
+          "direction": "up"
+        },
+        {
+          "label": "経常利益",
+          "value": "上方修正 +63.6%",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "positive",
+      "impact_label": "上方修正 +1076.2%",
+      "impact_summary": "通期純利益が上方修正 +1076.2%（前回会社予想比）。通期経常利益が上方修正 +63.6%（前回会社予想比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261210594410.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/10 15:30発表",
+      "published_time": "15:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "company_explanation": "売上高及び営業利益は、概ね前回発表予想通りです。経常利益は、主に2026年11月6日公表の「営業外収益及び法人税等調整額(損)の計上に関するお知らせ」に記載した受取配当金の計上等により、また親会社株主に帰属する当期純利益は、主に2026年11月6日及び2026年12月4日公表の「固定資産の譲渡及び特別利益の計上見込みに関するお知らせ」に記載した固定資産売却益の計上等により、それぞれ前回発表予想を上回る見込みです。 (注)上記の予想は、本資料の発表日現在において入手可能な情報に基づき作成したものであり、今後様々な要因により、実際の業績が予想値と異なる場合があります。",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261210594410.pdf",
+          "title": "2027年3月期通期連結業績予想の修正に関するお知らせ",
+          "time": "15:30"
+        }
+      ],
+      "company_summary": "祖業の紡績から撤退。セルロース、機能性レーヨンに強み",
+      "company_summary_source": "https://s.kabutan.jp/stocks/3111/"
+    },
+    {
+      "code": "3246",
+      "name": "コーセーアールイー",
+      "title": "2027年1月期 第3四半期決算短信[日本基準](連結)",
+      "time": "15:30",
+      "published_date": "2026-12-10",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261127587375.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261127587375.zip",
+      "narrative": "2027年1月期 第3四半期決算短信[日本基準](連結)",
+      "key_numbers": [
+        {
+          "label": "第3四半期累計 純利益",
+          "value": "-7,500万円",
+          "comparison": "-3,200万円 → -7,500万円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 経常利益",
+          "value": "-9,600万円",
+          "comparison": "-4,200万円 → -9,600万円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 営業利益",
+          "value": "-2.22億円",
+          "comparison": "-1.57億円 → -2.22億円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 売上高",
+          "value": "36.64億円",
+          "comparison": "38.58億円 → 36.64億円（前年同期比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "純利益",
+          "current": -75000000.0,
+          "previous": -32000000.0,
+          "pct": -134.38,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+          "fact": "ProfitAttributableToOwnersOfParent",
+          "unit": "百万円"
+        },
+        {
+          "label": "経常利益",
+          "current": -96000000.0,
+          "previous": -42000000.0,
+          "pct": -128.57,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+          "fact": "OrdinaryIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "営業利益",
+          "current": -222000000.0,
+          "previous": -157000000.0,
+          "pct": -41.4,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+          "fact": "OperatingIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "売上高",
+          "current": 3664000000.0,
+          "previous": 3858000000.0,
+          "pct": -5.03,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+          "fact": "NetSales",
+          "unit": "百万円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "純利益",
+          "value": "大幅減益",
+          "direction": "down"
+        },
+        {
+          "label": "経常利益",
+          "value": "大幅減益",
+          "direction": "down"
+        },
+        {
+          "label": "営業利益",
+          "value": "大幅減益",
+          "direction": "down"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "negative",
+      "impact_label": "大幅減益",
+      "impact_summary": "第3四半期累計純利益が大幅減益（前年同期比）。第3四半期累計経常利益が大幅減益（前年同期比）。第3四半期累計営業利益が大幅減益（前年同期比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261127587375.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/10 15:30発表",
+      "published_time": "15:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261127587375.pdf",
+          "title": "2027年1月期 第3四半期決算短信[日本基準](連結)",
+          "time": "15:30"
+        }
+      ],
+      "company_summary": "福岡市地盤マンション開発・分譲",
+      "company_summary_source": "https://s.kabutan.jp/stocks/3246/"
+    },
+    {
+      "code": "4422",
+      "name": "VALUENEX",
+      "title": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "published_date": "2026-12-10",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261209593598.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209593598.zip",
+      "narrative": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
+      "key_numbers": [
+        {
+          "label": "第1四半期累計 営業利益",
+          "value": "-2,000万円",
+          "comparison": "-100万円 → -2,000万円（前年同期比）"
+        },
+        {
+          "label": "第1四半期累計 売上高",
+          "value": "1.62億円",
+          "comparison": "1.83億円 → 1.62億円（前年同期比）"
+        },
+        {
+          "label": "第1四半期累計 経常利益",
+          "value": "-2,100万円",
+          "comparison": "0万円 → -2,100万円（前年同期比）"
+        },
+        {
+          "label": "第1四半期累計 純利益",
+          "value": "-2,100万円",
+          "comparison": "0万円 → -2,100万円（前年同期比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "営業利益",
+          "current": -20000000.0,
+          "previous": -1000000.0,
+          "pct": -1900.0,
           "basis": "前年同期比",
           "period": "第1四半期累計",
           "consolidated": true,
           "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
           "fact": "OperatingIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "売上高",
+          "current": 162000000.0,
+          "previous": 183000000.0,
+          "pct": -11.48,
+          "basis": "前年同期比",
+          "period": "第1四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
+          "fact": "NetSales",
           "unit": "百万円"
         },
         {
           "label": "経常利益",
           "current": -21000000.0,
-          "previous": -6000000.0,
-          "pct": -250.0,
+          "previous": 0.0,
+          "pct": null,
           "basis": "前年同期比",
           "period": "第1四半期累計",
           "consolidated": true,
@@ -86,42 +872,20 @@
         },
         {
           "label": "純利益",
-          "current": -22000000.0,
-          "previous": -8000000.0,
-          "pct": -175.0,
+          "current": -21000000.0,
+          "previous": 0.0,
+          "pct": null,
           "basis": "前年同期比",
           "period": "第1四半期累計",
           "consolidated": true,
           "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
           "fact": "ProfitAttributableToOwnersOfParent",
           "unit": "百万円"
-        },
-        {
-          "label": "売上高",
-          "current": 417000000.0,
-          "previous": 489000000.0,
-          "pct": -14.72,
-          "basis": "前年同期比",
-          "period": "第1四半期累計",
-          "consolidated": true,
-          "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
-          "fact": "NetSales",
-          "unit": "百万円"
         }
       ],
       "chips": [
         {
           "label": "営業利益",
-          "value": "大幅減益",
-          "direction": "down"
-        },
-        {
-          "label": "経常利益",
-          "value": "大幅減益",
-          "direction": "down"
-        },
-        {
-          "label": "純利益",
           "value": "大幅減益",
           "direction": "down"
         }
@@ -129,428 +893,458 @@
       "impact_score": 95,
       "impact_zone": "negative",
       "impact_label": "大幅減益",
-      "impact_summary": "第1四半期累計営業利益が大幅減益（前年同期比）。第1四半期累計経常利益が大幅減益（前年同期比）。第1四半期累計純利益が大幅減益（前年同期比）。",
+      "impact_summary": "第1四半期累計営業利益が大幅減益（前年同期比）。",
       "category": "重要開示",
-      "url": "https://www.release.tdnet.info/inbs/140120261129588183.pdf",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593598.pdf",
       "sources": [
         "TDnet"
       ],
       "primary_source": "TDnet",
-      "published_label": "12/10 12:30発表",
-      "published_time": "12:30",
+      "published_label": "12/10 15:30発表",
+      "published_time": "15:30",
       "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
       "documents": [
         {
-          "url": "https://www.release.tdnet.info/inbs/140120261129588183.pdf",
+          "url": "https://www.release.tdnet.info/inbs/140120261209593598.pdf",
           "title": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
-          "time": "12:30"
+          "time": "15:30"
         }
       ],
-      "company_summary": "クルーズ旅行予約サイト「ベストワンクルーズ」運営",
-      "company_summary_source": "https://s.kabutan.jp/stocks/6577/"
+      "company_summary": "独自に開発したビッグデータの解析ツール提供",
+      "company_summary_source": "https://s.kabutan.jp/stocks/4422/"
     },
     {
-      "code": "6535",
-      "name": "アイモバイル",
-      "title": "2026年7月期第1四半期決算短信〔日本基準〕(連結)",
-      "time": "12:00",
+      "code": "657A",
+      "name": "HiJoJo Partners",
+      "title": "2026年10月期決算短信〔日本基準〕(連結)",
+      "time": "15:30",
       "published_date": "2026-12-10",
-      "document_url": "https://www.release.tdnet.info/inbs/140120261207592571.pdf",
-      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261207592571.zip",
-      "narrative": "2026年7月期第1四半期決算短信〔日本基準〕(連結)",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261207592857.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261207592857.zip",
+      "narrative": "2026年10月期決算短信〔日本基準〕(連結)",
       "key_numbers": [
         {
-          "label": "第1四半期累計 営業利益",
-          "value": "22.86億円",
-          "comparison": "800万円 → 22.86億円（前年同期比）"
-        },
-        {
-          "label": "第1四半期累計 経常利益",
-          "value": "23.41億円",
-          "comparison": "4,300万円 → 23.41億円（前年同期比）"
-        },
-        {
-          "label": "第1四半期累計 純利益",
-          "value": "15.93億円",
-          "comparison": "4,200万円 → 15.93億円（前年同期比）"
-        },
-        {
-          "label": "第1四半期累計 売上高",
-          "value": "65.45億円",
-          "comparison": "101.46億円 → 65.45億円（前年同期比）"
-        }
-      ],
-      "comparisons": [
-        {
-          "label": "営業利益",
-          "current": 2286000000.0,
-          "previous": 8000000.0,
-          "pct": 28475.0,
-          "basis": "前年同期比",
-          "period": "第1四半期累計",
-          "consolidated": true,
-          "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
-          "fact": "OperatingIncome",
-          "unit": "百万円"
-        },
-        {
-          "label": "経常利益",
-          "current": 2341000000.0,
-          "previous": 43000000.0,
-          "pct": 5344.19,
-          "basis": "前年同期比",
-          "period": "第1四半期累計",
-          "consolidated": true,
-          "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
-          "fact": "OrdinaryIncome",
-          "unit": "百万円"
-        },
-        {
-          "label": "純利益",
-          "current": 1593000000.0,
-          "previous": 42000000.0,
-          "pct": 3692.86,
-          "basis": "前年同期比",
-          "period": "第1四半期累計",
-          "consolidated": true,
-          "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
-          "fact": "ProfitAttributableToOwnersOfParent",
-          "unit": "百万円"
-        },
-        {
-          "label": "売上高",
-          "current": 6545000000.0,
-          "previous": 10146000000.0,
-          "pct": -35.49,
-          "basis": "前年同期比",
-          "period": "第1四半期累計",
-          "consolidated": true,
-          "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
-          "fact": "NetSales",
-          "unit": "百万円"
-        }
-      ],
-      "chips": [
-        {
-          "label": "営業利益",
-          "value": "大幅増益 +28475.0%",
-          "direction": "up"
-        },
-        {
-          "label": "経常利益",
-          "value": "大幅増益 +5344.2%",
-          "direction": "up"
-        },
-        {
-          "label": "純利益",
-          "value": "大幅増益 +3692.9%",
-          "direction": "up"
-        }
-      ],
-      "impact_score": 95,
-      "impact_zone": "positive",
-      "impact_label": "大幅増益 +28475.0%",
-      "impact_summary": "第1四半期累計営業利益が大幅増益 +28475.0%（前年同期比）。第1四半期累計経常利益が大幅増益 +5344.2%（前年同期比）。第1四半期累計純利益が大幅増益 +3692.9%（前年同期比）。",
-      "category": "重要開示",
-      "url": "https://www.release.tdnet.info/inbs/140120261207592571.pdf",
-      "sources": [
-        "TDnet"
-      ],
-      "primary_source": "TDnet",
-      "published_label": "12/10 12:00発表",
-      "published_time": "12:00",
-      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
-      "documents": [
-        {
-          "url": "https://www.release.tdnet.info/inbs/140120261207592571.pdf",
-          "title": "2026年7月期第1四半期決算短信〔日本基準〕(連結)",
-          "time": "12:00"
-        }
-      ],
-      "company_summary": "インターネット広告サービス事業",
-      "company_summary_source": "https://s.kabutan.jp/stocks/6535/"
-    },
-    {
-      "code": "2198",
-      "name": "アイ・ケイ・ケイHD",
-      "title": "2026年10月期通期の連結業績予想と実績値との差異に関するお知らせ",
-      "time": "15:00",
-      "published_date": "2026-12-10",
-      "document_url": "https://www.release.tdnet.info/inbs/140120261208593330.pdf",
-      "xbrl_url": "",
-      "narrative": "2026年10月期通期の連結業績予想と実績値との差異に関するお知らせ / 2026年10月期 決算短信〔日本基準〕(連結)",
-      "key_numbers": [
-        {
-          "label": "通期 純利益",
-          "value": "13.09億円",
-          "comparison": "19.63億円 → 13.09億円（前年同期比）"
-        },
-        {
-          "label": "通期 売上高",
-          "value": "240.4億円",
-          "comparison": "224.55億円 → 240.4億円（前年同期比）"
+          "label": "通期 営業利益",
+          "value": "17.86億円",
+          "comparison": "6.74億円 → 17.86億円（前年同期比）"
         },
         {
           "label": "通期 経常利益",
-          "value": "19.78億円",
-          "comparison": "18.9億円 → 19.78億円（前年同期比）"
+          "value": "17.98億円",
+          "comparison": "6.86億円 → 17.98億円（前年同期比）"
         },
         {
-          "label": "通期 営業利益",
-          "value": "18.19億円",
-          "comparison": "18.2億円 → 18.19億円（前年同期比）"
+          "label": "通期 純利益",
+          "value": "12.95億円",
+          "comparison": "5.13億円 → 12.95億円（前年同期比）"
         },
         {
-          "label": "実績 売上高",
-          "value": "20.25億円",
-          "comparison": "228.5億円 → 20.25億円（会社予想との差異）"
-        },
-        {
-          "label": "実績 営業利益",
-          "value": "1,200万円",
-          "comparison": "12億円 → 1,200万円（会社予想との差異）"
-        },
-        {
-          "label": "実績 経常利益",
-          "value": "1,100万円",
-          "comparison": "11.75億円 → 1,100万円（会社予想との差異）"
-        },
-        {
-          "label": "実績 純利益",
-          "value": "20.26億円",
-          "comparison": "7.2億円 → 20.26億円（会社予想との差異）"
+          "label": "通期 売上高",
+          "value": "34.47億円",
+          "comparison": "17.58億円 → 34.47億円（前年同期比）"
         }
       ],
       "comparisons": [
         {
-          "label": "売上高",
-          "current": 2025000000.0,
-          "previous": 22850000000.0,
-          "pct": -91.14,
-          "basis": "会社予想との差異",
-          "period": "実績",
-          "unit": "百万円",
-          "source_format": "PDF"
-        },
-        {
           "label": "営業利益",
-          "current": 12000000.0,
-          "previous": 1200000000.0,
-          "pct": -99.0,
-          "basis": "会社予想との差異",
-          "period": "実績",
-          "unit": "百万円",
-          "source_format": "PDF"
-        },
-        {
-          "label": "経常利益",
-          "current": 11000000.0,
-          "previous": 1175000000.0,
-          "pct": -99.06,
-          "basis": "会社予想との差異",
-          "period": "実績",
-          "unit": "百万円",
-          "source_format": "PDF"
-        },
-        {
-          "label": "純利益",
-          "current": 2026000000.0,
-          "previous": 720000000.0,
-          "pct": 181.39,
-          "basis": "会社予想との差異",
-          "period": "実績",
-          "unit": "百万円",
-          "source_format": "PDF"
-        }
-      ],
-      "chips": [
-        {
-          "label": "営業利益",
-          "value": "予想未達 -99.0%",
-          "direction": "down"
-        },
-        {
-          "label": "経常利益",
-          "value": "予想未達 -99.1%",
-          "direction": "down"
-        },
-        {
-          "label": "純利益",
-          "value": "予想超過 +181.4%",
-          "direction": "up"
-        },
-        {
-          "label": "純利益",
-          "value": "大幅減益 -33.3%",
-          "direction": "down"
-        }
-      ],
-      "impact_score": 90,
-      "impact_zone": "negative",
-      "impact_label": "予想未達 -99.0%",
-      "impact_summary": "実績営業利益が予想未達 -99.0%（会社予想との差異）。実績経常利益が予想未達 -99.1%（会社予想との差異）。実績純利益が予想超過 +181.4%（会社予想との差異）。通期純利益が大幅減益 -33.3%（前年同期比）。",
-      "category": "重要開示",
-      "url": "https://www.release.tdnet.info/inbs/140120261208593330.pdf",
-      "sources": [
-        "TDnet"
-      ],
-      "primary_source": "TDnet",
-      "published_label": "12/10 15:00発表",
-      "published_time": "15:00",
-      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
-      "documents": [
-        {
-          "url": "https://www.release.tdnet.info/inbs/140120261208593330.pdf",
-          "title": "2026年10月期通期の連結業績予想と実績値との差異に関するお知らせ",
-          "time": "15:00"
-        },
-        {
-          "url": "https://www.release.tdnet.info/inbs/140120261127587796.pdf",
-          "title": "2026年10月期 決算短信〔日本基準〕(連結)",
-          "time": "15:00"
-        }
-      ],
-      "company_summary": "地方都市中心にゲストハウスウエディング企画・展開",
-      "company_summary_source": "https://s.kabutan.jp/stocks/2198/"
-    },
-    {
-      "code": "3953",
-      "name": "大村紙業",
-      "title": "配当予想の修正(記念配当)に関するお知らせ",
-      "time": "11:30",
-      "published_date": "2026-12-10",
-      "document_url": "https://www.release.tdnet.info/inbs/140120261209594075.pdf",
-      "xbrl_url": "https://www.release.tdnet.info/inbs/091220261209594075.zip",
-      "narrative": "配当予想の修正(記念配当)に関するお知らせ",
-      "key_numbers": [
-        {
-          "label": "通期 1株配当",
-          "value": "50円",
-          "comparison": "30円 → 50円（前回会社予想比）"
-        }
-      ],
-      "comparisons": [
-        {
-          "label": "1株配当",
-          "current": 50.0,
-          "previous": 30.0,
-          "pct": 66.67,
-          "basis": "前回会社予想比",
+          "current": 1786000000.0,
+          "previous": 674000000.0,
+          "pct": 164.99,
+          "basis": "前年同期比",
           "period": "通期",
           "consolidated": false,
-          "context": "CurrentYearDuration_AnnualMember_NonConsolidatedMember_CurrentMember_ForecastMember",
-          "fact": "DividendPerShare",
-          "unit": "円"
-        }
-      ],
-      "chips": [
-        {
-          "label": "1株配当",
-          "value": "増配 +66.7%",
-          "direction": "up"
-        }
-      ],
-      "impact_score": 90,
-      "impact_zone": "positive",
-      "impact_label": "増配 +66.7%",
-      "impact_summary": "通期1株配当が増配 +66.7%（前回会社予想比）。",
-      "category": "重要開示",
-      "url": "https://www.release.tdnet.info/inbs/140120261209594075.pdf",
-      "sources": [
-        "TDnet"
-      ],
-      "primary_source": "TDnet",
-      "published_label": "12/10 11:30発表",
-      "published_time": "11:30",
-      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
-      "company_explanation": "当社は、2022年4月に東京証券取引所の市場区分の見直しにより、東京証券取引所JASDAQ(スタンダード)からスタンダード市場に移行してからちょうど5年が経ちます。 つきましては、株主の皆様へ感謝の意を表すとともに、2027年3月期の期末配当において1株当たり20円の記念配当を実施する予定です。 これにより、2027年3月期の期末配当予想を前回予想に対して0.002万円増配の1株当たり50円とする予定です。 なお、本件は、2027年6月下旬開催予定の第63期定時株主総会におきまして付議する予定であります。",
-      "documents": [
-        {
-          "url": "https://www.release.tdnet.info/inbs/140120261209594075.pdf",
-          "title": "配当予想の修正(記念配当)に関するお知らせ",
-          "time": "11:30"
-        }
-      ],
-      "company_summary": "段ボール製品を製造。段ボールケース主体",
-      "company_summary_source": "https://s.kabutan.jp/stocks/3953/"
-    },
-    {
-      "code": "2929",
-      "name": "ファーマフーズ",
-      "title": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
-      "time": "13:30",
-      "published_date": "2026-12-10",
-      "document_url": "https://www.release.tdnet.info/inbs/140120261209594079.pdf",
-      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209594079.zip",
-      "narrative": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
-      "key_numbers": [
-        {
-          "label": "第1四半期累計 純利益",
-          "value": "-26.4億円",
-          "comparison": "-18.91億円 → -26.4億円（前年同期比）"
-        },
-        {
-          "label": "第1四半期累計 営業利益",
-          "value": "-32.25億円",
-          "comparison": "-25.11億円 → -32.25億円（前年同期比）"
-        },
-        {
-          "label": "第1四半期累計 経常利益",
-          "value": "-32.49億円",
-          "comparison": "-26.44億円 → -32.49億円（前年同期比）"
-        },
-        {
-          "label": "第1四半期累計 売上高",
-          "value": "147.16億円",
-          "comparison": "157.12億円 → 147.16億円（前年同期比）"
-        }
-      ],
-      "comparisons": [
-        {
-          "label": "純利益",
-          "current": -2640000000.0,
-          "previous": -1891000000.0,
-          "pct": -39.61,
-          "basis": "前年同期比",
-          "period": "第1四半期累計",
-          "consolidated": true,
-          "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
-          "fact": "ProfitAttributableToOwnersOfParent",
-          "unit": "百万円"
-        },
-        {
-          "label": "営業利益",
-          "current": -3225000000.0,
-          "previous": -2511000000.0,
-          "pct": -28.43,
-          "basis": "前年同期比",
-          "period": "第1四半期累計",
-          "consolidated": true,
-          "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
+          "context": "CurrentYearDuration_NonConsolidatedMember_ResultMember",
           "fact": "OperatingIncome",
           "unit": "百万円"
         },
         {
           "label": "経常利益",
-          "current": -3249000000.0,
-          "previous": -2644000000.0,
-          "pct": -22.88,
+          "current": 1798000000.0,
+          "previous": 686000000.0,
+          "pct": 162.1,
           "basis": "前年同期比",
-          "period": "第1四半期累計",
+          "period": "通期",
+          "consolidated": false,
+          "context": "CurrentYearDuration_NonConsolidatedMember_ResultMember",
+          "fact": "OrdinaryIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "純利益",
+          "current": 1295000000.0,
+          "previous": 513000000.0,
+          "pct": 152.44,
+          "basis": "前年同期比",
+          "period": "通期",
+          "consolidated": false,
+          "context": "CurrentYearDuration_NonConsolidatedMember_ResultMember",
+          "fact": "NetIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "売上高",
+          "current": 3447000000.0,
+          "previous": 1758000000.0,
+          "pct": 96.08,
+          "basis": "前年同期比",
+          "period": "通期",
+          "consolidated": false,
+          "context": "CurrentYearDuration_NonConsolidatedMember_ResultMember",
+          "fact": "NetSales",
+          "unit": "百万円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "営業利益",
+          "value": "大幅増益 +165.0%",
+          "direction": "up"
+        },
+        {
+          "label": "経常利益",
+          "value": "大幅増益 +162.1%",
+          "direction": "up"
+        },
+        {
+          "label": "純利益",
+          "value": "大幅増益 +152.4%",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "positive",
+      "impact_label": "大幅増益 +165.0%",
+      "impact_summary": "通期営業利益が大幅増益 +165.0%（前年同期比）。通期経常利益が大幅増益 +162.1%（前年同期比）。通期純利益が大幅増益 +152.4%（前年同期比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261207592857.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/10 15:30発表",
+      "published_time": "15:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261207592857.pdf",
+          "title": "2026年10月期決算短信〔日本基準〕(連結)",
+          "time": "15:30"
+        }
+      ],
+      "company_summary": "スタートアップ企業への投資や組入れファンドの販売を手掛ける",
+      "company_summary_source": "https://s.kabutan.jp/stocks/657A/"
+    },
+    {
+      "code": "6596",
+      "name": "筑波精工",
+      "title": "通期の業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "published_date": "2026-12-10",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261209593636.pdf",
+      "xbrl_url": "",
+      "narrative": "通期の業績予想の修正に関するお知らせ",
+      "key_numbers": [
+        {
+          "label": "会社予想 売上高",
+          "value": "4.24億円",
+          "comparison": "3.21億円 → 4.24億円（前回会社予想比）"
+        },
+        {
+          "label": "会社予想 営業利益",
+          "value": "9,200万円",
+          "comparison": "400万円 → 9,200万円（前回会社予想比）"
+        },
+        {
+          "label": "会社予想 経常利益",
+          "value": "9,100万円",
+          "comparison": "300万円 → 9,100万円（前回会社予想比）"
+        },
+        {
+          "label": "会社予想 純利益",
+          "value": "9,100万円",
+          "comparison": "200万円 → 9,100万円（前回会社予想比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "売上高",
+          "current": 424000000.0,
+          "previous": 321000000.0,
+          "pct": 32.09,
+          "basis": "前回会社予想比",
+          "period": "会社予想",
+          "unit": "百万円",
+          "source_format": "PDF"
+        },
+        {
+          "label": "営業利益",
+          "current": 92000000.0,
+          "previous": 4000000.0,
+          "pct": 2200.0,
+          "basis": "前回会社予想比",
+          "period": "会社予想",
+          "unit": "百万円",
+          "source_format": "PDF"
+        },
+        {
+          "label": "経常利益",
+          "current": 91000000.0,
+          "previous": 3000000.0,
+          "pct": 2933.33,
+          "basis": "前回会社予想比",
+          "period": "会社予想",
+          "unit": "百万円",
+          "source_format": "PDF"
+        },
+        {
+          "label": "純利益",
+          "current": 91000000.0,
+          "previous": 2000000.0,
+          "pct": 4450.0,
+          "basis": "前回会社予想比",
+          "period": "会社予想",
+          "unit": "百万円",
+          "source_format": "PDF"
+        }
+      ],
+      "chips": [
+        {
+          "label": "営業利益",
+          "value": "上方修正 +2200.0%",
+          "direction": "up"
+        },
+        {
+          "label": "経常利益",
+          "value": "上方修正 +2933.3%",
+          "direction": "up"
+        },
+        {
+          "label": "純利益",
+          "value": "上方修正 +4450.0%",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "positive",
+      "impact_label": "上方修正 +2200.0%",
+      "impact_summary": "会社予想営業利益が上方修正 +2200.0%（前回会社予想比）。会社予想経常利益が上方修正 +2933.3%（前回会社予想比）。会社予想純利益が上方修正 +4450.0%（前回会社予想比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261209593636.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/10 15:30発表",
+      "published_time": "15:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261209593636.pdf",
+          "title": "通期の業績予想の修正に関するお知らせ",
+          "time": "15:30"
+        }
+      ],
+      "company_summary": "",
+      "company_summary_source": "https://s.kabutan.jp/stocks/6596/"
+    },
+    {
+      "code": "6966",
+      "name": "三井ハイテック",
+      "title": "2027年1月期  第3四半期決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "published_date": "2026-12-10",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261209594055.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209594055.zip",
+      "narrative": "2027年1月期  第3四半期決算短信〔日本基準〕(連結)",
+      "key_numbers": [
+        {
+          "label": "第3四半期累計 営業利益",
+          "value": "188.98億円",
+          "comparison": "92.29億円 → 188.98億円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 純利益",
+          "value": "142.43億円",
+          "comparison": "74.12億円 → 142.43億円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 経常利益",
+          "value": "190.07億円",
+          "comparison": "103.63億円 → 190.07億円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 売上高",
+          "value": "2,005.25億円",
+          "comparison": "1,629.81億円 → 2,005.25億円（前年同期比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "営業利益",
+          "current": 18898000000.0,
+          "previous": 9229000000.0,
+          "pct": 104.77,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
           "consolidated": true,
-          "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
+          "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+          "fact": "OperatingIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "純利益",
+          "current": 14243000000.0,
+          "previous": 7412000000.0,
+          "pct": 92.16,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+          "fact": "ProfitAttributableToOwnersOfParent",
+          "unit": "百万円"
+        },
+        {
+          "label": "経常利益",
+          "current": 19007000000.0,
+          "previous": 10363000000.0,
+          "pct": 83.41,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
           "fact": "OrdinaryIncome",
           "unit": "百万円"
         },
         {
           "label": "売上高",
-          "current": 14716000000.0,
-          "previous": 15712000000.0,
-          "pct": -6.34,
+          "current": 200525000000.0,
+          "previous": 162981000000.0,
+          "pct": 23.04,
           "basis": "前年同期比",
-          "period": "第1四半期累計",
+          "period": "第3四半期累計",
           "consolidated": true,
-          "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
+          "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+          "fact": "NetSales",
+          "unit": "百万円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "営業利益",
+          "value": "大幅増益 +104.8%",
+          "direction": "up"
+        },
+        {
+          "label": "純利益",
+          "value": "大幅増益 +92.2%",
+          "direction": "up"
+        },
+        {
+          "label": "経常利益",
+          "value": "大幅増益 +83.4%",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "positive",
+      "impact_label": "大幅増益 +104.8%",
+      "impact_summary": "第3四半期累計営業利益が大幅増益 +104.8%（前年同期比）。第3四半期累計純利益が大幅増益 +92.2%（前年同期比）。第3四半期累計経常利益が大幅増益 +83.4%（前年同期比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261209594055.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/10 15:30発表",
+      "published_time": "15:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261209594055.pdf",
+          "title": "2027年1月期  第3四半期決算短信〔日本基準〕(連結)",
+          "time": "15:30"
+        }
+      ],
+      "company_summary": "ICリードフレームで首位級",
+      "company_summary_source": "https://s.kabutan.jp/stocks/6966/"
+    },
+    {
+      "code": "7196",
+      "name": "Casa",
+      "title": "2027年1月期 第3四半期決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "published_date": "2026-12-10",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261209594022.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209594022.zip",
+      "narrative": "2027年1月期 第3四半期決算短信〔日本基準〕(連結)",
+      "key_numbers": [
+        {
+          "label": "第3四半期累計 純利益",
+          "value": "1.04億円",
+          "comparison": "200万円 → 1.04億円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 経常利益",
+          "value": "2.34億円",
+          "comparison": "-1.24億円 → 2.34億円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 営業利益",
+          "value": "1.82億円",
+          "comparison": "-1.97億円 → 1.82億円（前年同期比）"
+        },
+        {
+          "label": "第3四半期累計 売上高",
+          "value": "103.19億円",
+          "comparison": "95.39億円 → 103.19億円（前年同期比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "純利益",
+          "current": 104000000.0,
+          "previous": 2000000.0,
+          "pct": 5100.0,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+          "fact": "ProfitAttributableToOwnersOfParent",
+          "unit": "百万円"
+        },
+        {
+          "label": "経常利益",
+          "current": 234000000.0,
+          "previous": -124000000.0,
+          "pct": 288.71,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+          "fact": "OrdinaryIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "営業利益",
+          "current": 182000000.0,
+          "previous": -197000000.0,
+          "pct": 192.39,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+          "fact": "OperatingIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "売上高",
+          "current": 10319000000.0,
+          "previous": 9539000000.0,
+          "pct": 8.18,
+          "basis": "前年同期比",
+          "period": "第3四半期累計",
+          "consolidated": true,
+          "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
           "fact": "NetSales",
           "unit": "百万円"
         }
@@ -558,35 +1352,166 @@
       "chips": [
         {
           "label": "純利益",
-          "value": "大幅減益",
-          "direction": "down"
+          "value": "大幅増益 +5100.0%",
+          "direction": "up"
+        },
+        {
+          "label": "経常利益",
+          "value": "黒字転換",
+          "direction": "up"
+        },
+        {
+          "label": "営業利益",
+          "value": "黒字転換",
+          "direction": "up"
         }
       ],
-      "impact_score": 85,
-      "impact_zone": "negative",
-      "impact_label": "大幅減益",
-      "impact_summary": "第1四半期累計純利益が大幅減益（前年同期比）。",
+      "impact_score": 95,
+      "impact_zone": "positive",
+      "impact_label": "大幅増益 +5100.0%",
+      "impact_summary": "第3四半期累計純利益が大幅増益 +5100.0%（前年同期比）。第3四半期累計経常利益が黒字転換（前年同期比）。第3四半期累計営業利益が黒字転換（前年同期比）。",
       "category": "重要開示",
-      "url": "https://www.release.tdnet.info/inbs/140120261209594079.pdf",
+      "url": "https://www.release.tdnet.info/inbs/140120261209594022.pdf",
       "sources": [
         "TDnet"
       ],
       "primary_source": "TDnet",
-      "published_label": "12/10 13:30発表",
-      "published_time": "13:30",
+      "published_label": "12/10 15:30発表",
+      "published_time": "15:30",
       "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
       "documents": [
         {
-          "url": "https://www.release.tdnet.info/inbs/140120261209594079.pdf",
-          "title": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
-          "time": "13:30"
+          "url": "https://www.release.tdnet.info/inbs/140120261209594022.pdf",
+          "title": "2027年1月期 第3四半期決算短信〔日本基準〕(連結)",
+          "time": "15:30"
         }
       ],
-      "company_summary": "機能性食品素材ギャバや葉酸卵サプリを主力に販売",
-      "company_summary_source": "https://s.kabutan.jp/stocks/2929/"
+      "company_summary": "家賃債務保証の大手。賃貸管理支援、養育費保証も",
+      "company_summary_source": "https://s.kabutan.jp/stocks/7196/"
+    },
+    {
+      "code": "7640",
+      "name": "トップカルチャ",
+      "title": "2026年10月期決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "published_date": "2026-12-10",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261209594043.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209594043.zip",
+      "narrative": "2026年10月期決算短信〔日本基準〕(連結)",
+      "key_numbers": [
+        {
+          "label": "通期 純利益",
+          "value": "15.78億円",
+          "comparison": "-7.31億円 → 15.78億円（前年同期比）"
+        },
+        {
+          "label": "通期 営業利益",
+          "value": "1.43億円",
+          "comparison": "-3.91億円 → 1.43億円（前年同期比）"
+        },
+        {
+          "label": "通期 経常利益",
+          "value": "1.03億円",
+          "comparison": "-4.76億円 → 1.03億円（前年同期比）"
+        },
+        {
+          "label": "通期 売上高",
+          "value": "196.3億円",
+          "comparison": "173.33億円 → 196.3億円（前年同期比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "純利益",
+          "current": 1578000000.0,
+          "previous": -731000000.0,
+          "pct": 315.87,
+          "basis": "前年同期比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+          "fact": "ProfitAttributableToOwnersOfParent",
+          "unit": "百万円"
+        },
+        {
+          "label": "営業利益",
+          "current": 143000000.0,
+          "previous": -391000000.0,
+          "pct": 136.57,
+          "basis": "前年同期比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+          "fact": "OperatingIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "経常利益",
+          "current": 103000000.0,
+          "previous": -476000000.0,
+          "pct": 121.64,
+          "basis": "前年同期比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+          "fact": "OrdinaryIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "売上高",
+          "current": 19630000000.0,
+          "previous": 17333000000.0,
+          "pct": 13.25,
+          "basis": "前年同期比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+          "fact": "NetSales",
+          "unit": "百万円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "純利益",
+          "value": "黒字転換",
+          "direction": "up"
+        },
+        {
+          "label": "営業利益",
+          "value": "黒字転換",
+          "direction": "up"
+        },
+        {
+          "label": "経常利益",
+          "value": "黒字転換",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "positive",
+      "impact_label": "黒字転換",
+      "impact_summary": "通期純利益が黒字転換（前年同期比）。通期営業利益が黒字転換（前年同期比）。通期経常利益が黒字転換（前年同期比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261209594043.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/10 15:30発表",
+      "published_time": "15:30",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261209594043.pdf",
+          "title": "2026年10月期決算短信〔日本基準〕(連結)",
+          "time": "15:30"
+        }
+      ],
+      "company_summary": "書籍・雑貨の複合店「蔦屋書店」展開",
+      "company_summary_source": "https://s.kabutan.jp/stocks/7640/"
     }
   ],
-  "total": 5,
+  "total": 24,
   "groups": [
     {
       "category": "重要開示",
@@ -594,54 +1519,805 @@
       "zone": "decision",
       "items": [
         {
-          "code": "6577",
-          "name": "ベストワンドット",
-          "title": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
-          "time": "12:30",
+          "code": "1758",
+          "name": "太洋基礎",
+          "title": "2027年1月期第3四半期決算短信〔日本基準〕(非連結)",
+          "time": "15:30",
           "published_date": "2026-12-10",
-          "document_url": "https://www.release.tdnet.info/inbs/140120261129588183.pdf",
-          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261129588183.zip",
-          "narrative": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261210594175.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261210594175.zip",
+          "narrative": "2027年1月期第3四半期決算短信〔日本基準〕(非連結)",
           "key_numbers": [
             {
-              "label": "第1四半期累計 営業利益",
-              "value": "-1,900万円",
-              "comparison": "-400万円 → -1,900万円（前年同期比）"
+              "label": "第3四半期累計 営業利益",
+              "value": "9.33億円",
+              "comparison": "4.11億円 → 9.33億円（前年同期比）"
             },
             {
-              "label": "第1四半期累計 経常利益",
-              "value": "-2,100万円",
-              "comparison": "-600万円 → -2,100万円（前年同期比）"
+              "label": "第3四半期累計 純利益",
+              "value": "7.21億円",
+              "comparison": "3.23億円 → 7.21億円（前年同期比）"
             },
             {
-              "label": "第1四半期累計 純利益",
-              "value": "-2,200万円",
-              "comparison": "-800万円 → -2,200万円（前年同期比）"
+              "label": "第3四半期累計 経常利益",
+              "value": "9.93億円",
+              "comparison": "4.63億円 → 9.93億円（前年同期比）"
             },
             {
-              "label": "第1四半期累計 売上高",
-              "value": "4.17億円",
-              "comparison": "4.89億円 → 4.17億円（前年同期比）"
+              "label": "第3四半期累計 売上高",
+              "value": "110.19億円",
+              "comparison": "105.6億円 → 110.19億円（前年同期比）"
             }
           ],
           "comparisons": [
             {
               "label": "営業利益",
-              "current": -19000000.0,
-              "previous": -4000000.0,
-              "pct": -375.0,
+              "current": 933000000.0,
+              "previous": 411000000.0,
+              "pct": 127.01,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": false,
+              "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+              "fact": "OperatingIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "純利益",
+              "current": 721000000.0,
+              "previous": 323000000.0,
+              "pct": 123.22,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": false,
+              "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+              "fact": "NetIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "経常利益",
+              "current": 993000000.0,
+              "previous": 463000000.0,
+              "pct": 114.47,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": false,
+              "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+              "fact": "OrdinaryIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "売上高",
+              "current": 11019000000.0,
+              "previous": 10560000000.0,
+              "pct": 4.35,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": false,
+              "context": "CurrentAccumulatedQ3Duration_NonConsolidatedMember_ResultMember",
+              "fact": "NetSales",
+              "unit": "百万円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "営業利益",
+              "value": "大幅増益 +127.0%",
+              "direction": "up"
+            },
+            {
+              "label": "純利益",
+              "value": "大幅増益 +123.2%",
+              "direction": "up"
+            },
+            {
+              "label": "経常利益",
+              "value": "大幅増益 +114.5%",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "positive",
+          "impact_label": "大幅増益 +127.0%",
+          "impact_summary": "第3四半期累計営業利益が大幅増益 +127.0%（前年同期比）。第3四半期累計純利益が大幅増益 +123.2%（前年同期比）。第3四半期累計経常利益が大幅増益 +114.5%（前年同期比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261210594175.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/10 15:30発表",
+          "published_time": "15:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261210594175.pdf",
+              "title": "2027年1月期第3四半期決算短信〔日本基準〕(非連結)",
+              "time": "15:30"
+            }
+          ],
+          "company_summary": "下水道や電力線など特殊土木が主力",
+          "company_summary_source": "https://s.kabutan.jp/stocks/1758/"
+        },
+        {
+          "code": "2294",
+          "name": "柿安本店",
+          "title": "2027年4月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
+          "time": "15:30",
+          "published_date": "2026-12-10",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261209593972.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209593972.zip",
+          "narrative": "2027年4月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
+          "key_numbers": [
+            {
+              "label": "第2四半期累計 純利益",
+              "value": "-3,400万円",
+              "comparison": "1.76億円 → -3,400万円（前年同期比）"
+            },
+            {
+              "label": "第2四半期累計 営業利益",
+              "value": "2,400万円",
+              "comparison": "3.24億円 → 2,400万円（前年同期比）"
+            },
+            {
+              "label": "第2四半期累計 経常利益",
+              "value": "6,100万円",
+              "comparison": "3.44億円 → 6,100万円（前年同期比）"
+            },
+            {
+              "label": "第2四半期累計 売上高",
+              "value": "166.76億円",
+              "comparison": "170.47億円 → 166.76億円（前年同期比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "純利益",
+              "current": -34000000.0,
+              "previous": 176000000.0,
+              "pct": -119.32,
+              "basis": "前年同期比",
+              "period": "第2四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ2Duration_ConsolidatedMember_ResultMember",
+              "fact": "ProfitAttributableToOwnersOfParent",
+              "unit": "百万円"
+            },
+            {
+              "label": "営業利益",
+              "current": 24000000.0,
+              "previous": 324000000.0,
+              "pct": -92.59,
+              "basis": "前年同期比",
+              "period": "第2四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ2Duration_ConsolidatedMember_ResultMember",
+              "fact": "OperatingIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "経常利益",
+              "current": 61000000.0,
+              "previous": 344000000.0,
+              "pct": -82.27,
+              "basis": "前年同期比",
+              "period": "第2四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ2Duration_ConsolidatedMember_ResultMember",
+              "fact": "OrdinaryIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "売上高",
+              "current": 16676000000.0,
+              "previous": 17047000000.0,
+              "pct": -2.18,
+              "basis": "前年同期比",
+              "period": "第2四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ2Duration_ConsolidatedMember_ResultMember",
+              "fact": "NetSales",
+              "unit": "百万円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "純利益",
+              "value": "赤字転落",
+              "direction": "down"
+            },
+            {
+              "label": "営業利益",
+              "value": "大幅減益 -92.6%",
+              "direction": "down"
+            },
+            {
+              "label": "経常利益",
+              "value": "大幅減益 -82.3%",
+              "direction": "down"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "negative",
+          "impact_label": "赤字転落",
+          "impact_summary": "第2四半期累計純利益が赤字転落（前年同期比）。第2四半期累計営業利益が大幅減益 -92.6%（前年同期比）。第2四半期累計経常利益が大幅減益 -82.3%（前年同期比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261209593972.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/10 15:30発表",
+          "published_time": "15:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261209593972.pdf",
+              "title": "2027年4月期第2四半期(中間期)決算短信〔日本基準〕(連結)",
+              "time": "15:30"
+            }
+          ],
+          "company_summary": "精肉店老舗。精肉、和菓子、総菜を百貨店に展開",
+          "company_summary_source": "https://s.kabutan.jp/stocks/2294/"
+        },
+        {
+          "code": "2375",
+          "name": "ギグワークス",
+          "title": "2026年10月期決算短信〔日本基準〕(連結)",
+          "time": "15:30",
+          "published_date": "2026-12-10",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261209594159.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209594159.zip",
+          "narrative": "2026年10月期決算短信〔日本基準〕(連結)",
+          "key_numbers": [
+            {
+              "label": "通期 経常利益",
+              "value": "2.01億円",
+              "comparison": "500万円 → 2.01億円（前年同期比）"
+            },
+            {
+              "label": "通期 営業利益",
+              "value": "4.08億円",
+              "comparison": "1,500万円 → 4.08億円（前年同期比）"
+            },
+            {
+              "label": "通期 純利益",
+              "value": "1.82億円",
+              "comparison": "2.72億円 → 1.82億円（前年同期比）"
+            },
+            {
+              "label": "通期 売上高",
+              "value": "231.17億円",
+              "comparison": "222.61億円 → 231.17億円（前年同期比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "経常利益",
+              "current": 201000000.0,
+              "previous": 5000000.0,
+              "pct": 3920.0,
+              "basis": "前年同期比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+              "fact": "OrdinaryIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "営業利益",
+              "current": 408000000.0,
+              "previous": 15000000.0,
+              "pct": 2620.0,
+              "basis": "前年同期比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+              "fact": "OperatingIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "純利益",
+              "current": 182000000.0,
+              "previous": 272000000.0,
+              "pct": -33.09,
+              "basis": "前年同期比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+              "fact": "ProfitAttributableToOwnersOfParent",
+              "unit": "百万円"
+            },
+            {
+              "label": "売上高",
+              "current": 23117000000.0,
+              "previous": 22261000000.0,
+              "pct": 3.85,
+              "basis": "前年同期比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+              "fact": "NetSales",
+              "unit": "百万円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "経常利益",
+              "value": "大幅増益 +3920.0%",
+              "direction": "up"
+            },
+            {
+              "label": "営業利益",
+              "value": "大幅増益 +2620.0%",
+              "direction": "up"
+            },
+            {
+              "label": "純利益",
+              "value": "大幅減益 -33.1%",
+              "direction": "down"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "positive",
+          "impact_label": "大幅増益 +3920.0%",
+          "impact_summary": "通期経常利益が大幅増益 +3920.0%（前年同期比）。通期営業利益が大幅増益 +2620.0%（前年同期比）。通期純利益が大幅減益 -33.1%（前年同期比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261209594159.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/10 15:30発表",
+          "published_time": "15:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261209594159.pdf",
+              "title": "2026年10月期決算短信〔日本基準〕(連結)",
+              "time": "15:30"
+            }
+          ],
+          "company_summary": "IT支援サービス展開",
+          "company_summary_source": "https://s.kabutan.jp/stocks/2375/"
+        },
+        {
+          "code": "2776",
+          "name": "新都ホールディングス",
+          "title": "2027年1月期 第3四半期特別損失の計上及び通期業績予想の修正に関するお知らせ",
+          "time": "15:30",
+          "published_date": "2026-12-10",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261210594203.pdf",
+          "xbrl_url": "",
+          "narrative": "2027年1月期 第3四半期特別損失の計上及び通期業績予想の修正に関するお知らせ / 2027年1月期第3四半期決算短信〔日本基準〕(連結)",
+          "key_numbers": [
+            {
+              "label": "第3四半期累計 純利益",
+              "value": "-2.75億円",
+              "comparison": "1,000万円 → -2.75億円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 売上高",
+              "value": "472.63億円",
+              "comparison": "165.66億円 → 472.63億円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 営業利益",
+              "value": "4.86億円",
+              "comparison": "2.93億円 → 4.86億円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 経常利益",
+              "value": "3.77億円",
+              "comparison": "2.47億円 → 3.77億円（前年同期比）"
+            },
+            {
+              "label": "会社予想 売上高",
+              "value": "550.6億円",
+              "comparison": "483.3億円 → 550.6億円（前回会社予想比）"
+            },
+            {
+              "label": "会社予想 営業利益",
+              "value": "7.84億円",
+              "comparison": "7.84億円 → 7.84億円（前回会社予想比）"
+            },
+            {
+              "label": "会社予想 経常利益",
+              "value": "7.15億円",
+              "comparison": "7.15億円 → 7.15億円（前回会社予想比）"
+            },
+            {
+              "label": "会社予想 純利益",
+              "value": "-2.2億円",
+              "comparison": "2.02億円 → -2.2億円（前回会社予想比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "売上高",
+              "current": 55060000000.0,
+              "previous": 48330000000.0,
+              "pct": 13.93,
+              "basis": "前回会社予想比",
+              "period": "会社予想",
+              "unit": "百万円",
+              "source_format": "PDF"
+            },
+            {
+              "label": "営業利益",
+              "current": 784000000.0,
+              "previous": 784000000.0,
+              "pct": 0.0,
+              "basis": "前回会社予想比",
+              "period": "会社予想",
+              "unit": "百万円",
+              "source_format": "PDF"
+            },
+            {
+              "label": "経常利益",
+              "current": 715000000.0,
+              "previous": 715000000.0,
+              "pct": 0.0,
+              "basis": "前回会社予想比",
+              "period": "会社予想",
+              "unit": "百万円",
+              "source_format": "PDF"
+            },
+            {
+              "label": "純利益",
+              "current": -220000000.0,
+              "previous": 202000000.0,
+              "pct": -208.91,
+              "basis": "前回会社予想比",
+              "period": "会社予想",
+              "unit": "百万円",
+              "source_format": "PDF"
+            }
+          ],
+          "chips": [
+            {
+              "label": "純利益",
+              "value": "赤字転落",
+              "direction": "down"
+            },
+            {
+              "label": "営業利益",
+              "value": "大幅増益 +65.9%",
+              "direction": "up"
+            },
+            {
+              "label": "経常利益",
+              "value": "大幅増益 +52.6%",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "negative",
+          "impact_label": "赤字転落",
+          "impact_summary": "会社予想純利益が赤字転落（前回会社予想比）。第3四半期累計純利益が赤字転落（前年同期比）。第3四半期累計営業利益が大幅増益 +65.9%（前年同期比）。第3四半期累計経常利益が大幅増益 +52.6%（前年同期比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261210594203.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/10 15:30発表",
+          "published_time": "15:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261210594203.pdf",
+              "title": "2027年1月期 第3四半期特別損失の計上及び通期業績予想の修正に関するお知らせ",
+              "time": "15:30"
+            },
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261209593721.pdf",
+              "title": "2027年1月期第3四半期決算短信〔日本基準〕(連結)",
+              "time": "15:30"
+            }
+          ],
+          "company_summary": "アパレル卸から日中貿易転換",
+          "company_summary_source": "https://s.kabutan.jp/stocks/2776/"
+        },
+        {
+          "code": "3111",
+          "name": "オーミケンシ",
+          "title": "2027年3月期通期連結業績予想の修正に関するお知らせ",
+          "time": "15:30",
+          "published_date": "2026-12-10",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261210594410.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/091220261210594410.zip",
+          "narrative": "2027年3月期通期連結業績予想の修正に関するお知らせ",
+          "key_numbers": [
+            {
+              "label": "通期 純利益",
+              "value": "24.7億円",
+              "comparison": "2.1億円 → 24.7億円（前回会社予想比）"
+            },
+            {
+              "label": "通期 経常利益",
+              "value": "1.8億円",
+              "comparison": "1.1億円 → 1.8億円（前回会社予想比）"
+            },
+            {
+              "label": "通期 売上高",
+              "value": "31億円",
+              "comparison": "32億円 → 31億円（前回会社予想比）"
+            },
+            {
+              "label": "通期 営業利益",
+              "value": "2.8億円",
+              "comparison": "2.8億円 → 2.8億円（前回会社予想比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "純利益",
+              "current": 2470000000.0,
+              "previous": 210000000.0,
+              "pct": 1076.19,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "ProfitAttributableToOwnersOfParent",
+              "unit": "百万円"
+            },
+            {
+              "label": "経常利益",
+              "current": 180000000.0,
+              "previous": 110000000.0,
+              "pct": 63.64,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "OrdinaryIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "売上高",
+              "current": 3100000000.0,
+              "previous": 3200000000.0,
+              "pct": -3.12,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "NetSales",
+              "unit": "百万円"
+            },
+            {
+              "label": "営業利益",
+              "current": 280000000.0,
+              "previous": 280000000.0,
+              "pct": 0.0,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "OperatingIncome",
+              "unit": "百万円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "純利益",
+              "value": "上方修正 +1076.2%",
+              "direction": "up"
+            },
+            {
+              "label": "経常利益",
+              "value": "上方修正 +63.6%",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "positive",
+          "impact_label": "上方修正 +1076.2%",
+          "impact_summary": "通期純利益が上方修正 +1076.2%（前回会社予想比）。通期経常利益が上方修正 +63.6%（前回会社予想比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261210594410.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/10 15:30発表",
+          "published_time": "15:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "company_explanation": "売上高及び営業利益は、概ね前回発表予想通りです。経常利益は、主に2026年11月6日公表の「営業外収益及び法人税等調整額(損)の計上に関するお知らせ」に記載した受取配当金の計上等により、また親会社株主に帰属する当期純利益は、主に2026年11月6日及び2026年12月4日公表の「固定資産の譲渡及び特別利益の計上見込みに関するお知らせ」に記載した固定資産売却益の計上等により、それぞれ前回発表予想を上回る見込みです。 (注)上記の予想は、本資料の発表日現在において入手可能な情報に基づき作成したものであり、今後様々な要因により、実際の業績が予想値と異なる場合があります。",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261210594410.pdf",
+              "title": "2027年3月期通期連結業績予想の修正に関するお知らせ",
+              "time": "15:30"
+            }
+          ],
+          "company_summary": "祖業の紡績から撤退。セルロース、機能性レーヨンに強み",
+          "company_summary_source": "https://s.kabutan.jp/stocks/3111/"
+        },
+        {
+          "code": "3246",
+          "name": "コーセーアールイー",
+          "title": "2027年1月期 第3四半期決算短信[日本基準](連結)",
+          "time": "15:30",
+          "published_date": "2026-12-10",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261127587375.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261127587375.zip",
+          "narrative": "2027年1月期 第3四半期決算短信[日本基準](連結)",
+          "key_numbers": [
+            {
+              "label": "第3四半期累計 純利益",
+              "value": "-7,500万円",
+              "comparison": "-3,200万円 → -7,500万円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 経常利益",
+              "value": "-9,600万円",
+              "comparison": "-4,200万円 → -9,600万円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 営業利益",
+              "value": "-2.22億円",
+              "comparison": "-1.57億円 → -2.22億円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 売上高",
+              "value": "36.64億円",
+              "comparison": "38.58億円 → 36.64億円（前年同期比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "純利益",
+              "current": -75000000.0,
+              "previous": -32000000.0,
+              "pct": -134.38,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+              "fact": "ProfitAttributableToOwnersOfParent",
+              "unit": "百万円"
+            },
+            {
+              "label": "経常利益",
+              "current": -96000000.0,
+              "previous": -42000000.0,
+              "pct": -128.57,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+              "fact": "OrdinaryIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "営業利益",
+              "current": -222000000.0,
+              "previous": -157000000.0,
+              "pct": -41.4,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+              "fact": "OperatingIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "売上高",
+              "current": 3664000000.0,
+              "previous": 3858000000.0,
+              "pct": -5.03,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+              "fact": "NetSales",
+              "unit": "百万円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "純利益",
+              "value": "大幅減益",
+              "direction": "down"
+            },
+            {
+              "label": "経常利益",
+              "value": "大幅減益",
+              "direction": "down"
+            },
+            {
+              "label": "営業利益",
+              "value": "大幅減益",
+              "direction": "down"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "negative",
+          "impact_label": "大幅減益",
+          "impact_summary": "第3四半期累計純利益が大幅減益（前年同期比）。第3四半期累計経常利益が大幅減益（前年同期比）。第3四半期累計営業利益が大幅減益（前年同期比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261127587375.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/10 15:30発表",
+          "published_time": "15:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261127587375.pdf",
+              "title": "2027年1月期 第3四半期決算短信[日本基準](連結)",
+              "time": "15:30"
+            }
+          ],
+          "company_summary": "福岡市地盤マンション開発・分譲",
+          "company_summary_source": "https://s.kabutan.jp/stocks/3246/"
+        },
+        {
+          "code": "4422",
+          "name": "VALUENEX",
+          "title": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
+          "time": "15:30",
+          "published_date": "2026-12-10",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261209593598.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209593598.zip",
+          "narrative": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
+          "key_numbers": [
+            {
+              "label": "第1四半期累計 営業利益",
+              "value": "-2,000万円",
+              "comparison": "-100万円 → -2,000万円（前年同期比）"
+            },
+            {
+              "label": "第1四半期累計 売上高",
+              "value": "1.62億円",
+              "comparison": "1.83億円 → 1.62億円（前年同期比）"
+            },
+            {
+              "label": "第1四半期累計 経常利益",
+              "value": "-2,100万円",
+              "comparison": "0万円 → -2,100万円（前年同期比）"
+            },
+            {
+              "label": "第1四半期累計 純利益",
+              "value": "-2,100万円",
+              "comparison": "0万円 → -2,100万円（前年同期比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "営業利益",
+              "current": -20000000.0,
+              "previous": -1000000.0,
+              "pct": -1900.0,
               "basis": "前年同期比",
               "period": "第1四半期累計",
               "consolidated": true,
               "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
               "fact": "OperatingIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "売上高",
+              "current": 162000000.0,
+              "previous": 183000000.0,
+              "pct": -11.48,
+              "basis": "前年同期比",
+              "period": "第1四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
+              "fact": "NetSales",
               "unit": "百万円"
             },
             {
               "label": "経常利益",
               "current": -21000000.0,
-              "previous": -6000000.0,
-              "pct": -250.0,
+              "previous": 0.0,
+              "pct": null,
               "basis": "前年同期比",
               "period": "第1四半期累計",
               "consolidated": true,
@@ -651,42 +2327,20 @@
             },
             {
               "label": "純利益",
-              "current": -22000000.0,
-              "previous": -8000000.0,
-              "pct": -175.0,
+              "current": -21000000.0,
+              "previous": 0.0,
+              "pct": null,
               "basis": "前年同期比",
               "period": "第1四半期累計",
               "consolidated": true,
               "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
               "fact": "ProfitAttributableToOwnersOfParent",
               "unit": "百万円"
-            },
-            {
-              "label": "売上高",
-              "current": 417000000.0,
-              "previous": 489000000.0,
-              "pct": -14.72,
-              "basis": "前年同期比",
-              "period": "第1四半期累計",
-              "consolidated": true,
-              "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
-              "fact": "NetSales",
-              "unit": "百万円"
             }
           ],
           "chips": [
             {
               "label": "営業利益",
-              "value": "大幅減益",
-              "direction": "down"
-            },
-            {
-              "label": "経常利益",
-              "value": "大幅減益",
-              "direction": "down"
-            },
-            {
-              "label": "純利益",
               "value": "大幅減益",
               "direction": "down"
             }
@@ -694,428 +2348,458 @@
           "impact_score": 95,
           "impact_zone": "negative",
           "impact_label": "大幅減益",
-          "impact_summary": "第1四半期累計営業利益が大幅減益（前年同期比）。第1四半期累計経常利益が大幅減益（前年同期比）。第1四半期累計純利益が大幅減益（前年同期比）。",
+          "impact_summary": "第1四半期累計営業利益が大幅減益（前年同期比）。",
           "category": "重要開示",
-          "url": "https://www.release.tdnet.info/inbs/140120261129588183.pdf",
+          "url": "https://www.release.tdnet.info/inbs/140120261209593598.pdf",
           "sources": [
             "TDnet"
           ],
           "primary_source": "TDnet",
-          "published_label": "12/10 12:30発表",
-          "published_time": "12:30",
+          "published_label": "12/10 15:30発表",
+          "published_time": "15:30",
           "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
           "documents": [
             {
-              "url": "https://www.release.tdnet.info/inbs/140120261129588183.pdf",
+              "url": "https://www.release.tdnet.info/inbs/140120261209593598.pdf",
               "title": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
-              "time": "12:30"
+              "time": "15:30"
             }
           ],
-          "company_summary": "クルーズ旅行予約サイト「ベストワンクルーズ」運営",
-          "company_summary_source": "https://s.kabutan.jp/stocks/6577/"
+          "company_summary": "独自に開発したビッグデータの解析ツール提供",
+          "company_summary_source": "https://s.kabutan.jp/stocks/4422/"
         },
         {
-          "code": "6535",
-          "name": "アイモバイル",
-          "title": "2026年7月期第1四半期決算短信〔日本基準〕(連結)",
-          "time": "12:00",
+          "code": "657A",
+          "name": "HiJoJo Partners",
+          "title": "2026年10月期決算短信〔日本基準〕(連結)",
+          "time": "15:30",
           "published_date": "2026-12-10",
-          "document_url": "https://www.release.tdnet.info/inbs/140120261207592571.pdf",
-          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261207592571.zip",
-          "narrative": "2026年7月期第1四半期決算短信〔日本基準〕(連結)",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261207592857.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261207592857.zip",
+          "narrative": "2026年10月期決算短信〔日本基準〕(連結)",
           "key_numbers": [
             {
-              "label": "第1四半期累計 営業利益",
-              "value": "22.86億円",
-              "comparison": "800万円 → 22.86億円（前年同期比）"
-            },
-            {
-              "label": "第1四半期累計 経常利益",
-              "value": "23.41億円",
-              "comparison": "4,300万円 → 23.41億円（前年同期比）"
-            },
-            {
-              "label": "第1四半期累計 純利益",
-              "value": "15.93億円",
-              "comparison": "4,200万円 → 15.93億円（前年同期比）"
-            },
-            {
-              "label": "第1四半期累計 売上高",
-              "value": "65.45億円",
-              "comparison": "101.46億円 → 65.45億円（前年同期比）"
-            }
-          ],
-          "comparisons": [
-            {
-              "label": "営業利益",
-              "current": 2286000000.0,
-              "previous": 8000000.0,
-              "pct": 28475.0,
-              "basis": "前年同期比",
-              "period": "第1四半期累計",
-              "consolidated": true,
-              "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
-              "fact": "OperatingIncome",
-              "unit": "百万円"
-            },
-            {
-              "label": "経常利益",
-              "current": 2341000000.0,
-              "previous": 43000000.0,
-              "pct": 5344.19,
-              "basis": "前年同期比",
-              "period": "第1四半期累計",
-              "consolidated": true,
-              "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
-              "fact": "OrdinaryIncome",
-              "unit": "百万円"
-            },
-            {
-              "label": "純利益",
-              "current": 1593000000.0,
-              "previous": 42000000.0,
-              "pct": 3692.86,
-              "basis": "前年同期比",
-              "period": "第1四半期累計",
-              "consolidated": true,
-              "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
-              "fact": "ProfitAttributableToOwnersOfParent",
-              "unit": "百万円"
-            },
-            {
-              "label": "売上高",
-              "current": 6545000000.0,
-              "previous": 10146000000.0,
-              "pct": -35.49,
-              "basis": "前年同期比",
-              "period": "第1四半期累計",
-              "consolidated": true,
-              "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
-              "fact": "NetSales",
-              "unit": "百万円"
-            }
-          ],
-          "chips": [
-            {
-              "label": "営業利益",
-              "value": "大幅増益 +28475.0%",
-              "direction": "up"
-            },
-            {
-              "label": "経常利益",
-              "value": "大幅増益 +5344.2%",
-              "direction": "up"
-            },
-            {
-              "label": "純利益",
-              "value": "大幅増益 +3692.9%",
-              "direction": "up"
-            }
-          ],
-          "impact_score": 95,
-          "impact_zone": "positive",
-          "impact_label": "大幅増益 +28475.0%",
-          "impact_summary": "第1四半期累計営業利益が大幅増益 +28475.0%（前年同期比）。第1四半期累計経常利益が大幅増益 +5344.2%（前年同期比）。第1四半期累計純利益が大幅増益 +3692.9%（前年同期比）。",
-          "category": "重要開示",
-          "url": "https://www.release.tdnet.info/inbs/140120261207592571.pdf",
-          "sources": [
-            "TDnet"
-          ],
-          "primary_source": "TDnet",
-          "published_label": "12/10 12:00発表",
-          "published_time": "12:00",
-          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
-          "documents": [
-            {
-              "url": "https://www.release.tdnet.info/inbs/140120261207592571.pdf",
-              "title": "2026年7月期第1四半期決算短信〔日本基準〕(連結)",
-              "time": "12:00"
-            }
-          ],
-          "company_summary": "インターネット広告サービス事業",
-          "company_summary_source": "https://s.kabutan.jp/stocks/6535/"
-        },
-        {
-          "code": "2198",
-          "name": "アイ・ケイ・ケイHD",
-          "title": "2026年10月期通期の連結業績予想と実績値との差異に関するお知らせ",
-          "time": "15:00",
-          "published_date": "2026-12-10",
-          "document_url": "https://www.release.tdnet.info/inbs/140120261208593330.pdf",
-          "xbrl_url": "",
-          "narrative": "2026年10月期通期の連結業績予想と実績値との差異に関するお知らせ / 2026年10月期 決算短信〔日本基準〕(連結)",
-          "key_numbers": [
-            {
-              "label": "通期 純利益",
-              "value": "13.09億円",
-              "comparison": "19.63億円 → 13.09億円（前年同期比）"
-            },
-            {
-              "label": "通期 売上高",
-              "value": "240.4億円",
-              "comparison": "224.55億円 → 240.4億円（前年同期比）"
+              "label": "通期 営業利益",
+              "value": "17.86億円",
+              "comparison": "6.74億円 → 17.86億円（前年同期比）"
             },
             {
               "label": "通期 経常利益",
-              "value": "19.78億円",
-              "comparison": "18.9億円 → 19.78億円（前年同期比）"
+              "value": "17.98億円",
+              "comparison": "6.86億円 → 17.98億円（前年同期比）"
             },
             {
-              "label": "通期 営業利益",
-              "value": "18.19億円",
-              "comparison": "18.2億円 → 18.19億円（前年同期比）"
+              "label": "通期 純利益",
+              "value": "12.95億円",
+              "comparison": "5.13億円 → 12.95億円（前年同期比）"
             },
             {
-              "label": "実績 売上高",
-              "value": "20.25億円",
-              "comparison": "228.5億円 → 20.25億円（会社予想との差異）"
-            },
-            {
-              "label": "実績 営業利益",
-              "value": "1,200万円",
-              "comparison": "12億円 → 1,200万円（会社予想との差異）"
-            },
-            {
-              "label": "実績 経常利益",
-              "value": "1,100万円",
-              "comparison": "11.75億円 → 1,100万円（会社予想との差異）"
-            },
-            {
-              "label": "実績 純利益",
-              "value": "20.26億円",
-              "comparison": "7.2億円 → 20.26億円（会社予想との差異）"
+              "label": "通期 売上高",
+              "value": "34.47億円",
+              "comparison": "17.58億円 → 34.47億円（前年同期比）"
             }
           ],
           "comparisons": [
             {
-              "label": "売上高",
-              "current": 2025000000.0,
-              "previous": 22850000000.0,
-              "pct": -91.14,
-              "basis": "会社予想との差異",
-              "period": "実績",
-              "unit": "百万円",
-              "source_format": "PDF"
-            },
-            {
               "label": "営業利益",
-              "current": 12000000.0,
-              "previous": 1200000000.0,
-              "pct": -99.0,
-              "basis": "会社予想との差異",
-              "period": "実績",
-              "unit": "百万円",
-              "source_format": "PDF"
-            },
-            {
-              "label": "経常利益",
-              "current": 11000000.0,
-              "previous": 1175000000.0,
-              "pct": -99.06,
-              "basis": "会社予想との差異",
-              "period": "実績",
-              "unit": "百万円",
-              "source_format": "PDF"
-            },
-            {
-              "label": "純利益",
-              "current": 2026000000.0,
-              "previous": 720000000.0,
-              "pct": 181.39,
-              "basis": "会社予想との差異",
-              "period": "実績",
-              "unit": "百万円",
-              "source_format": "PDF"
-            }
-          ],
-          "chips": [
-            {
-              "label": "営業利益",
-              "value": "予想未達 -99.0%",
-              "direction": "down"
-            },
-            {
-              "label": "経常利益",
-              "value": "予想未達 -99.1%",
-              "direction": "down"
-            },
-            {
-              "label": "純利益",
-              "value": "予想超過 +181.4%",
-              "direction": "up"
-            },
-            {
-              "label": "純利益",
-              "value": "大幅減益 -33.3%",
-              "direction": "down"
-            }
-          ],
-          "impact_score": 90,
-          "impact_zone": "negative",
-          "impact_label": "予想未達 -99.0%",
-          "impact_summary": "実績営業利益が予想未達 -99.0%（会社予想との差異）。実績経常利益が予想未達 -99.1%（会社予想との差異）。実績純利益が予想超過 +181.4%（会社予想との差異）。通期純利益が大幅減益 -33.3%（前年同期比）。",
-          "category": "重要開示",
-          "url": "https://www.release.tdnet.info/inbs/140120261208593330.pdf",
-          "sources": [
-            "TDnet"
-          ],
-          "primary_source": "TDnet",
-          "published_label": "12/10 15:00発表",
-          "published_time": "15:00",
-          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
-          "documents": [
-            {
-              "url": "https://www.release.tdnet.info/inbs/140120261208593330.pdf",
-              "title": "2026年10月期通期の連結業績予想と実績値との差異に関するお知らせ",
-              "time": "15:00"
-            },
-            {
-              "url": "https://www.release.tdnet.info/inbs/140120261127587796.pdf",
-              "title": "2026年10月期 決算短信〔日本基準〕(連結)",
-              "time": "15:00"
-            }
-          ],
-          "company_summary": "地方都市中心にゲストハウスウエディング企画・展開",
-          "company_summary_source": "https://s.kabutan.jp/stocks/2198/"
-        },
-        {
-          "code": "3953",
-          "name": "大村紙業",
-          "title": "配当予想の修正(記念配当)に関するお知らせ",
-          "time": "11:30",
-          "published_date": "2026-12-10",
-          "document_url": "https://www.release.tdnet.info/inbs/140120261209594075.pdf",
-          "xbrl_url": "https://www.release.tdnet.info/inbs/091220261209594075.zip",
-          "narrative": "配当予想の修正(記念配当)に関するお知らせ",
-          "key_numbers": [
-            {
-              "label": "通期 1株配当",
-              "value": "50円",
-              "comparison": "30円 → 50円（前回会社予想比）"
-            }
-          ],
-          "comparisons": [
-            {
-              "label": "1株配当",
-              "current": 50.0,
-              "previous": 30.0,
-              "pct": 66.67,
-              "basis": "前回会社予想比",
+              "current": 1786000000.0,
+              "previous": 674000000.0,
+              "pct": 164.99,
+              "basis": "前年同期比",
               "period": "通期",
               "consolidated": false,
-              "context": "CurrentYearDuration_AnnualMember_NonConsolidatedMember_CurrentMember_ForecastMember",
-              "fact": "DividendPerShare",
-              "unit": "円"
-            }
-          ],
-          "chips": [
-            {
-              "label": "1株配当",
-              "value": "増配 +66.7%",
-              "direction": "up"
-            }
-          ],
-          "impact_score": 90,
-          "impact_zone": "positive",
-          "impact_label": "増配 +66.7%",
-          "impact_summary": "通期1株配当が増配 +66.7%（前回会社予想比）。",
-          "category": "重要開示",
-          "url": "https://www.release.tdnet.info/inbs/140120261209594075.pdf",
-          "sources": [
-            "TDnet"
-          ],
-          "primary_source": "TDnet",
-          "published_label": "12/10 11:30発表",
-          "published_time": "11:30",
-          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
-          "company_explanation": "当社は、2022年4月に東京証券取引所の市場区分の見直しにより、東京証券取引所JASDAQ(スタンダード)からスタンダード市場に移行してからちょうど5年が経ちます。 つきましては、株主の皆様へ感謝の意を表すとともに、2027年3月期の期末配当において1株当たり20円の記念配当を実施する予定です。 これにより、2027年3月期の期末配当予想を前回予想に対して0.002万円増配の1株当たり50円とする予定です。 なお、本件は、2027年6月下旬開催予定の第63期定時株主総会におきまして付議する予定であります。",
-          "documents": [
-            {
-              "url": "https://www.release.tdnet.info/inbs/140120261209594075.pdf",
-              "title": "配当予想の修正(記念配当)に関するお知らせ",
-              "time": "11:30"
-            }
-          ],
-          "company_summary": "段ボール製品を製造。段ボールケース主体",
-          "company_summary_source": "https://s.kabutan.jp/stocks/3953/"
-        },
-        {
-          "code": "2929",
-          "name": "ファーマフーズ",
-          "title": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
-          "time": "13:30",
-          "published_date": "2026-12-10",
-          "document_url": "https://www.release.tdnet.info/inbs/140120261209594079.pdf",
-          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209594079.zip",
-          "narrative": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
-          "key_numbers": [
-            {
-              "label": "第1四半期累計 純利益",
-              "value": "-26.4億円",
-              "comparison": "-18.91億円 → -26.4億円（前年同期比）"
-            },
-            {
-              "label": "第1四半期累計 営業利益",
-              "value": "-32.25億円",
-              "comparison": "-25.11億円 → -32.25億円（前年同期比）"
-            },
-            {
-              "label": "第1四半期累計 経常利益",
-              "value": "-32.49億円",
-              "comparison": "-26.44億円 → -32.49億円（前年同期比）"
-            },
-            {
-              "label": "第1四半期累計 売上高",
-              "value": "147.16億円",
-              "comparison": "157.12億円 → 147.16億円（前年同期比）"
-            }
-          ],
-          "comparisons": [
-            {
-              "label": "純利益",
-              "current": -2640000000.0,
-              "previous": -1891000000.0,
-              "pct": -39.61,
-              "basis": "前年同期比",
-              "period": "第1四半期累計",
-              "consolidated": true,
-              "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
-              "fact": "ProfitAttributableToOwnersOfParent",
-              "unit": "百万円"
-            },
-            {
-              "label": "営業利益",
-              "current": -3225000000.0,
-              "previous": -2511000000.0,
-              "pct": -28.43,
-              "basis": "前年同期比",
-              "period": "第1四半期累計",
-              "consolidated": true,
-              "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
+              "context": "CurrentYearDuration_NonConsolidatedMember_ResultMember",
               "fact": "OperatingIncome",
               "unit": "百万円"
             },
             {
               "label": "経常利益",
-              "current": -3249000000.0,
-              "previous": -2644000000.0,
-              "pct": -22.88,
+              "current": 1798000000.0,
+              "previous": 686000000.0,
+              "pct": 162.1,
               "basis": "前年同期比",
-              "period": "第1四半期累計",
+              "period": "通期",
+              "consolidated": false,
+              "context": "CurrentYearDuration_NonConsolidatedMember_ResultMember",
+              "fact": "OrdinaryIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "純利益",
+              "current": 1295000000.0,
+              "previous": 513000000.0,
+              "pct": 152.44,
+              "basis": "前年同期比",
+              "period": "通期",
+              "consolidated": false,
+              "context": "CurrentYearDuration_NonConsolidatedMember_ResultMember",
+              "fact": "NetIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "売上高",
+              "current": 3447000000.0,
+              "previous": 1758000000.0,
+              "pct": 96.08,
+              "basis": "前年同期比",
+              "period": "通期",
+              "consolidated": false,
+              "context": "CurrentYearDuration_NonConsolidatedMember_ResultMember",
+              "fact": "NetSales",
+              "unit": "百万円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "営業利益",
+              "value": "大幅増益 +165.0%",
+              "direction": "up"
+            },
+            {
+              "label": "経常利益",
+              "value": "大幅増益 +162.1%",
+              "direction": "up"
+            },
+            {
+              "label": "純利益",
+              "value": "大幅増益 +152.4%",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "positive",
+          "impact_label": "大幅増益 +165.0%",
+          "impact_summary": "通期営業利益が大幅増益 +165.0%（前年同期比）。通期経常利益が大幅増益 +162.1%（前年同期比）。通期純利益が大幅増益 +152.4%（前年同期比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261207592857.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/10 15:30発表",
+          "published_time": "15:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261207592857.pdf",
+              "title": "2026年10月期決算短信〔日本基準〕(連結)",
+              "time": "15:30"
+            }
+          ],
+          "company_summary": "スタートアップ企業への投資や組入れファンドの販売を手掛ける",
+          "company_summary_source": "https://s.kabutan.jp/stocks/657A/"
+        },
+        {
+          "code": "6596",
+          "name": "筑波精工",
+          "title": "通期の業績予想の修正に関するお知らせ",
+          "time": "15:30",
+          "published_date": "2026-12-10",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261209593636.pdf",
+          "xbrl_url": "",
+          "narrative": "通期の業績予想の修正に関するお知らせ",
+          "key_numbers": [
+            {
+              "label": "会社予想 売上高",
+              "value": "4.24億円",
+              "comparison": "3.21億円 → 4.24億円（前回会社予想比）"
+            },
+            {
+              "label": "会社予想 営業利益",
+              "value": "9,200万円",
+              "comparison": "400万円 → 9,200万円（前回会社予想比）"
+            },
+            {
+              "label": "会社予想 経常利益",
+              "value": "9,100万円",
+              "comparison": "300万円 → 9,100万円（前回会社予想比）"
+            },
+            {
+              "label": "会社予想 純利益",
+              "value": "9,100万円",
+              "comparison": "200万円 → 9,100万円（前回会社予想比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "売上高",
+              "current": 424000000.0,
+              "previous": 321000000.0,
+              "pct": 32.09,
+              "basis": "前回会社予想比",
+              "period": "会社予想",
+              "unit": "百万円",
+              "source_format": "PDF"
+            },
+            {
+              "label": "営業利益",
+              "current": 92000000.0,
+              "previous": 4000000.0,
+              "pct": 2200.0,
+              "basis": "前回会社予想比",
+              "period": "会社予想",
+              "unit": "百万円",
+              "source_format": "PDF"
+            },
+            {
+              "label": "経常利益",
+              "current": 91000000.0,
+              "previous": 3000000.0,
+              "pct": 2933.33,
+              "basis": "前回会社予想比",
+              "period": "会社予想",
+              "unit": "百万円",
+              "source_format": "PDF"
+            },
+            {
+              "label": "純利益",
+              "current": 91000000.0,
+              "previous": 2000000.0,
+              "pct": 4450.0,
+              "basis": "前回会社予想比",
+              "period": "会社予想",
+              "unit": "百万円",
+              "source_format": "PDF"
+            }
+          ],
+          "chips": [
+            {
+              "label": "営業利益",
+              "value": "上方修正 +2200.0%",
+              "direction": "up"
+            },
+            {
+              "label": "経常利益",
+              "value": "上方修正 +2933.3%",
+              "direction": "up"
+            },
+            {
+              "label": "純利益",
+              "value": "上方修正 +4450.0%",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "positive",
+          "impact_label": "上方修正 +2200.0%",
+          "impact_summary": "会社予想営業利益が上方修正 +2200.0%（前回会社予想比）。会社予想経常利益が上方修正 +2933.3%（前回会社予想比）。会社予想純利益が上方修正 +4450.0%（前回会社予想比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261209593636.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/10 15:30発表",
+          "published_time": "15:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261209593636.pdf",
+              "title": "通期の業績予想の修正に関するお知らせ",
+              "time": "15:30"
+            }
+          ],
+          "company_summary": "",
+          "company_summary_source": "https://s.kabutan.jp/stocks/6596/"
+        },
+        {
+          "code": "6966",
+          "name": "三井ハイテック",
+          "title": "2027年1月期  第3四半期決算短信〔日本基準〕(連結)",
+          "time": "15:30",
+          "published_date": "2026-12-10",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261209594055.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209594055.zip",
+          "narrative": "2027年1月期  第3四半期決算短信〔日本基準〕(連結)",
+          "key_numbers": [
+            {
+              "label": "第3四半期累計 営業利益",
+              "value": "188.98億円",
+              "comparison": "92.29億円 → 188.98億円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 純利益",
+              "value": "142.43億円",
+              "comparison": "74.12億円 → 142.43億円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 経常利益",
+              "value": "190.07億円",
+              "comparison": "103.63億円 → 190.07億円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 売上高",
+              "value": "2,005.25億円",
+              "comparison": "1,629.81億円 → 2,005.25億円（前年同期比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "営業利益",
+              "current": 18898000000.0,
+              "previous": 9229000000.0,
+              "pct": 104.77,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
               "consolidated": true,
-              "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
+              "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+              "fact": "OperatingIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "純利益",
+              "current": 14243000000.0,
+              "previous": 7412000000.0,
+              "pct": 92.16,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+              "fact": "ProfitAttributableToOwnersOfParent",
+              "unit": "百万円"
+            },
+            {
+              "label": "経常利益",
+              "current": 19007000000.0,
+              "previous": 10363000000.0,
+              "pct": 83.41,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
               "fact": "OrdinaryIncome",
               "unit": "百万円"
             },
             {
               "label": "売上高",
-              "current": 14716000000.0,
-              "previous": 15712000000.0,
-              "pct": -6.34,
+              "current": 200525000000.0,
+              "previous": 162981000000.0,
+              "pct": 23.04,
               "basis": "前年同期比",
-              "period": "第1四半期累計",
+              "period": "第3四半期累計",
               "consolidated": true,
-              "context": "CurrentAccumulatedQ1Duration_ConsolidatedMember_ResultMember",
+              "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+              "fact": "NetSales",
+              "unit": "百万円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "営業利益",
+              "value": "大幅増益 +104.8%",
+              "direction": "up"
+            },
+            {
+              "label": "純利益",
+              "value": "大幅増益 +92.2%",
+              "direction": "up"
+            },
+            {
+              "label": "経常利益",
+              "value": "大幅増益 +83.4%",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "positive",
+          "impact_label": "大幅増益 +104.8%",
+          "impact_summary": "第3四半期累計営業利益が大幅増益 +104.8%（前年同期比）。第3四半期累計純利益が大幅増益 +92.2%（前年同期比）。第3四半期累計経常利益が大幅増益 +83.4%（前年同期比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261209594055.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/10 15:30発表",
+          "published_time": "15:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261209594055.pdf",
+              "title": "2027年1月期  第3四半期決算短信〔日本基準〕(連結)",
+              "time": "15:30"
+            }
+          ],
+          "company_summary": "ICリードフレームで首位級",
+          "company_summary_source": "https://s.kabutan.jp/stocks/6966/"
+        },
+        {
+          "code": "7196",
+          "name": "Casa",
+          "title": "2027年1月期 第3四半期決算短信〔日本基準〕(連結)",
+          "time": "15:30",
+          "published_date": "2026-12-10",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261209594022.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209594022.zip",
+          "narrative": "2027年1月期 第3四半期決算短信〔日本基準〕(連結)",
+          "key_numbers": [
+            {
+              "label": "第3四半期累計 純利益",
+              "value": "1.04億円",
+              "comparison": "200万円 → 1.04億円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 経常利益",
+              "value": "2.34億円",
+              "comparison": "-1.24億円 → 2.34億円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 営業利益",
+              "value": "1.82億円",
+              "comparison": "-1.97億円 → 1.82億円（前年同期比）"
+            },
+            {
+              "label": "第3四半期累計 売上高",
+              "value": "103.19億円",
+              "comparison": "95.39億円 → 103.19億円（前年同期比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "純利益",
+              "current": 104000000.0,
+              "previous": 2000000.0,
+              "pct": 5100.0,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+              "fact": "ProfitAttributableToOwnersOfParent",
+              "unit": "百万円"
+            },
+            {
+              "label": "経常利益",
+              "current": 234000000.0,
+              "previous": -124000000.0,
+              "pct": 288.71,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+              "fact": "OrdinaryIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "営業利益",
+              "current": 182000000.0,
+              "previous": -197000000.0,
+              "pct": 192.39,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
+              "fact": "OperatingIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "売上高",
+              "current": 10319000000.0,
+              "previous": 9539000000.0,
+              "pct": 8.18,
+              "basis": "前年同期比",
+              "period": "第3四半期累計",
+              "consolidated": true,
+              "context": "CurrentAccumulatedQ3Duration_ConsolidatedMember_ResultMember",
               "fact": "NetSales",
               "unit": "百万円"
             }
@@ -1123,32 +2807,163 @@
           "chips": [
             {
               "label": "純利益",
-              "value": "大幅減益",
-              "direction": "down"
+              "value": "大幅増益 +5100.0%",
+              "direction": "up"
+            },
+            {
+              "label": "経常利益",
+              "value": "黒字転換",
+              "direction": "up"
+            },
+            {
+              "label": "営業利益",
+              "value": "黒字転換",
+              "direction": "up"
             }
           ],
-          "impact_score": 85,
-          "impact_zone": "negative",
-          "impact_label": "大幅減益",
-          "impact_summary": "第1四半期累計純利益が大幅減益（前年同期比）。",
+          "impact_score": 95,
+          "impact_zone": "positive",
+          "impact_label": "大幅増益 +5100.0%",
+          "impact_summary": "第3四半期累計純利益が大幅増益 +5100.0%（前年同期比）。第3四半期累計経常利益が黒字転換（前年同期比）。第3四半期累計営業利益が黒字転換（前年同期比）。",
           "category": "重要開示",
-          "url": "https://www.release.tdnet.info/inbs/140120261209594079.pdf",
+          "url": "https://www.release.tdnet.info/inbs/140120261209594022.pdf",
           "sources": [
             "TDnet"
           ],
           "primary_source": "TDnet",
-          "published_label": "12/10 13:30発表",
-          "published_time": "13:30",
+          "published_label": "12/10 15:30発表",
+          "published_time": "15:30",
           "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
           "documents": [
             {
-              "url": "https://www.release.tdnet.info/inbs/140120261209594079.pdf",
-              "title": "2027年7月期 第1四半期決算短信〔日本基準〕(連結)",
-              "time": "13:30"
+              "url": "https://www.release.tdnet.info/inbs/140120261209594022.pdf",
+              "title": "2027年1月期 第3四半期決算短信〔日本基準〕(連結)",
+              "time": "15:30"
             }
           ],
-          "company_summary": "機能性食品素材ギャバや葉酸卵サプリを主力に販売",
-          "company_summary_source": "https://s.kabutan.jp/stocks/2929/"
+          "company_summary": "家賃債務保証の大手。賃貸管理支援、養育費保証も",
+          "company_summary_source": "https://s.kabutan.jp/stocks/7196/"
+        },
+        {
+          "code": "7640",
+          "name": "トップカルチャ",
+          "title": "2026年10月期決算短信〔日本基準〕(連結)",
+          "time": "15:30",
+          "published_date": "2026-12-10",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261209594043.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/081220261209594043.zip",
+          "narrative": "2026年10月期決算短信〔日本基準〕(連結)",
+          "key_numbers": [
+            {
+              "label": "通期 純利益",
+              "value": "15.78億円",
+              "comparison": "-7.31億円 → 15.78億円（前年同期比）"
+            },
+            {
+              "label": "通期 営業利益",
+              "value": "1.43億円",
+              "comparison": "-3.91億円 → 1.43億円（前年同期比）"
+            },
+            {
+              "label": "通期 経常利益",
+              "value": "1.03億円",
+              "comparison": "-4.76億円 → 1.03億円（前年同期比）"
+            },
+            {
+              "label": "通期 売上高",
+              "value": "196.3億円",
+              "comparison": "173.33億円 → 196.3億円（前年同期比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "純利益",
+              "current": 1578000000.0,
+              "previous": -731000000.0,
+              "pct": 315.87,
+              "basis": "前年同期比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+              "fact": "ProfitAttributableToOwnersOfParent",
+              "unit": "百万円"
+            },
+            {
+              "label": "営業利益",
+              "current": 143000000.0,
+              "previous": -391000000.0,
+              "pct": 136.57,
+              "basis": "前年同期比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+              "fact": "OperatingIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "経常利益",
+              "current": 103000000.0,
+              "previous": -476000000.0,
+              "pct": 121.64,
+              "basis": "前年同期比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+              "fact": "OrdinaryIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "売上高",
+              "current": 19630000000.0,
+              "previous": 17333000000.0,
+              "pct": 13.25,
+              "basis": "前年同期比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_ResultMember",
+              "fact": "NetSales",
+              "unit": "百万円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "純利益",
+              "value": "黒字転換",
+              "direction": "up"
+            },
+            {
+              "label": "営業利益",
+              "value": "黒字転換",
+              "direction": "up"
+            },
+            {
+              "label": "経常利益",
+              "value": "黒字転換",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "positive",
+          "impact_label": "黒字転換",
+          "impact_summary": "通期純利益が黒字転換（前年同期比）。通期営業利益が黒字転換（前年同期比）。通期経常利益が黒字転換（前年同期比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261209594043.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/10 15:30発表",
+          "published_time": "15:30",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261209594043.pdf",
+              "title": "2026年10月期決算短信〔日本基準〕(連結)",
+              "time": "15:30"
+            }
+          ],
+          "company_summary": "書籍・雑貨の複合店「蔦屋書店」展開",
+          "company_summary_source": "https://s.kabutan.jp/stocks/7640/"
         }
       ]
     }
@@ -1156,8 +2971,8 @@
   "fetch_status": "partial",
   "selection_note": "時価総額を問わず、利益の大幅増減・黒字赤字転換・業績修正・増減配・自社株買いを重要度順に掲載。比較は前年実績または前回会社予想。市場予想は未取得。",
   "empty_message": "対象日の重要開示はありません（TDnet確認済み）。",
-  "last_attempt_at": "2026-12-10T06:17:02.250080+00:00",
-  "fetched_at": "2026-12-10T15:17:01.866642+09:00",
-  "last_success_at": "2026-12-10T15:17:01.866642+09:00",
-  "valid_until": "2026-12-12T03:17:01.866642+09:00"
+  "last_attempt_at": "2026-12-10T06:32:38.648450+00:00",
+  "fetched_at": "2026-12-10T15:32:31.320378+09:00",
+  "last_success_at": "2026-12-10T15:32:31.320378+09:00",
+  "valid_until": "2026-12-12T03:32:31.320378+09:00"
 }
