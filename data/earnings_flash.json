@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T14:32:54.167727+09:00",
+  "updated_at": "2026-12-15T14:47:27.587837+09:00",
   "article_date": "2026-12-15",
   "checked_date": "2026-12-15",
   "sources": [
@@ -7,8 +7,8 @@
   ],
   "source": "TDnet 適時開示（XBRL / PDF）",
   "source_counts": {
-    "tdnet_candidates": 3,
-    "selected": 2,
+    "tdnet_candidates": 4,
+    "selected": 3,
     "document_failures": 0
   },
   "source_failures": [],
@@ -170,6 +170,140 @@
       "company_summary_source": "https://s.kabutan.jp/stocks/7604/"
     },
     {
+      "code": "4746",
+      "name": "東計電算",
+      "title": "業績予想の修正、配当予想の修正並びに株主優待制度廃止のお知らせ",
+      "time": "14:35",
+      "published_date": "2026-12-15",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261215597046.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/091220261215597046.zip",
+      "narrative": "業績予想の修正、配当予想の修正並びに株主優待制度廃止のお知らせ",
+      "key_numbers": [
+        {
+          "label": "通期 純利益",
+          "value": "78.6億円",
+          "comparison": "83.23億円 → 78.6億円（前回会社予想比）"
+        },
+        {
+          "label": "通期 売上高",
+          "value": "218.84億円",
+          "comparison": "218.84億円 → 218.84億円（前回会社予想比）"
+        },
+        {
+          "label": "通期 営業利益",
+          "value": "64.25億円",
+          "comparison": "64.25億円 → 64.25億円（前回会社予想比）"
+        },
+        {
+          "label": "通期 経常利益",
+          "value": "74.79億円",
+          "comparison": "74.79億円 → 74.79億円（前回会社予想比）"
+        },
+        {
+          "label": "期末 1株配当",
+          "value": "124円",
+          "comparison": "97.5円 → 124円（前回会社予想比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "純利益",
+          "current": 7860000000.0,
+          "previous": 8323000000.0,
+          "pct": -5.56,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "ProfitAttributableToOwnersOfParent",
+          "unit": "百万円"
+        },
+        {
+          "label": "売上高",
+          "current": 21884000000.0,
+          "previous": 21884000000.0,
+          "pct": 0.0,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "NetSales",
+          "unit": "百万円"
+        },
+        {
+          "label": "営業利益",
+          "current": 6425000000.0,
+          "previous": 6425000000.0,
+          "pct": 0.0,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "OperatingIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "経常利益",
+          "current": 7479000000.0,
+          "previous": 7479000000.0,
+          "pct": 0.0,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "OrdinaryIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "1株配当",
+          "current": 124.0,
+          "previous": 97.5,
+          "pct": 27.18,
+          "basis": "前回会社予想比",
+          "period": "期末",
+          "consolidated": false,
+          "context": "CurrentYearDuration_YearEndMember_NonConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "DividendPerShare",
+          "unit": "円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "純利益",
+          "value": "下方修正 -5.6%",
+          "direction": "down"
+        },
+        {
+          "label": "1株配当",
+          "value": "増配 +27.2%",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 90,
+      "impact_zone": "positive",
+      "impact_label": "増配 +27.2%",
+      "impact_summary": "通期純利益が下方修正 -5.6%（前回会社予想比）。期末1株配当が増配 +27.2%（前回会社予想比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261215597046.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/15 14:35発表",
+      "published_time": "14:35",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "company_explanation": "",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261215597046.pdf",
+          "title": "業績予想の修正、配当予想の修正並びに株主優待制度廃止のお知らせ",
+          "time": "14:35"
+        }
+      ],
+      "company_summary": "独立系の情報処理会社",
+      "company_summary_source": "https://s.kabutan.jp/stocks/4746/"
+    },
+    {
       "code": "4462",
       "name": "石原ケミカル",
       "title": "自己株式取得に係る事項の一部変更に関するお知らせ (会社法第165 条第2 項の規定による定款の定めに基づく自己株式の取得)",
@@ -227,7 +361,7 @@
       "company_summary_source": "https://s.kabutan.jp/stocks/4462/"
     }
   ],
-  "total": 2,
+  "total": 3,
   "groups": [
     {
       "category": "重要開示",
@@ -391,6 +525,140 @@
           "company_summary_source": "https://s.kabutan.jp/stocks/7604/"
         },
         {
+          "code": "4746",
+          "name": "東計電算",
+          "title": "業績予想の修正、配当予想の修正並びに株主優待制度廃止のお知らせ",
+          "time": "14:35",
+          "published_date": "2026-12-15",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261215597046.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/091220261215597046.zip",
+          "narrative": "業績予想の修正、配当予想の修正並びに株主優待制度廃止のお知らせ",
+          "key_numbers": [
+            {
+              "label": "通期 純利益",
+              "value": "78.6億円",
+              "comparison": "83.23億円 → 78.6億円（前回会社予想比）"
+            },
+            {
+              "label": "通期 売上高",
+              "value": "218.84億円",
+              "comparison": "218.84億円 → 218.84億円（前回会社予想比）"
+            },
+            {
+              "label": "通期 営業利益",
+              "value": "64.25億円",
+              "comparison": "64.25億円 → 64.25億円（前回会社予想比）"
+            },
+            {
+              "label": "通期 経常利益",
+              "value": "74.79億円",
+              "comparison": "74.79億円 → 74.79億円（前回会社予想比）"
+            },
+            {
+              "label": "期末 1株配当",
+              "value": "124円",
+              "comparison": "97.5円 → 124円（前回会社予想比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "純利益",
+              "current": 7860000000.0,
+              "previous": 8323000000.0,
+              "pct": -5.56,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "ProfitAttributableToOwnersOfParent",
+              "unit": "百万円"
+            },
+            {
+              "label": "売上高",
+              "current": 21884000000.0,
+              "previous": 21884000000.0,
+              "pct": 0.0,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "NetSales",
+              "unit": "百万円"
+            },
+            {
+              "label": "営業利益",
+              "current": 6425000000.0,
+              "previous": 6425000000.0,
+              "pct": 0.0,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "OperatingIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "経常利益",
+              "current": 7479000000.0,
+              "previous": 7479000000.0,
+              "pct": 0.0,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "OrdinaryIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "1株配当",
+              "current": 124.0,
+              "previous": 97.5,
+              "pct": 27.18,
+              "basis": "前回会社予想比",
+              "period": "期末",
+              "consolidated": false,
+              "context": "CurrentYearDuration_YearEndMember_NonConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "DividendPerShare",
+              "unit": "円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "純利益",
+              "value": "下方修正 -5.6%",
+              "direction": "down"
+            },
+            {
+              "label": "1株配当",
+              "value": "増配 +27.2%",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 90,
+          "impact_zone": "positive",
+          "impact_label": "増配 +27.2%",
+          "impact_summary": "通期純利益が下方修正 -5.6%（前回会社予想比）。期末1株配当が増配 +27.2%（前回会社予想比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261215597046.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/15 14:35発表",
+          "published_time": "14:35",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "company_explanation": "",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261215597046.pdf",
+              "title": "業績予想の修正、配当予想の修正並びに株主優待制度廃止のお知らせ",
+              "time": "14:35"
+            }
+          ],
+          "company_summary": "独立系の情報処理会社",
+          "company_summary_source": "https://s.kabutan.jp/stocks/4746/"
+        },
+        {
           "code": "4462",
           "name": "石原ケミカル",
           "title": "自己株式取得に係る事項の一部変更に関するお知らせ (会社法第165 条第2 項の規定による定款の定めに基づく自己株式の取得)",
@@ -453,8 +721,8 @@
   "fetch_status": "ok",
   "selection_note": "時価総額を問わず、利益の大幅増減・黒字赤字転換・業績修正・増減配・自社株買いを重要度順に掲載。比較は前年実績または前回会社予想。市場予想は未取得。",
   "empty_message": "対象日の重要開示はありません（TDnet確認済み）。",
-  "last_attempt_at": "2026-12-15T05:32:55.280470+00:00",
-  "fetched_at": "2026-12-15T14:32:54.167727+09:00",
-  "last_success_at": "2026-12-15T14:32:54.167727+09:00",
-  "valid_until": "2026-12-17T02:32:54.167727+09:00"
+  "last_attempt_at": "2026-12-15T05:47:28.712192+00:00",
+  "fetched_at": "2026-12-15T14:47:27.587837+09:00",
+  "last_success_at": "2026-12-15T14:47:27.587837+09:00",
+  "valid_until": "2026-12-17T02:47:27.587837+09:00"
 }
