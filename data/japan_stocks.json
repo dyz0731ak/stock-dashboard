@@ -1,63 +1,61 @@
 {
-  "updated_at": "2026-12-16T23:47:30.348020+09:00",
-  "last_attempt_at": "2026-12-16T23:47:30.348040+09:00",
-  "source": "jpx_yfinance",
-  "source_label": "JPX公式上場銘柄一覧 × Yahoo Finance日足",
-  "source_url": "https://www.jpx.co.jp/markets/statistics-equities/misc/01.html",
+  "updated_at": "2026-12-17T00:02:36.648585+09:00",
+  "last_attempt_at": "2026-12-17T00:02:36.648602+09:00",
+  "source": "kabutan_mobile",
+  "source_label": "株探 東証P/S/Gの値上がり率ランキング（15分遅延）",
+  "source_url": "https://s.kabutan.jp/warnings/price_increase/",
   "scope": "東証全市場（プライム・スタンダード・グロース）",
-  "ranking_definition": "JPX上場内国株式の前日比・値上がり率上位30銘柄",
+  "ranking_definition": "前日比・値上がり率上位30銘柄",
   "ranking_count": 30,
-  "prices_fetched_at": "2026-12-16T14:46:08.794709+00:00",
-  "price_time_precision": "day",
-  "as_of": null,
-  "fetch_status": "ok",
-  "fetch_warning": "",
+  "prices_fetched_at": "2026-12-16T16:00:00+09:00",
+  "price_time_precision": "minute",
+  "as_of": "2026-12-16T16:00:00+09:00",
+  "fetch_status": "fallback",
+  "fetch_warning": "Yahoo日足の取得に失敗したため、株探の市場日時を検証して上位30件を表示",
   "source_attempts": [
     {
       "source": "yfinance_retry",
       "status": "ok",
-      "missing": 51,
-      "retried": 51,
-      "recovered": 1,
-      "first_pass_seconds": 76.3,
-      "total_seconds": 80.7
+      "missing": 3689,
+      "retried": 0,
+      "recovered": 0,
+      "first_pass_seconds": 64.6,
+      "total_seconds": 64.6
     },
     {
       "source": "yfinance_bulk",
       "status": "partial",
-      "prices_fetched_at": "2026-12-16T14:46:08.794709+00:00",
+      "prices_fetched_at": "2026-12-16T15:01:29.754567+00:00",
       "universe_count": 3689,
-      "quoted_count": 3639,
-      "coverage": 0.9864,
+      "quoted_count": 0,
+      "coverage": 0.0,
       "session_date": "2026-12-16"
+    },
+    {
+      "source": "kabutan_mobile",
+      "status": "ok",
+      "count": 40,
+      "as_of": "2026-12-16T16:00:00+09:00",
+      "url": "https://s.kabutan.jp/warnings/price_increase/"
     }
   ],
-  "coverage": {
-    "prices_fetched_at": "2026-12-16T14:46:08.794709+00:00",
-    "universe_count": 3689,
-    "quoted_count": 3639,
-    "coverage": 0.9864
-  },
+  "coverage": {},
   "session_date": "2026-12-16",
   "is_fallback": false,
-  "stop_high_count": 6,
-  "near_stop_count": 24,
+  "stop_high_count": 10,
+  "near_stop_count": 20,
   "all_stocks": [
     {
       "code": "6721",
       "name": "ウインテスト",
       "market": "東証S",
-      "sector": "電気機器",
       "price": 148.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 45.0,
-      "change_pct": 43.689,
-      "volume": 23356700,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 43.69,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 23356700.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -182,8 +180,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           78.0,
@@ -308,8 +305,7 @@
           106.0,
           103.0,
           102.0,
-          101.0,
-          120.0
+          101.0
         ],
         "highs": [
           78.0,
@@ -434,8 +430,7 @@
           111.0,
           106.0,
           103.0,
-          105.0,
-          153.0
+          105.0
         ],
         "lows": [
           69.0,
@@ -560,8 +555,7 @@
           104.0,
           102.0,
           101.0,
-          101.0,
-          118.0
+          101.0
         ],
         "closes": [
           73.0,
@@ -686,8 +680,7 @@
           108.0,
           103.0,
           102.0,
-          103.0,
-          148.0
+          103.0
         ],
         "volumes": [
           986100,
@@ -812,28 +805,27 @@
           1301600,
           699700,
           874600,
-          562700,
-          23356700
+          562700
         ]
       },
+      "sector": "電気機器",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "7776",
       "name": "セルシード",
       "market": "東証G",
-      "sector": "精密機器",
       "price": 208.0,
-      "stop_high_price": 208.0,
-      "is_stop_high": true,
       "change_amount": 50.0,
-      "change_pct": 31.646,
-      "volume": 18723500,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 31.65,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": true,
+      "volume": 18723500.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -958,8 +950,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           214.0,
@@ -1084,8 +1075,7 @@
           157.0,
           155.0,
           155.0,
-          159.0,
-          162.0
+          159.0
         ],
         "highs": [
           215.0,
@@ -1210,8 +1200,7 @@
           164.0,
           157.0,
           160.0,
-          168.0,
-          208.0
+          168.0
         ],
         "lows": [
           210.0,
@@ -1336,8 +1325,7 @@
           156.0,
           153.0,
           151.0,
-          155.0,
-          157.0
+          155.0
         ],
         "closes": [
           215.0,
@@ -1462,8 +1450,7 @@
           162.0,
           156.0,
           160.0,
-          158.0,
-          208.0
+          158.0
         ],
         "volumes": [
           175100,
@@ -1588,28 +1575,27 @@
           207900,
           200800,
           262200,
-          373300,
-          18723500
+          373300
         ]
       },
+      "sector": "精密機器",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "2667",
       "name": "イメージ ワン",
       "market": "東証S",
-      "sector": "卸売業",
       "price": 99.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 23.0,
-      "change_pct": 30.263,
-      "volume": 9996300,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 30.26,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 9996300.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -1734,8 +1720,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           129.0,
@@ -1860,8 +1845,7 @@
           73.0,
           86.0,
           89.0,
-          78.0,
-          86.0
+          78.0
         ],
         "highs": [
           129.0,
@@ -1986,8 +1970,7 @@
           73.0,
           101.0,
           93.0,
-          79.0,
-          102.0
+          79.0
         ],
         "lows": [
           111.0,
@@ -2112,8 +2095,7 @@
           70.0,
           79.0,
           75.0,
-          73.0,
-          85.0
+          73.0
         ],
         "closes": [
           116.0,
@@ -2238,8 +2220,7 @@
           71.0,
           79.0,
           78.0,
-          76.0,
-          99.0
+          76.0
         ],
         "volumes": [
           633100,
@@ -2364,28 +2345,27 @@
           267700,
           13393900,
           4517600,
-          988600,
-          9996300
+          988600
         ]
       },
+      "sector": "卸売業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "184A",
       "name": "学びエイド",
       "market": "東証G",
-      "sector": "情報・通信業",
       "price": 400.0,
-      "stop_high_price": 400.0,
-      "is_stop_high": true,
       "change_amount": 80.0,
       "change_pct": 25.0,
-      "volume": 6600,
-      "description": null,
-      "industry": null,
-      "website": null,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": true,
+      "volume": 6600.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -2510,8 +2490,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           311.0,
@@ -2636,8 +2615,7 @@
           344.0,
           330.0,
           338.0,
-          326.0,
-          400.0
+          326.0
         ],
         "highs": [
           312.0,
@@ -2762,8 +2740,7 @@
           344.0,
           338.0,
           344.0,
-          342.0,
-          400.0
+          342.0
         ],
         "lows": [
           298.0,
@@ -2888,8 +2865,7 @@
           330.0,
           330.0,
           329.0,
-          320.0,
-          400.0
+          320.0
         ],
         "closes": [
           301.0,
@@ -3014,8 +2990,7 @@
           330.0,
           338.0,
           330.0,
-          320.0,
-          400.0
+          320.0
         ],
         "volumes": [
           10800,
@@ -3140,28 +3115,27 @@
           1900,
           900,
           12200,
-          10700,
-          6600
+          10700
         ]
       },
+      "sector": "情報・通信業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "4847",
       "name": "インテリジェント ウェイブ",
       "market": "東証P",
-      "sector": "情報・通信業",
       "price": 2131.0,
-      "stop_high_price": 2131.0,
-      "is_stop_high": true,
       "change_amount": 400.0,
-      "change_pct": 23.108,
-      "volume": 8700,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 23.11,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": true,
+      "volume": 8700.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -3286,8 +3260,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           916.11,
@@ -3412,8 +3385,7 @@
           1633.0,
           1601.0,
           1680.0,
-          1675.0,
-          2131.0
+          1675.0
         ],
         "highs": [
           918.06,
@@ -3538,8 +3510,7 @@
           1660.0,
           1661.0,
           1688.0,
-          1748.0,
-          2131.0
+          1748.0
         ],
         "lows": [
           905.34,
@@ -3664,8 +3635,7 @@
           1621.0,
           1601.0,
           1658.0,
-          1675.0,
-          2131.0
+          1675.0
         ],
         "closes": [
           906.3,
@@ -3790,8 +3760,7 @@
           1631.0,
           1660.0,
           1675.0,
-          1731.0,
-          2131.0
+          1731.0
         ],
         "volumes": [
           38600,
@@ -3916,28 +3885,27 @@
           72400,
           85800,
           91400,
-          180500,
-          8700
+          180500
         ]
       },
+      "sector": "情報・通信業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "5218",
       "name": "オハラ",
       "market": "東証S",
-      "sector": "ガラス・土石製品",
       "price": 2143.0,
-      "stop_high_price": 2143.0,
-      "is_stop_high": true,
       "change_amount": 400.0,
-      "change_pct": 22.949,
-      "volume": 1239900,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 22.95,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": true,
+      "volume": 1239900.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -4062,8 +4030,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           1491.59,
@@ -4188,8 +4155,7 @@
           1652.0,
           1632.0,
           1652.0,
-          1700.0,
-          1950.0
+          1700.0
         ],
         "highs": [
           1541.84,
@@ -4314,8 +4280,7 @@
           1738.0,
           1668.0,
           1704.0,
-          1760.0,
-          2143.0
+          1760.0
         ],
         "lows": [
           1460.06,
@@ -4440,8 +4405,7 @@
           1640.0,
           1617.0,
           1652.0,
-          1694.0,
-          1927.0
+          1694.0
         ],
         "closes": [
           1525.1,
@@ -4566,8 +4530,7 @@
           1683.0,
           1622.0,
           1691.0,
-          1743.0,
-          2143.0
+          1743.0
         ],
         "volumes": [
           144500,
@@ -4692,28 +4655,27 @@
           96500,
           57700,
           74000,
-          176800,
-          1239900
+          176800
         ]
       },
+      "sector": "ガラス・土石製品",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "3624",
       "name": "アクセルマーク",
       "market": "東証G",
-      "sector": "情報・通信業",
       "price": 164.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 28.0,
-      "change_pct": 20.588,
-      "volume": 12362800,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 20.59,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 12362800.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -4838,8 +4800,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           61.0,
@@ -4964,8 +4925,7 @@
           104.0,
           112.0,
           108.0,
-          115.0,
-          134.0
+          115.0
         ],
         "highs": [
           63.0,
@@ -5090,8 +5050,7 @@
           120.0,
           126.0,
           123.0,
-          139.0,
-          176.0
+          139.0
         ],
         "lows": [
           60.0,
@@ -5216,8 +5175,7 @@
           102.0,
           106.0,
           97.0,
-          113.0,
-          133.0
+          113.0
         ],
         "closes": [
           62.0,
@@ -5342,8 +5300,7 @@
           114.0,
           108.0,
           114.0,
-          136.0,
-          164.0
+          136.0
         ],
         "volumes": [
           512300,
@@ -5468,28 +5425,27 @@
           2401900,
           2562100,
           3495600,
-          4520600,
-          12362800
+          4520600
         ]
       },
+      "sector": "情報・通信業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "9163",
       "name": "ナレルグループ",
       "market": "東証G",
-      "sector": "サービス業",
       "price": 2396.0,
-      "stop_high_price": 2396.0,
-      "is_stop_high": true,
       "change_amount": 400.0,
       "change_pct": 20.04,
-      "volume": 20300,
-      "description": null,
-      "industry": null,
-      "website": null,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": true,
+      "volume": 20300.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -5614,8 +5570,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           2131.56,
@@ -5740,8 +5695,7 @@
           1986.0,
           1969.0,
           1959.0,
-          2000.0,
-          2396.0
+          2000.0
         ],
         "highs": [
           2135.46,
@@ -5866,8 +5820,7 @@
           2001.0,
           1977.0,
           1996.0,
-          2040.0,
-          2396.0
+          2040.0
         ],
         "lows": [
           2106.23,
@@ -5992,8 +5945,7 @@
           1981.0,
           1951.0,
           1958.0,
-          1995.0,
-          2396.0
+          1995.0
         ],
         "closes": [
           2126.7,
@@ -6118,8 +6070,7 @@
           1985.0,
           1959.0,
           1995.0,
-          1996.0,
-          2396.0
+          1996.0
         ],
         "volumes": [
           23300,
@@ -6244,28 +6195,27 @@
           36400,
           29200,
           24500,
-          73500,
-          20300
+          73500
         ]
       },
+      "sector": "サービス業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "2175",
       "name": "エス・エム・エス",
       "market": "東証P",
-      "sector": "サービス業",
       "price": 2967.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 447.0,
-      "change_pct": 17.738,
-      "volume": 415100,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 17.74,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 415100.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -6390,8 +6340,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           2000.0,
@@ -6516,8 +6465,7 @@
           2652.0,
           2575.0,
           2548.0,
-          2521.0,
-          2522.0
+          2521.0
         ],
         "highs": [
           2012.0,
@@ -6642,8 +6590,7 @@
           2673.0,
           2608.0,
           2581.0,
-          2570.0,
-          2967.0
+          2570.0
         ],
         "lows": [
           1986.0,
@@ -6768,8 +6715,7 @@
           2622.0,
           2535.0,
           2511.0,
-          2518.0,
-          2459.0
+          2518.0
         ],
         "closes": [
           1997.0,
@@ -6894,8 +6840,7 @@
           2625.0,
           2538.0,
           2521.0,
-          2520.0,
-          2967.0
+          2520.0
         ],
         "volumes": [
           230000,
@@ -7020,28 +6965,27 @@
           259500,
           268900,
           268200,
-          218800,
-          415100
+          218800
         ]
       },
+      "sector": "サービス業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "212A",
       "name": "フィットイージー",
       "market": "東証P",
-      "sector": "サービス業",
       "price": 3495.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 504.0,
-      "change_pct": 16.851,
-      "volume": 1299700,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 16.85,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": true,
+      "volume": 1299700.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -7166,8 +7110,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           2568.31,
@@ -7292,8 +7235,7 @@
           2868.0,
           2900.0,
           2900.0,
-          2970.0,
-          3465.0
+          2970.0
         ],
         "highs": [
           2723.87,
@@ -7418,8 +7360,7 @@
           2968.0,
           2940.0,
           2985.0,
-          3030.0,
-          3495.0
+          3030.0
         ],
         "lows": [
           2536.6,
@@ -7544,8 +7485,7 @@
           2868.0,
           2850.0,
           2877.0,
-          2970.0,
-          3305.0
+          2970.0
         ],
         "closes": [
           2696.1,
@@ -7670,8 +7610,7 @@
           2928.0,
           2850.0,
           2950.0,
-          2991.0,
-          3495.0
+          2991.0
         ],
         "volumes": [
           345200,
@@ -7796,28 +7735,27 @@
           267500,
           111600,
           228100,
-          350300,
-          1299700
+          350300
         ]
       },
+      "sector": "サービス業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "3565",
       "name": "アセンテック",
       "market": "東証S",
-      "sector": "卸売業",
       "price": 494.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 70.0,
-      "change_pct": 16.509,
-      "volume": 1577500,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 16.51,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 1577500.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -7942,8 +7880,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           390.68,
@@ -8068,8 +8005,7 @@
           442.0,
           425.0,
           425.0,
-          414.0,
-          453.0
+          414.0
         ],
         "highs": [
           433.98,
@@ -8194,8 +8130,7 @@
           444.0,
           434.0,
           431.0,
-          431.0,
-          500.0
+          431.0
         ],
         "lows": [
           387.73,
@@ -8320,8 +8255,7 @@
           430.0,
           420.0,
           416.0,
-          408.0,
-          451.0
+          408.0
         ],
         "closes": [
           412.3,
@@ -8446,8 +8380,7 @@
           431.0,
           423.0,
           417.0,
-          424.0,
-          494.0
+          424.0
         ],
         "volumes": [
           955200,
@@ -8572,28 +8505,27 @@
           135600,
           155600,
           106500,
-          297000,
-          1577500
+          297000
         ]
       },
+      "sector": "卸売業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "6433",
       "name": "ヒーハイスト",
       "market": "東証S",
-      "sector": "機械",
       "price": 851.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 113.0,
-      "change_pct": 15.312,
-      "volume": 1023000,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 15.31,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 1023000.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -8718,8 +8650,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           1038.0,
@@ -8844,8 +8775,7 @@
           769.0,
           759.0,
           743.0,
-          725.0,
-          715.0
+          725.0
         ],
         "highs": [
           1050.0,
@@ -8970,8 +8900,7 @@
           798.0,
           760.0,
           765.0,
-          759.0,
-          888.0
+          759.0
         ],
         "lows": [
           998.0,
@@ -9096,8 +9025,7 @@
           759.0,
           730.0,
           727.0,
-          720.0,
-          703.0
+          720.0
         ],
         "closes": [
           1005.0,
@@ -9222,8 +9150,7 @@
           789.0,
           730.0,
           732.0,
-          738.0,
-          851.0
+          738.0
         ],
         "volumes": [
           140800,
@@ -9348,28 +9275,27 @@
           42900,
           30200,
           31100,
-          35400,
-          1023000
+          35400
         ]
       },
+      "sector": "機械",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "6324",
       "name": "ハーモニック・ドライブ・システムズ",
       "market": "東証P",
-      "sector": "機械",
       "price": 5413.0,
-      "stop_high_price": 5413.0,
-      "is_stop_high": true,
       "change_amount": 700.0,
-      "change_pct": 14.853,
-      "volume": 3790700,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 14.85,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": true,
+      "volume": 3790700.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -9494,8 +9420,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           6956.93,
@@ -9620,8 +9545,7 @@
           4800.0,
           4555.0,
           4785.0,
-          4650.0,
-          4770.0
+          4650.0
         ],
         "highs": [
           7146.58,
@@ -9746,8 +9670,7 @@
           4869.0,
           4863.0,
           4858.0,
-          4865.0,
-          5413.0
+          4865.0
         ],
         "lows": [
           6717.38,
@@ -9872,8 +9795,7 @@
           4563.0,
           4474.0,
           4567.0,
-          4597.0,
-          4738.0
+          4597.0
         ],
         "closes": [
           6986.9,
@@ -9998,8 +9920,7 @@
           4823.0,
           4715.0,
           4682.0,
-          4713.0,
-          5413.0
+          4713.0
         ],
         "volumes": [
           1234800,
@@ -10124,28 +10045,27 @@
           1974500,
           2650600,
           1386400,
-          1399000,
-          3790700
+          1399000
         ]
       },
+      "sector": "機械",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "6049",
       "name": "イトクロ",
       "market": "東証G",
-      "sector": "サービス業",
       "price": 259.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 33.0,
-      "change_pct": 14.602,
-      "volume": 422800,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 14.6,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 422800.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -10270,8 +10190,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           252.0,
@@ -10396,8 +10315,7 @@
           238.0,
           239.0,
           238.0,
-          227.0,
-          250.0
+          227.0
         ],
         "highs": [
           261.0,
@@ -10522,8 +10440,7 @@
           242.0,
           249.0,
           238.0,
-          229.0,
-          266.0
+          229.0
         ],
         "lows": [
           241.0,
@@ -10648,8 +10565,7 @@
           238.0,
           239.0,
           227.0,
-          224.0,
-          243.0
+          224.0
         ],
         "closes": [
           249.0,
@@ -10774,8 +10690,7 @@
           240.0,
           244.0,
           228.0,
-          226.0,
-          259.0
+          226.0
         ],
         "volumes": [
           33700,
@@ -10900,28 +10815,27 @@
           10700,
           30100,
           28500,
-          28900,
-          422800
+          28900
         ]
       },
+      "sector": "サービス業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "460A",
       "name": "BRANU",
       "market": "東証G",
-      "sector": "情報・通信業",
       "price": 1439.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 168.0,
-      "change_pct": 13.218,
-      "volume": 267500,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 13.22,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 267500.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -11046,8 +10960,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           870.0,
@@ -11172,8 +11085,7 @@
           1134.0,
           1090.0,
           1139.0,
-          1330.0,
-          1241.0
+          1330.0
         ],
         "highs": [
           945.0,
@@ -11298,8 +11210,7 @@
           1146.0,
           1133.0,
           1253.0,
-          1354.0,
-          1440.0
+          1354.0
         ],
         "lows": [
           778.0,
@@ -11424,8 +11335,7 @@
           1112.0,
           1090.0,
           1108.0,
-          1210.0,
-          1215.0
+          1210.0
         ],
         "closes": [
           778.0,
@@ -11550,8 +11460,7 @@
           1120.0,
           1108.0,
           1210.0,
-          1271.0,
-          1439.0
+          1271.0
         ],
         "volumes": [
           179800,
@@ -11676,28 +11585,27 @@
           21100,
           23400,
           136200,
-          511100,
-          267500
+          511100
         ]
       },
+      "sector": "情報・通信業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "7238",
       "name": "曙ブレーキ工業",
       "market": "東証P",
-      "sector": "輸送用機器",
       "price": 114.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 13.0,
-      "change_pct": 12.871,
-      "volume": 7182900,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 12.87,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 7182900.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -11822,8 +11730,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           113.0,
@@ -11948,8 +11855,7 @@
           100.0,
           99.0,
           100.0,
-          102.0,
-          100.0
+          102.0
         ],
         "highs": [
           113.0,
@@ -12074,8 +11980,7 @@
           101.0,
           101.0,
           102.0,
-          102.0,
-          125.0
+          102.0
         ],
         "lows": [
           110.0,
@@ -12200,8 +12105,7 @@
           98.0,
           99.0,
           100.0,
-          100.0,
-          99.0
+          100.0
         ],
         "closes": [
           111.0,
@@ -12326,8 +12230,7 @@
           100.0,
           99.0,
           101.0,
-          101.0,
-          114.0
+          101.0
         ],
         "volumes": [
           798400,
@@ -12452,28 +12355,27 @@
           1469100,
           1520000,
           1826900,
-          1425000,
-          7182900
+          1425000
         ]
       },
+      "sector": "輸送用機器",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "8918",
       "name": "ランド",
       "market": "東証S",
-      "sector": "不動産業",
       "price": 9.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 1.0,
       "change_pct": 12.5,
-      "volume": 152639800,
-      "description": null,
-      "industry": null,
-      "website": null,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 152639800.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -12598,8 +12500,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           10.0,
@@ -12724,7 +12625,6 @@
           9.0,
           9.0,
           8.0,
-          9.0,
           9.0
         ],
         "highs": [
@@ -12850,7 +12750,6 @@
           9.0,
           9.0,
           9.0,
-          9.0,
           9.0
         ],
         "lows": [
@@ -12964,7 +12863,6 @@
           7.0,
           7.0,
           7.0,
-          8.0,
           8.0,
           8.0,
           8.0,
@@ -13102,8 +13000,7 @@
           9.0,
           9.0,
           9.0,
-          8.0,
-          9.0
+          8.0
         ],
         "volumes": [
           205656600,
@@ -13228,28 +13125,27 @@
           162741800,
           167885400,
           169436800,
-          158113400,
-          152639800
+          158113400
         ]
       },
+      "sector": "不動産業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "7600",
       "name": "日本エム・ディ・エム",
       "market": "東証S",
-      "sector": "精密機器",
       "price": 251.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 23.0,
-      "change_pct": 10.088,
-      "volume": 1098800,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 10.09,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 1098800.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -13374,8 +13270,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           810.0,
@@ -13500,8 +13395,7 @@
           226.0,
           225.0,
           219.0,
-          223.0,
-          231.0
+          223.0
         ],
         "highs": [
           817.0,
@@ -13626,8 +13520,7 @@
           233.0,
           225.0,
           233.0,
-          231.0,
-          257.0
+          231.0
         ],
         "lows": [
           790.0,
@@ -13752,8 +13645,7 @@
           226.0,
           217.0,
           219.0,
-          223.0,
-          229.0
+          223.0
         ],
         "closes": [
           805.0,
@@ -13878,8 +13770,7 @@
           229.0,
           219.0,
           228.0,
-          228.0,
-          251.0
+          228.0
         ],
         "volumes": [
           387900,
@@ -14004,28 +13895,27 @@
           193000,
           393200,
           512700,
-          354300,
-          1098800
+          354300
         ]
       },
+      "sector": "精密機器",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "5240",
       "name": "monoAI technology",
       "market": "東証G",
-      "sector": "情報・通信業",
       "price": 131.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 12.0,
-      "change_pct": 10.084,
-      "volume": 8859600,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 10.08,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 8859600.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -14150,8 +14040,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           125.0,
@@ -14276,8 +14165,7 @@
           112.0,
           114.0,
           115.0,
-          126.0,
-          122.0
+          126.0
         ],
         "highs": [
           125.0,
@@ -14402,8 +14290,7 @@
           118.0,
           114.0,
           136.0,
-          126.0,
-          168.0
+          126.0
         ],
         "lows": [
           120.0,
@@ -14528,8 +14415,7 @@
           112.0,
           111.0,
           115.0,
-          116.0,
-          117.0
+          116.0
         ],
         "closes": [
           124.0,
@@ -14654,8 +14540,7 @@
           115.0,
           112.0,
           116.0,
-          119.0,
-          131.0
+          119.0
         ],
         "volumes": [
           47800,
@@ -14780,28 +14665,27 @@
           59900,
           62400,
           1886800,
-          305300,
-          8859600
+          305300
         ]
       },
+      "sector": "情報・通信業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "6522",
       "name": "アスタリスク",
       "market": "東証G",
-      "sector": "電気機器",
       "price": 980.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 89.0,
-      "change_pct": 9.989,
-      "volume": 1779000,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 9.99,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 1779000.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -14926,8 +14810,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           720.0,
@@ -15052,8 +14935,7 @@
           745.0,
           820.0,
           800.0,
-          849.0,
-          906.0
+          849.0
         ],
         "highs": [
           727.0,
@@ -15178,8 +15060,7 @@
           880.0,
           894.0,
           847.0,
-          895.0,
-          1000.0
+          895.0
         ],
         "lows": [
           705.0,
@@ -15304,8 +15185,7 @@
           736.0,
           805.0,
           759.0,
-          835.0,
-          865.0
+          835.0
         ],
         "closes": [
           720.0,
@@ -15430,8 +15310,7 @@
           828.0,
           828.0,
           824.0,
-          891.0,
-          980.0
+          891.0
         ],
         "volumes": [
           98600,
@@ -15556,28 +15435,27 @@
           1612500,
           1828200,
           923000,
-          1054700,
-          1779000
+          1054700
         ]
       },
+      "sector": "電気機器",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "8946",
       "name": "ASIAN STAR",
       "market": "東証S",
-      "sector": "不動産業",
       "price": 67.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 6.0,
-      "change_pct": 9.836,
-      "volume": 415100,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 9.84,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": true,
+      "volume": 415100.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -15702,8 +15580,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           73.0,
@@ -15828,8 +15705,7 @@
           59.0,
           59.0,
           59.0,
-          61.0,
-          62.0
+          61.0
         ],
         "highs": [
           75.0,
@@ -15954,8 +15830,7 @@
           60.0,
           60.0,
           61.0,
-          63.0,
-          67.0
+          63.0
         ],
         "lows": [
           73.0,
@@ -16080,8 +15955,7 @@
           59.0,
           58.0,
           59.0,
-          60.0,
-          61.0
+          60.0
         ],
         "closes": [
           74.0,
@@ -16206,8 +16080,7 @@
           60.0,
           59.0,
           61.0,
-          61.0,
-          67.0
+          61.0
         ],
         "volumes": [
           49100,
@@ -16332,28 +16205,27 @@
           46600,
           76400,
           31400,
-          169800,
-          415100
+          169800
         ]
       },
+      "sector": "不動産業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "3388",
       "name": "明治電機工業",
       "market": "東証P",
-      "sector": "卸売業",
       "price": 2161.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 186.0,
-      "change_pct": 9.418,
-      "volume": 310400,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 9.42,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 310400.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -16478,8 +16350,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           2062.94,
@@ -16604,8 +16475,7 @@
           1937.0,
           1900.0,
           1923.0,
-          1942.0,
-          2055.0
+          1942.0
         ],
         "highs": [
           2062.94,
@@ -16730,8 +16600,7 @@
           1946.0,
           1926.0,
           1946.0,
-          1976.0,
-          2193.0
+          1976.0
         ],
         "lows": [
           2011.02,
@@ -16856,8 +16725,7 @@
           1922.0,
           1900.0,
           1923.0,
-          1941.0,
-          2045.0
+          1941.0
         ],
         "closes": [
           2018.9,
@@ -16982,8 +16850,7 @@
           1924.0,
           1919.0,
           1942.0,
-          1975.0,
-          2161.0
+          1975.0
         ],
         "volumes": [
           19300,
@@ -17108,28 +16975,27 @@
           27500,
           21300,
           15600,
-          24400,
-          310400
+          24400
         ]
       },
+      "sector": "卸売業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "9236",
       "name": "ジャパンM&Aソリューション",
       "market": "東証G",
-      "sector": "サービス業",
       "price": 1634.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 139.0,
-      "change_pct": 9.298,
-      "volume": 9400,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 9.3,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 9400.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -17254,8 +17120,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           994.86,
@@ -17380,8 +17245,7 @@
           1550.0,
           1551.0,
           1696.0,
-          1559.0,
-          1496.0
+          1559.0
         ],
         "highs": [
           998.83,
@@ -17506,8 +17370,7 @@
           1569.0,
           1941.0,
           1696.0,
-          1573.0,
-          1634.0
+          1573.0
         ],
         "lows": [
           967.09,
@@ -17632,8 +17495,7 @@
           1529.0,
           1550.0,
           1562.0,
-          1428.0,
-          1496.0
+          1428.0
         ],
         "closes": [
           971.1,
@@ -17758,8 +17620,7 @@
           1543.0,
           1941.0,
           1587.0,
-          1495.0,
-          1634.0
+          1495.0
         ],
         "volumes": [
           10100,
@@ -17884,28 +17745,27 @@
           4900,
           36100,
           36700,
-          12600,
-          9400
+          12600
         ]
       },
+      "sector": "サービス業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "7713",
       "name": "シグマ光機",
       "market": "東証S",
-      "sector": "精密機器",
       "price": 2936.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 223.0,
       "change_pct": 8.22,
-      "volume": 97600,
-      "description": null,
-      "industry": null,
-      "website": null,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 97600.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -18030,8 +17890,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           2077.55,
@@ -18156,8 +18015,7 @@
           2850.0,
           2666.0,
           2741.0,
-          2623.0,
-          2664.0
+          2623.0
         ],
         "highs": [
           2139.88,
@@ -18282,8 +18140,7 @@
           2911.0,
           2707.0,
           2746.0,
-          2729.0,
-          2983.0
+          2729.0
         ],
         "lows": [
           2036.99,
@@ -18408,8 +18265,7 @@
           2755.0,
           2650.0,
           2623.0,
-          2617.0,
-          2632.0
+          2617.0
         ],
         "closes": [
           2112.2,
@@ -18534,8 +18390,7 @@
           2805.0,
           2671.0,
           2655.0,
-          2713.0,
-          2936.0
+          2713.0
         ],
         "volumes": [
           44600,
@@ -18660,28 +18515,27 @@
           45300,
           55600,
           36600,
-          34200,
-          97600
+          34200
         ]
       },
+      "sector": "精密機器",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "4124",
       "name": "大阪油化工業",
       "market": "東証S",
-      "sector": "化学",
       "price": 4400.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 330.0,
-      "change_pct": 8.108,
-      "volume": 6300,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 8.11,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 6300.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -18806,8 +18660,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           2486.37,
@@ -18932,8 +18785,7 @@
           3900.0,
           3900.0,
           3940.0,
-          3980.0,
-          4150.0
+          3980.0
         ],
         "highs": [
           2486.37,
@@ -19058,8 +18910,7 @@
           3945.0,
           3900.0,
           3985.0,
-          4140.0,
-          4410.0
+          4140.0
         ],
         "lows": [
           2478.47,
@@ -19184,8 +19035,7 @@
           3825.0,
           3800.0,
           3810.0,
-          3910.0,
-          4150.0
+          3910.0
         ],
         "closes": [
           2478.5,
@@ -19310,8 +19160,7 @@
           3945.0,
           3800.0,
           3975.0,
-          4070.0,
-          4400.0
+          4070.0
         ],
         "volumes": [
           1400,
@@ -19436,28 +19285,27 @@
           2400,
           2000,
           2200,
-          4000,
-          6300
+          4000
         ]
       },
+      "sector": "化学",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "3280",
       "name": "エストラスト",
       "market": "東証S",
-      "sector": "不動産業",
       "price": 1033.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 77.0,
-      "change_pct": 8.054,
-      "volume": 46000,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 8.05,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 46000.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -19582,8 +19430,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           943.51,
@@ -19708,8 +19555,7 @@
           975.0,
           972.0,
           978.0,
-          970.0,
-          965.0
+          970.0
         ],
         "highs": [
           957.25,
@@ -19834,8 +19680,7 @@
           981.0,
           985.0,
           978.0,
-          970.0,
-          1040.0
+          970.0
         ],
         "lows": [
           943.51,
@@ -19960,8 +19805,7 @@
           972.0,
           966.0,
           967.0,
-          926.0,
-          965.0
+          926.0
         ],
         "closes": [
           952.3,
@@ -20086,8 +19930,7 @@
           972.0,
           970.0,
           970.0,
-          956.0,
-          1033.0
+          956.0
         ],
         "volumes": [
           10500,
@@ -20212,28 +20055,27 @@
           4100,
           5900,
           3800,
-          9700,
-          46000
+          9700
         ]
       },
+      "sector": "不動産業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "3415",
       "name": "TOKYO BASE",
       "market": "東証P",
-      "sector": "小売業",
       "price": 340.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 25.0,
-      "change_pct": 7.937,
-      "volume": 2531300,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 7.94,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": true,
+      "volume": 2531300.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -20358,8 +20200,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           372.0,
@@ -20484,8 +20325,7 @@
           316.0,
           315.0,
           314.0,
-          317.0,
-          354.0
+          317.0
         ],
         "highs": [
           372.0,
@@ -20610,8 +20450,7 @@
           321.0,
           317.0,
           322.0,
-          320.0,
-          366.0
+          320.0
         ],
         "lows": [
           324.0,
@@ -20736,8 +20575,7 @@
           316.0,
           311.0,
           314.0,
-          314.0,
-          333.0
+          314.0
         ],
         "closes": [
           336.0,
@@ -20862,8 +20700,7 @@
           318.0,
           312.0,
           321.0,
-          315.0,
-          340.0
+          315.0
         ],
         "volumes": [
           2607300,
@@ -20988,28 +20825,27 @@
           215300,
           252300,
           278200,
-          447900,
-          2531300
+          447900
         ]
       },
+      "sector": "小売業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "6753",
       "name": "シャープ",
       "market": "東証P",
-      "sector": "電気機器",
       "price": 450.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 33.0,
-      "change_pct": 7.914,
-      "volume": 7847700,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 7.91,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 7847700.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -21134,8 +20970,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           610.0,
@@ -21260,8 +21095,7 @@
           424.0,
           415.0,
           410.0,
-          420.0,
-          415.0
+          420.0
         ],
         "highs": [
           610.0,
@@ -21386,8 +21220,7 @@
           432.0,
           418.0,
           425.0,
-          421.0,
-          455.0
+          421.0
         ],
         "lows": [
           590.7,
@@ -21512,8 +21345,7 @@
           424.0,
           403.0,
           409.0,
-          413.0,
-          414.0
+          413.0
         ],
         "closes": [
           593.8,
@@ -21638,8 +21470,7 @@
           425.0,
           407.0,
           423.0,
-          417.0,
-          450.0
+          417.0
         ],
         "volumes": [
           3151400,
@@ -21764,28 +21595,27 @@
           2609300,
           4919000,
           3318300,
-          2136800,
-          7847700
+          2136800
         ]
       },
+      "sector": "電気機器",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "8783",
       "name": "abc",
       "market": "東証S",
-      "sector": "その他金融業",
       "price": 41.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 3.0,
-      "change_pct": 7.895,
-      "volume": 1054300,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 7.89,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": false,
+      "volume": 1054300.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -21910,8 +21740,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           92.0,
@@ -22036,8 +21865,7 @@
           37.0,
           37.0,
           37.0,
-          38.0,
-          39.0
+          38.0
         ],
         "highs": [
           92.0,
@@ -22162,8 +21990,7 @@
           38.0,
           38.0,
           39.0,
-          39.0,
-          42.0
+          39.0
         ],
         "lows": [
           89.0,
@@ -22288,8 +22115,7 @@
           36.0,
           36.0,
           37.0,
-          37.0,
-          38.0
+          37.0
         ],
         "closes": [
           91.0,
@@ -22414,8 +22240,7 @@
           37.0,
           37.0,
           37.0,
-          38.0,
-          41.0
+          38.0
         ],
         "volumes": [
           411500,
@@ -22540,28 +22365,27 @@
           321000,
           469000,
           362000,
-          265900,
-          1054300
+          265900
         ]
       },
+      "sector": "その他金融業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     },
     {
       "code": "4398",
       "name": "ブロードバンドセキュリティ",
       "market": "東証S",
-      "sector": "情報・通信業",
       "price": 3080.0,
-      "stop_high_price": null,
-      "is_stop_high": false,
       "change_amount": 224.0,
-      "change_pct": 7.843,
-      "volume": 133800,
-      "description": null,
-      "industry": null,
-      "website": null,
+      "change_pct": 7.84,
       "price_date": "2026-12-16",
+      "source_checked_at": "2026-12-16T16:00:00+09:00",
+      "is_stop_high": true,
+      "volume": 133800.0,
       "chart": {
         "dates": [
           "2026-06-16",
@@ -22686,8 +22510,7 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15",
-          "2026-12-16"
+          "2026-12-15"
         ],
         "opens": [
           1251.97,
@@ -22812,8 +22635,7 @@
           2598.0,
           2747.0,
           2670.0,
-          2702.0,
-          2900.0
+          2702.0
         ],
         "highs": [
           1252.96,
@@ -22938,8 +22760,7 @@
           2847.0,
           2934.0,
           2700.0,
-          2929.0,
-          3080.0
+          2929.0
         ],
         "lows": [
           1244.02,
@@ -23064,8 +22885,7 @@
           2546.0,
           2594.0,
           2526.0,
-          2691.0,
-          2805.0
+          2691.0
         ],
         "closes": [
           1244.0,
@@ -23190,8 +23010,7 @@
           2847.0,
           2620.0,
           2652.0,
-          2856.0,
-          3080.0
+          2856.0
         ],
         "volumes": [
           700,
@@ -23316,20 +23135,31 @@
           160700,
           157100,
           53100,
-          132300,
-          133800
+          132300
         ]
       },
+      "sector": "情報・通信業",
+      "description": null,
       "description_ja": "",
-      "industry_ja": ""
+      "industry": null,
+      "industry_ja": "",
+      "website": null
     }
   ],
   "sector_analysis": {
     "情報・通信業": {
-      "count": 2,
+      "count": 3,
       "codes": [
         "184A",
-        "4847"
+        "4847",
+        "4398"
+      ]
+    },
+    "サービス業": {
+      "count": 2,
+      "codes": [
+        "9163",
+        "212A"
       ]
     },
     "精密機器": {
@@ -23344,29 +23174,37 @@
         "5218"
       ]
     },
-    "サービス業": {
-      "count": 1,
-      "codes": [
-        "9163"
-      ]
-    },
     "機械": {
       "count": 1,
       "codes": [
         "6324"
       ]
+    },
+    "不動産業": {
+      "count": 1,
+      "codes": [
+        "8946"
+      ]
+    },
+    "小売業": {
+      "count": 1,
+      "codes": [
+        "3415"
+      ]
     }
   },
   "theme_keywords": [
     "情報・通信業",
+    "サービス業",
     "精密機器",
     "ガラス・土石製品",
-    "サービス業",
-    "機械"
+    "機械",
+    "不動産業",
+    "小売業"
   ],
-  "fetched_at": "2026-12-16T23:47:30.348020+09:00",
-  "last_success_at": "2026-12-16T23:47:30.348020+09:00",
+  "fetched_at": "2026-12-17T00:02:36.648585+09:00",
+  "last_success_at": "2026-12-17T00:02:36.648585+09:00",
   "valid_until": "2026-12-17T09:30:00+09:00",
   "market": "tse",
-  "market_state": "closed"
+  "market_state": "preopen"
 }
