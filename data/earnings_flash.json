@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:47:23.712272+09:00",
+  "updated_at": "2026-12-18T17:03:01.569450+09:00",
   "article_date": "2026-12-18",
   "checked_date": "2026-12-18",
   "sources": [
@@ -7,8 +7,8 @@
   ],
   "source": "TDnet 適時開示（XBRL / PDF）",
   "source_counts": {
-    "tdnet_candidates": 28,
-    "selected": 18,
+    "tdnet_candidates": 29,
+    "selected": 19,
     "document_failures": 8
   },
   "source_failures": [
@@ -965,6 +965,67 @@
       "company_summary_source": "https://s.kabutan.jp/stocks/6905/"
     },
     {
+      "code": "1435",
+      "name": "robot home",
+      "title": "配当予想の修正(増配)のお知らせ",
+      "time": "17:00",
+      "published_date": "2026-12-18",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261216598023.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/091220261216598023.zip",
+      "narrative": "配当予想の修正(増配)のお知らせ",
+      "key_numbers": [
+        {
+          "label": "通期 1株配当",
+          "value": "5円",
+          "comparison": "2円 → 5円（前回会社予想比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "1株配当",
+          "current": 5.0,
+          "previous": 2.0,
+          "pct": 150.0,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": false,
+          "context": "CurrentYearDuration_AnnualMember_NonConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "DividendPerShare",
+          "unit": "円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "1株配当",
+          "value": "増配 +150.0%",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 90,
+      "impact_zone": "positive",
+      "impact_label": "増配 +150.0%",
+      "impact_summary": "通期1株配当が増配 +150.0%（前回会社予想比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261216598023.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/18 17:00発表",
+      "published_time": "17:00",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "company_explanation": "当社は、株主利益の最大化を重要な経営目標の一つとして認識しており、株主への利益配当につきましては、業績の推移・財務状況、今後の事業・投資計画等を総合的に勘案し、バランスを取りながら検討していく方針としております。 この方針のもと、当期の業績や財政状態を総合的に勘案した結果、2026年12月期の1株当たり配当金(期末)は、株主の皆様へ還元を促進するため、前回公表の1株当たり1円から3円増配し4円といたします。",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261216598023.pdf",
+          "title": "配当予想の修正(増配)のお知らせ",
+          "time": "17:00"
+        }
+      ],
+      "company_summary": "IoT賃貸経営プラットホーム「robot home」を展開",
+      "company_summary_source": "https://s.kabutan.jp/stocks/1435/"
+    },
+    {
       "code": "146A",
       "name": "コロンビア・ワークス",
       "title": "期末配当予想の修正(増配)及び配当方針の変更に関するお知らせ",
@@ -1264,131 +1325,9 @@
       ],
       "company_summary": "AI・IoT・クラウドをはじめとした先端エンジニアリング事業",
       "company_summary_source": "https://s.kabutan.jp/stocks/9558/"
-    },
-    {
-      "code": "2975",
-      "name": "スター・マイカHD",
-      "title": "通期連結業績予想の修正に関するお知らせ",
-      "time": "15:30",
-      "published_date": "2026-12-18",
-      "document_url": "https://www.release.tdnet.info/inbs/140120261218599144.pdf",
-      "xbrl_url": "https://www.release.tdnet.info/inbs/091220261218599144.zip",
-      "narrative": "通期連結業績予想の修正に関するお知らせ",
-      "key_numbers": [
-        {
-          "label": "通期 純利益",
-          "value": "67.63億円",
-          "comparison": "60.3億円 → 67.63億円（前回会社予想比）"
-        },
-        {
-          "label": "通期 経常利益",
-          "value": "97.98億円",
-          "comparison": "87.71億円 → 97.98億円（前回会社予想比）"
-        },
-        {
-          "label": "通期 営業利益",
-          "value": "113.59億円",
-          "comparison": "104.49億円 → 113.59億円（前回会社予想比）"
-        },
-        {
-          "label": "通期 売上高",
-          "value": "840.22億円",
-          "comparison": "891.68億円 → 840.22億円（前回会社予想比）"
-        }
-      ],
-      "comparisons": [
-        {
-          "label": "純利益",
-          "current": 6763000000.0,
-          "previous": 6030000000.0,
-          "pct": 12.16,
-          "basis": "前回会社予想比",
-          "period": "通期",
-          "consolidated": true,
-          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
-          "fact": "ProfitAttributableToOwnersOfParent",
-          "unit": "百万円"
-        },
-        {
-          "label": "経常利益",
-          "current": 9798000000.0,
-          "previous": 8771000000.0,
-          "pct": 11.71,
-          "basis": "前回会社予想比",
-          "period": "通期",
-          "consolidated": true,
-          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
-          "fact": "OrdinaryIncome",
-          "unit": "百万円"
-        },
-        {
-          "label": "営業利益",
-          "current": 11359000000.0,
-          "previous": 10449000000.0,
-          "pct": 8.71,
-          "basis": "前回会社予想比",
-          "period": "通期",
-          "consolidated": true,
-          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
-          "fact": "OperatingIncome",
-          "unit": "百万円"
-        },
-        {
-          "label": "売上高",
-          "current": 84022000000.0,
-          "previous": 89168000000.0,
-          "pct": -5.77,
-          "basis": "前回会社予想比",
-          "period": "通期",
-          "consolidated": true,
-          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
-          "fact": "NetSales",
-          "unit": "百万円"
-        }
-      ],
-      "chips": [
-        {
-          "label": "純利益",
-          "value": "上方修正 +12.2%",
-          "direction": "up"
-        },
-        {
-          "label": "経常利益",
-          "value": "上方修正 +11.7%",
-          "direction": "up"
-        },
-        {
-          "label": "営業利益",
-          "value": "上方修正 +8.7%",
-          "direction": "up"
-        }
-      ],
-      "impact_score": 77,
-      "impact_zone": "positive",
-      "impact_label": "上方修正 +12.2%",
-      "impact_summary": "通期純利益が上方修正 +12.2%（前回会社予想比）。通期経常利益が上方修正 +11.7%（前回会社予想比）。通期営業利益が上方修正 +8.7%（前回会社予想比）。",
-      "category": "重要開示",
-      "url": "https://www.release.tdnet.info/inbs/140120261218599144.pdf",
-      "sources": [
-        "TDnet"
-      ],
-      "primary_source": "TDnet",
-      "published_label": "12/18 15:30発表",
-      "published_time": "15:30",
-      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
-      "company_explanation": "当社グループは、中期経営計画「Find the Value 2026」に基づき、収益性及び資本効率を重視した経営管理を実践してまいりました。 第3四半期累計期間において過去最高の売上高及び各段階利益を計上した後も、第4四半期を通じて利益面を中心に堅調に推移し、2026年11月期通期においても前期実績を大きく上回る過去最高の売上高及び各段階利益を計上する見通しであります。 この好業績を牽引した主な要因は、構造的なビジネスモデルの進化にあります。具体的には、強みであるオーナーチェンジ物件への回帰が奏功し、仕入からリノベーション販売に至るサイクルが最適化され、前期比で販売戸数が大幅に増加いたしました。併せて、戦略的に推進する都市部の中~高価格帯領域における販売強化が着実に成果を上げ、平均販売価格及び総利益率がともに上昇いたしました。なお、売上高につきましては、収益性を重視した販売戦略を推進したこと等により前回発表予想を下回る見通しとなったものの、総利益率の向上等が利益を大きく押し上げ、営業利益、経常利益及び親会社株主に帰属する当期純利益はいずれも前回発表予想を上回る見通しとなりました。 以上の状況に鑑み、上記のとおり通期連結業績予想の修正を行うものであります。",
-      "documents": [
-        {
-          "url": "https://www.release.tdnet.info/inbs/140120261218599144.pdf",
-          "title": "通期連結業績予想の修正に関するお知らせ",
-          "time": "15:30"
-        }
-      ],
-      "company_summary": "区分所有の中古マンション売買に特化",
-      "company_summary_source": "https://s.kabutan.jp/stocks/2975/"
     }
   ],
-  "total": 18,
+  "total": 19,
   "groups": [
     {
       "category": "重要開示",
@@ -2290,6 +2229,67 @@
           "company_summary_source": "https://s.kabutan.jp/stocks/6905/"
         },
         {
+          "code": "1435",
+          "name": "robot home",
+          "title": "配当予想の修正(増配)のお知らせ",
+          "time": "17:00",
+          "published_date": "2026-12-18",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261216598023.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/091220261216598023.zip",
+          "narrative": "配当予想の修正(増配)のお知らせ",
+          "key_numbers": [
+            {
+              "label": "通期 1株配当",
+              "value": "5円",
+              "comparison": "2円 → 5円（前回会社予想比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "1株配当",
+              "current": 5.0,
+              "previous": 2.0,
+              "pct": 150.0,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": false,
+              "context": "CurrentYearDuration_AnnualMember_NonConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "DividendPerShare",
+              "unit": "円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "1株配当",
+              "value": "増配 +150.0%",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 90,
+          "impact_zone": "positive",
+          "impact_label": "増配 +150.0%",
+          "impact_summary": "通期1株配当が増配 +150.0%（前回会社予想比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261216598023.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/18 17:00発表",
+          "published_time": "17:00",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "company_explanation": "当社は、株主利益の最大化を重要な経営目標の一つとして認識しており、株主への利益配当につきましては、業績の推移・財務状況、今後の事業・投資計画等を総合的に勘案し、バランスを取りながら検討していく方針としております。 この方針のもと、当期の業績や財政状態を総合的に勘案した結果、2026年12月期の1株当たり配当金(期末)は、株主の皆様へ還元を促進するため、前回公表の1株当たり1円から3円増配し4円といたします。",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261216598023.pdf",
+              "title": "配当予想の修正(増配)のお知らせ",
+              "time": "17:00"
+            }
+          ],
+          "company_summary": "IoT賃貸経営プラットホーム「robot home」を展開",
+          "company_summary_source": "https://s.kabutan.jp/stocks/1435/"
+        },
+        {
           "code": "146A",
           "name": "コロンビア・ワークス",
           "title": "期末配当予想の修正(増配)及び配当方針の変更に関するお知らせ",
@@ -2589,128 +2589,6 @@
           ],
           "company_summary": "AI・IoT・クラウドをはじめとした先端エンジニアリング事業",
           "company_summary_source": "https://s.kabutan.jp/stocks/9558/"
-        },
-        {
-          "code": "2975",
-          "name": "スター・マイカHD",
-          "title": "通期連結業績予想の修正に関するお知らせ",
-          "time": "15:30",
-          "published_date": "2026-12-18",
-          "document_url": "https://www.release.tdnet.info/inbs/140120261218599144.pdf",
-          "xbrl_url": "https://www.release.tdnet.info/inbs/091220261218599144.zip",
-          "narrative": "通期連結業績予想の修正に関するお知らせ",
-          "key_numbers": [
-            {
-              "label": "通期 純利益",
-              "value": "67.63億円",
-              "comparison": "60.3億円 → 67.63億円（前回会社予想比）"
-            },
-            {
-              "label": "通期 経常利益",
-              "value": "97.98億円",
-              "comparison": "87.71億円 → 97.98億円（前回会社予想比）"
-            },
-            {
-              "label": "通期 営業利益",
-              "value": "113.59億円",
-              "comparison": "104.49億円 → 113.59億円（前回会社予想比）"
-            },
-            {
-              "label": "通期 売上高",
-              "value": "840.22億円",
-              "comparison": "891.68億円 → 840.22億円（前回会社予想比）"
-            }
-          ],
-          "comparisons": [
-            {
-              "label": "純利益",
-              "current": 6763000000.0,
-              "previous": 6030000000.0,
-              "pct": 12.16,
-              "basis": "前回会社予想比",
-              "period": "通期",
-              "consolidated": true,
-              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
-              "fact": "ProfitAttributableToOwnersOfParent",
-              "unit": "百万円"
-            },
-            {
-              "label": "経常利益",
-              "current": 9798000000.0,
-              "previous": 8771000000.0,
-              "pct": 11.71,
-              "basis": "前回会社予想比",
-              "period": "通期",
-              "consolidated": true,
-              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
-              "fact": "OrdinaryIncome",
-              "unit": "百万円"
-            },
-            {
-              "label": "営業利益",
-              "current": 11359000000.0,
-              "previous": 10449000000.0,
-              "pct": 8.71,
-              "basis": "前回会社予想比",
-              "period": "通期",
-              "consolidated": true,
-              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
-              "fact": "OperatingIncome",
-              "unit": "百万円"
-            },
-            {
-              "label": "売上高",
-              "current": 84022000000.0,
-              "previous": 89168000000.0,
-              "pct": -5.77,
-              "basis": "前回会社予想比",
-              "period": "通期",
-              "consolidated": true,
-              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
-              "fact": "NetSales",
-              "unit": "百万円"
-            }
-          ],
-          "chips": [
-            {
-              "label": "純利益",
-              "value": "上方修正 +12.2%",
-              "direction": "up"
-            },
-            {
-              "label": "経常利益",
-              "value": "上方修正 +11.7%",
-              "direction": "up"
-            },
-            {
-              "label": "営業利益",
-              "value": "上方修正 +8.7%",
-              "direction": "up"
-            }
-          ],
-          "impact_score": 77,
-          "impact_zone": "positive",
-          "impact_label": "上方修正 +12.2%",
-          "impact_summary": "通期純利益が上方修正 +12.2%（前回会社予想比）。通期経常利益が上方修正 +11.7%（前回会社予想比）。通期営業利益が上方修正 +8.7%（前回会社予想比）。",
-          "category": "重要開示",
-          "url": "https://www.release.tdnet.info/inbs/140120261218599144.pdf",
-          "sources": [
-            "TDnet"
-          ],
-          "primary_source": "TDnet",
-          "published_label": "12/18 15:30発表",
-          "published_time": "15:30",
-          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
-          "company_explanation": "当社グループは、中期経営計画「Find the Value 2026」に基づき、収益性及び資本効率を重視した経営管理を実践してまいりました。 第3四半期累計期間において過去最高の売上高及び各段階利益を計上した後も、第4四半期を通じて利益面を中心に堅調に推移し、2026年11月期通期においても前期実績を大きく上回る過去最高の売上高及び各段階利益を計上する見通しであります。 この好業績を牽引した主な要因は、構造的なビジネスモデルの進化にあります。具体的には、強みであるオーナーチェンジ物件への回帰が奏功し、仕入からリノベーション販売に至るサイクルが最適化され、前期比で販売戸数が大幅に増加いたしました。併せて、戦略的に推進する都市部の中~高価格帯領域における販売強化が着実に成果を上げ、平均販売価格及び総利益率がともに上昇いたしました。なお、売上高につきましては、収益性を重視した販売戦略を推進したこと等により前回発表予想を下回る見通しとなったものの、総利益率の向上等が利益を大きく押し上げ、営業利益、経常利益及び親会社株主に帰属する当期純利益はいずれも前回発表予想を上回る見通しとなりました。 以上の状況に鑑み、上記のとおり通期連結業績予想の修正を行うものであります。",
-          "documents": [
-            {
-              "url": "https://www.release.tdnet.info/inbs/140120261218599144.pdf",
-              "title": "通期連結業績予想の修正に関するお知らせ",
-              "time": "15:30"
-            }
-          ],
-          "company_summary": "区分所有の中古マンション売買に特化",
-          "company_summary_source": "https://s.kabutan.jp/stocks/2975/"
         }
       ]
     }
@@ -2718,8 +2596,8 @@
   "fetch_status": "partial",
   "selection_note": "時価総額を問わず、利益の大幅増減・黒字赤字転換・業績修正・増減配・自社株買いを重要度順に掲載。比較は前年実績または前回会社予想。市場予想は未取得。",
   "empty_message": "対象日の重要開示はありません（TDnet確認済み）。",
-  "last_attempt_at": "2026-12-18T07:47:24.822965+00:00",
-  "fetched_at": "2026-12-18T16:47:23.712272+09:00",
-  "last_success_at": "2026-12-18T16:47:23.712272+09:00",
-  "valid_until": "2026-12-20T04:47:23.712272+09:00"
+  "last_attempt_at": "2026-12-18T08:03:03.657077+00:00",
+  "fetched_at": "2026-12-18T17:03:01.569450+09:00",
+  "last_success_at": "2026-12-18T17:03:01.569450+09:00",
+  "valid_until": "2026-12-20T05:03:01.569450+09:00"
 }
