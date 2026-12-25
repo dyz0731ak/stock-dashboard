@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:47:37.474045+09:00",
+  "updated_at": "2026-12-25T16:02:45.122105+09:00",
   "article_date": "2026-12-25",
   "checked_date": "2026-12-25",
   "sources": [
@@ -7,11 +7,25 @@
   ],
   "source": "TDnet 適時開示（XBRL / PDF）",
   "source_counts": {
-    "tdnet_candidates": 39,
-    "selected": 17,
-    "document_failures": 13
+    "tdnet_candidates": 43,
+    "selected": 19,
+    "document_failures": 15
   },
   "source_failures": [
+    {
+      "code": "275A",
+      "url": "https://www.release.tdnet.info/inbs/140120261225503649.pdf",
+      "errors": [
+        "未対応の原資料形式：数値・比較を確認できず選定から除外"
+      ]
+    },
+    {
+      "code": "8361",
+      "url": "https://www.release.tdnet.info/inbs/140120261218599116.pdf",
+      "errors": [
+        "未対応の原資料形式：数値・比較を確認できず選定から除外"
+      ]
+    },
     {
       "code": "4250",
       "url": "https://www.release.tdnet.info/inbs/140120261225503842.pdf",
@@ -105,6 +119,128 @@
     }
   ],
   "highlights": [
+    {
+      "code": "5932",
+      "name": "三協立山",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "16:00",
+      "published_date": "2026-12-25",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261223501251.pdf",
+      "xbrl_url": "https://www.release.tdnet.info/inbs/091220261223501251.zip",
+      "narrative": "業績予想の修正に関するお知らせ",
+      "key_numbers": [
+        {
+          "label": "通期 経常利益",
+          "value": "50億円",
+          "comparison": "15億円 → 50億円（前回会社予想比）"
+        },
+        {
+          "label": "通期 純利益",
+          "value": "25億円",
+          "comparison": "10億円 → 25億円（前回会社予想比）"
+        },
+        {
+          "label": "通期 営業利益",
+          "value": "70億円",
+          "comparison": "40億円 → 70億円（前回会社予想比）"
+        },
+        {
+          "label": "通期 売上高",
+          "value": "3,900億円",
+          "comparison": "3,900億円 → 3,900億円（前回会社予想比）"
+        }
+      ],
+      "comparisons": [
+        {
+          "label": "経常利益",
+          "current": 5000000000.0,
+          "previous": 1500000000.0,
+          "pct": 233.33,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "OrdinaryIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "純利益",
+          "current": 2500000000.0,
+          "previous": 1000000000.0,
+          "pct": 150.0,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "ProfitAttributableToOwnersOfParent",
+          "unit": "百万円"
+        },
+        {
+          "label": "営業利益",
+          "current": 7000000000.0,
+          "previous": 4000000000.0,
+          "pct": 75.0,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "OperatingIncome",
+          "unit": "百万円"
+        },
+        {
+          "label": "売上高",
+          "current": 390000000000.0,
+          "previous": 390000000000.0,
+          "pct": 0.0,
+          "basis": "前回会社予想比",
+          "period": "通期",
+          "consolidated": true,
+          "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+          "fact": "NetSales",
+          "unit": "百万円"
+        }
+      ],
+      "chips": [
+        {
+          "label": "経常利益",
+          "value": "上方修正 +233.3%",
+          "direction": "up"
+        },
+        {
+          "label": "純利益",
+          "value": "上方修正 +150.0%",
+          "direction": "up"
+        },
+        {
+          "label": "営業利益",
+          "value": "上方修正 +75.0%",
+          "direction": "up"
+        }
+      ],
+      "impact_score": 95,
+      "impact_zone": "positive",
+      "impact_label": "上方修正 +233.3%",
+      "impact_summary": "通期経常利益が上方修正 +233.3%（前回会社予想比）。通期純利益が上方修正 +150.0%（前回会社予想比）。通期営業利益が上方修正 +75.0%（前回会社予想比）。",
+      "category": "重要開示",
+      "url": "https://www.release.tdnet.info/inbs/140120261223501251.pdf",
+      "sources": [
+        "TDnet"
+      ],
+      "primary_source": "TDnet",
+      "published_label": "12/25 16:00発表",
+      "published_time": "16:00",
+      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+      "company_explanation": "2027 年5月期通期連結業績予想につきまして、営業利益、経常利益、親会社株主に帰属する当期純利益は、国際事業における欧州・タイ子会社での販売物量の増加や、アルミ地金価格が当初の想定を下回って推移したことに伴う調達コストの低下等により、前回予想を上回る見通しとなったことから、連結業績予想を修正いたします。 なお、2026年7月9日に公表いたしました配当予想(年間0.0025万円)に変更はございません。",
+      "documents": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261223501251.pdf",
+          "title": "業績予想の修正に関するお知らせ",
+          "time": "16:00"
+        }
+      ],
+      "company_summary": "アルミ建材大手。住宅用、ビル向けなどに強み",
+      "company_summary_source": "https://s.kabutan.jp/stocks/5932/"
+    },
     {
       "code": "4784",
       "name": "GMOインターネット",
@@ -1439,137 +1575,137 @@
       ],
       "company_summary": "王子系、中四国地盤の板紙中堅",
       "company_summary_source": "https://s.kabutan.jp/stocks/3892/"
-    },
-    {
-      "code": "6136",
-      "name": "OSG",
-      "title": "個別業績予想の修正に関するお知らせ",
-      "time": "15:30",
-      "published_date": "2026-12-25",
-      "document_url": "https://www.release.tdnet.info/inbs/140120261225503238.pdf",
-      "xbrl_url": "https://www.release.tdnet.info/inbs/091220261225503238.zip",
-      "narrative": "個別業績予想の修正に関するお知らせ",
-      "key_numbers": [
-        {
-          "label": "通期 営業利益",
-          "value": "82億円",
-          "comparison": "65億円 → 82億円（前回会社予想比）"
-        },
-        {
-          "label": "通期 純利益",
-          "value": "160億円",
-          "comparison": "129億円 → 160億円（前回会社予想比）"
-        },
-        {
-          "label": "通期 経常利益",
-          "value": "181億円",
-          "comparison": "150億円 → 181億円（前回会社予想比）"
-        },
-        {
-          "label": "通期 売上高",
-          "value": "674億円",
-          "comparison": "600億円 → 674億円（前回会社予想比）"
-        }
-      ],
-      "comparisons": [
-        {
-          "label": "営業利益",
-          "current": 8200000000.0,
-          "previous": 6500000000.0,
-          "pct": 26.15,
-          "basis": "前回会社予想比",
-          "period": "通期",
-          "consolidated": false,
-          "context": "CurrentYearDuration_NonConsolidatedMember_CurrentMember_ForecastMember",
-          "fact": "OperatingIncome",
-          "unit": "百万円"
-        },
-        {
-          "label": "純利益",
-          "current": 16000000000.0,
-          "previous": 12900000000.0,
-          "pct": 24.03,
-          "basis": "前回会社予想比",
-          "period": "通期",
-          "consolidated": false,
-          "context": "CurrentYearDuration_NonConsolidatedMember_CurrentMember_ForecastMember",
-          "fact": "NetIncome",
-          "unit": "百万円"
-        },
-        {
-          "label": "経常利益",
-          "current": 18100000000.0,
-          "previous": 15000000000.0,
-          "pct": 20.67,
-          "basis": "前回会社予想比",
-          "period": "通期",
-          "consolidated": false,
-          "context": "CurrentYearDuration_NonConsolidatedMember_CurrentMember_ForecastMember",
-          "fact": "OrdinaryIncome",
-          "unit": "百万円"
-        },
-        {
-          "label": "売上高",
-          "current": 67400000000.0,
-          "previous": 60000000000.0,
-          "pct": 12.33,
-          "basis": "前回会社予想比",
-          "period": "通期",
-          "consolidated": false,
-          "context": "CurrentYearDuration_NonConsolidatedMember_CurrentMember_ForecastMember",
-          "fact": "NetSales",
-          "unit": "百万円"
-        }
-      ],
-      "chips": [
-        {
-          "label": "営業利益",
-          "value": "上方修正 +26.1%",
-          "direction": "up"
-        },
-        {
-          "label": "純利益",
-          "value": "上方修正 +24.0%",
-          "direction": "up"
-        },
-        {
-          "label": "経常利益",
-          "value": "上方修正 +20.7%",
-          "direction": "up"
-        }
-      ],
-      "impact_score": 91,
-      "impact_zone": "positive",
-      "impact_label": "上方修正 +26.1%",
-      "impact_summary": "通期営業利益が上方修正 +26.1%（前回会社予想比）。通期純利益が上方修正 +24.0%（前回会社予想比）。通期経常利益が上方修正 +20.7%（前回会社予想比）。",
-      "category": "重要開示",
-      "url": "https://www.release.tdnet.info/inbs/140120261225503238.pdf",
-      "sources": [
-        "TDnet"
-      ],
-      "primary_source": "TDnet",
-      "published_label": "12/25 15:30発表",
-      "published_time": "15:30",
-      "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
-      "company_explanation": "当期における国内市場の需要は、一部の産業で回復の動きが見られたものの、全体としては横ばいで推移いたしました。一方、海外市場では航空・防衛関連、半導体製造装置及びデータセンター向け、エネルギー関連などの需要が堅調に推移し、これらを背景とした日本からの輸出販売が当初の想定を上回りました。 また、輸出販売の増加に伴う生産稼働率の向上に加え、原材料価格上昇前に製造した製品在庫の販売による利益率改善なども寄与し、売上高及び利益が当初計画を上回る見込みとなりました。 これらの状況を踏まえ、通期個別業績予想を上記のとおり修正いたします。 なお、2026年11月期の通期連結業績予想につきましては、2026年10月9日に公表した予想数値から変更はありません。2026年11月期の決算発表は、2027年1月13日を予定しております。 上記の業績予想は、本資料の発表日現在において入手可能な情報に基づくものであり、今後の決算確定過程において実際の業績と異なる可能性があります。",
-      "documents": [
-        {
-          "url": "https://www.release.tdnet.info/inbs/140120261225503238.pdf",
-          "title": "個別業績予想の修正に関するお知らせ",
-          "time": "15:30"
-        }
-      ],
-      "company_summary": "タップ・エンドミルなど高シェアの精密切削工具大手",
-      "company_summary_source": "https://s.kabutan.jp/stocks/6136/"
     }
   ],
-  "total": 17,
+  "total": 19,
   "groups": [
     {
       "category": "重要開示",
       "display": "重要開示",
       "zone": "decision",
       "items": [
+        {
+          "code": "5932",
+          "name": "三協立山",
+          "title": "業績予想の修正に関するお知らせ",
+          "time": "16:00",
+          "published_date": "2026-12-25",
+          "document_url": "https://www.release.tdnet.info/inbs/140120261223501251.pdf",
+          "xbrl_url": "https://www.release.tdnet.info/inbs/091220261223501251.zip",
+          "narrative": "業績予想の修正に関するお知らせ",
+          "key_numbers": [
+            {
+              "label": "通期 経常利益",
+              "value": "50億円",
+              "comparison": "15億円 → 50億円（前回会社予想比）"
+            },
+            {
+              "label": "通期 純利益",
+              "value": "25億円",
+              "comparison": "10億円 → 25億円（前回会社予想比）"
+            },
+            {
+              "label": "通期 営業利益",
+              "value": "70億円",
+              "comparison": "40億円 → 70億円（前回会社予想比）"
+            },
+            {
+              "label": "通期 売上高",
+              "value": "3,900億円",
+              "comparison": "3,900億円 → 3,900億円（前回会社予想比）"
+            }
+          ],
+          "comparisons": [
+            {
+              "label": "経常利益",
+              "current": 5000000000.0,
+              "previous": 1500000000.0,
+              "pct": 233.33,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "OrdinaryIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "純利益",
+              "current": 2500000000.0,
+              "previous": 1000000000.0,
+              "pct": 150.0,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "ProfitAttributableToOwnersOfParent",
+              "unit": "百万円"
+            },
+            {
+              "label": "営業利益",
+              "current": 7000000000.0,
+              "previous": 4000000000.0,
+              "pct": 75.0,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "OperatingIncome",
+              "unit": "百万円"
+            },
+            {
+              "label": "売上高",
+              "current": 390000000000.0,
+              "previous": 390000000000.0,
+              "pct": 0.0,
+              "basis": "前回会社予想比",
+              "period": "通期",
+              "consolidated": true,
+              "context": "CurrentYearDuration_ConsolidatedMember_CurrentMember_ForecastMember",
+              "fact": "NetSales",
+              "unit": "百万円"
+            }
+          ],
+          "chips": [
+            {
+              "label": "経常利益",
+              "value": "上方修正 +233.3%",
+              "direction": "up"
+            },
+            {
+              "label": "純利益",
+              "value": "上方修正 +150.0%",
+              "direction": "up"
+            },
+            {
+              "label": "営業利益",
+              "value": "上方修正 +75.0%",
+              "direction": "up"
+            }
+          ],
+          "impact_score": 95,
+          "impact_zone": "positive",
+          "impact_label": "上方修正 +233.3%",
+          "impact_summary": "通期経常利益が上方修正 +233.3%（前回会社予想比）。通期純利益が上方修正 +150.0%（前回会社予想比）。通期営業利益が上方修正 +75.0%（前回会社予想比）。",
+          "category": "重要開示",
+          "url": "https://www.release.tdnet.info/inbs/140120261223501251.pdf",
+          "sources": [
+            "TDnet"
+          ],
+          "primary_source": "TDnet",
+          "published_label": "12/25 16:00発表",
+          "published_time": "16:00",
+          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
+          "company_explanation": "2027 年5月期通期連結業績予想につきまして、営業利益、経常利益、親会社株主に帰属する当期純利益は、国際事業における欧州・タイ子会社での販売物量の増加や、アルミ地金価格が当初の想定を下回って推移したことに伴う調達コストの低下等により、前回予想を上回る見通しとなったことから、連結業績予想を修正いたします。 なお、2026年7月9日に公表いたしました配当予想(年間0.0025万円)に変更はございません。",
+          "documents": [
+            {
+              "url": "https://www.release.tdnet.info/inbs/140120261223501251.pdf",
+              "title": "業績予想の修正に関するお知らせ",
+              "time": "16:00"
+            }
+          ],
+          "company_summary": "アルミ建材大手。住宅用、ビル向けなどに強み",
+          "company_summary_source": "https://s.kabutan.jp/stocks/5932/"
+        },
         {
           "code": "4784",
           "name": "GMOインターネット",
@@ -2904,128 +3040,6 @@
           ],
           "company_summary": "王子系、中四国地盤の板紙中堅",
           "company_summary_source": "https://s.kabutan.jp/stocks/3892/"
-        },
-        {
-          "code": "6136",
-          "name": "OSG",
-          "title": "個別業績予想の修正に関するお知らせ",
-          "time": "15:30",
-          "published_date": "2026-12-25",
-          "document_url": "https://www.release.tdnet.info/inbs/140120261225503238.pdf",
-          "xbrl_url": "https://www.release.tdnet.info/inbs/091220261225503238.zip",
-          "narrative": "個別業績予想の修正に関するお知らせ",
-          "key_numbers": [
-            {
-              "label": "通期 営業利益",
-              "value": "82億円",
-              "comparison": "65億円 → 82億円（前回会社予想比）"
-            },
-            {
-              "label": "通期 純利益",
-              "value": "160億円",
-              "comparison": "129億円 → 160億円（前回会社予想比）"
-            },
-            {
-              "label": "通期 経常利益",
-              "value": "181億円",
-              "comparison": "150億円 → 181億円（前回会社予想比）"
-            },
-            {
-              "label": "通期 売上高",
-              "value": "674億円",
-              "comparison": "600億円 → 674億円（前回会社予想比）"
-            }
-          ],
-          "comparisons": [
-            {
-              "label": "営業利益",
-              "current": 8200000000.0,
-              "previous": 6500000000.0,
-              "pct": 26.15,
-              "basis": "前回会社予想比",
-              "period": "通期",
-              "consolidated": false,
-              "context": "CurrentYearDuration_NonConsolidatedMember_CurrentMember_ForecastMember",
-              "fact": "OperatingIncome",
-              "unit": "百万円"
-            },
-            {
-              "label": "純利益",
-              "current": 16000000000.0,
-              "previous": 12900000000.0,
-              "pct": 24.03,
-              "basis": "前回会社予想比",
-              "period": "通期",
-              "consolidated": false,
-              "context": "CurrentYearDuration_NonConsolidatedMember_CurrentMember_ForecastMember",
-              "fact": "NetIncome",
-              "unit": "百万円"
-            },
-            {
-              "label": "経常利益",
-              "current": 18100000000.0,
-              "previous": 15000000000.0,
-              "pct": 20.67,
-              "basis": "前回会社予想比",
-              "period": "通期",
-              "consolidated": false,
-              "context": "CurrentYearDuration_NonConsolidatedMember_CurrentMember_ForecastMember",
-              "fact": "OrdinaryIncome",
-              "unit": "百万円"
-            },
-            {
-              "label": "売上高",
-              "current": 67400000000.0,
-              "previous": 60000000000.0,
-              "pct": 12.33,
-              "basis": "前回会社予想比",
-              "period": "通期",
-              "consolidated": false,
-              "context": "CurrentYearDuration_NonConsolidatedMember_CurrentMember_ForecastMember",
-              "fact": "NetSales",
-              "unit": "百万円"
-            }
-          ],
-          "chips": [
-            {
-              "label": "営業利益",
-              "value": "上方修正 +26.1%",
-              "direction": "up"
-            },
-            {
-              "label": "純利益",
-              "value": "上方修正 +24.0%",
-              "direction": "up"
-            },
-            {
-              "label": "経常利益",
-              "value": "上方修正 +20.7%",
-              "direction": "up"
-            }
-          ],
-          "impact_score": 91,
-          "impact_zone": "positive",
-          "impact_label": "上方修正 +26.1%",
-          "impact_summary": "通期営業利益が上方修正 +26.1%（前回会社予想比）。通期純利益が上方修正 +24.0%（前回会社予想比）。通期経常利益が上方修正 +20.7%（前回会社予想比）。",
-          "category": "重要開示",
-          "url": "https://www.release.tdnet.info/inbs/140120261225503238.pdf",
-          "sources": [
-            "TDnet"
-          ],
-          "primary_source": "TDnet",
-          "published_label": "12/25 15:30発表",
-          "published_time": "15:30",
-          "consensus_status": "市場予想データなし（会社予想・前年実績との比較）",
-          "company_explanation": "当期における国内市場の需要は、一部の産業で回復の動きが見られたものの、全体としては横ばいで推移いたしました。一方、海外市場では航空・防衛関連、半導体製造装置及びデータセンター向け、エネルギー関連などの需要が堅調に推移し、これらを背景とした日本からの輸出販売が当初の想定を上回りました。 また、輸出販売の増加に伴う生産稼働率の向上に加え、原材料価格上昇前に製造した製品在庫の販売による利益率改善なども寄与し、売上高及び利益が当初計画を上回る見込みとなりました。 これらの状況を踏まえ、通期個別業績予想を上記のとおり修正いたします。 なお、2026年11月期の通期連結業績予想につきましては、2026年10月9日に公表した予想数値から変更はありません。2026年11月期の決算発表は、2027年1月13日を予定しております。 上記の業績予想は、本資料の発表日現在において入手可能な情報に基づくものであり、今後の決算確定過程において実際の業績と異なる可能性があります。",
-          "documents": [
-            {
-              "url": "https://www.release.tdnet.info/inbs/140120261225503238.pdf",
-              "title": "個別業績予想の修正に関するお知らせ",
-              "time": "15:30"
-            }
-          ],
-          "company_summary": "タップ・エンドミルなど高シェアの精密切削工具大手",
-          "company_summary_source": "https://s.kabutan.jp/stocks/6136/"
         }
       ]
     }
@@ -3033,8 +3047,8 @@
   "fetch_status": "partial",
   "selection_note": "時価総額を問わず、利益の大幅増減・黒字赤字転換・業績修正・増減配・自社株買いを重要度順に掲載。比較は前年実績または前回会社予想。市場予想は未取得。",
   "empty_message": "対象日の重要開示はありません（TDnet確認済み）。",
-  "last_attempt_at": "2026-12-25T06:47:38.312478+00:00",
-  "fetched_at": "2026-12-25T15:47:37.474045+09:00",
-  "last_success_at": "2026-12-25T15:47:37.474045+09:00",
-  "valid_until": "2026-12-27T03:47:37.474045+09:00"
+  "last_attempt_at": "2026-12-25T07:02:48.083753+00:00",
+  "fetched_at": "2026-12-25T16:02:45.122105+09:00",
+  "last_success_at": "2026-12-25T16:02:45.122105+09:00",
+  "valid_until": "2026-12-27T04:02:45.122105+09:00"
 }
